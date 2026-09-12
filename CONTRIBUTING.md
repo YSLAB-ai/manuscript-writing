@@ -14,7 +14,7 @@ Thank you for improving `manuscript-writing`.
 - Use verified facts only.
 - Do not add fabricated citations, benchmarks, novelty claims, or domain claims.
 - Keep examples clearly labeled as examples unless they are backed by citations.
-- Preserve the two public modes: `revision` edits text; `review` lists suggestions without editing.
+- Preserve the two public modes: `revision` applies edits; `review` provides suggestions in chat or document comments. Both modes create a new output file for document inputs and preserve the original.
 - Keep `SKILL.md` concise and move detailed checklist content into `references/`.
 
 ## Validation

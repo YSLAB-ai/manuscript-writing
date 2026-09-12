@@ -17,17 +17,18 @@ Use `revision` when the user asks to edit, revise, rewrite, polish, tighten, or 
 
 Use `review` when the user asks for comments, feedback, suggestions, critique, audit, or review without changing the manuscript. For pasted text, return a listed set of actionable suggestions. For supplied document files, create a new commented document and keep the original unchanged.
 
-If the user asks for both, run `review` first to identify issues, then ask before applying edits unless the user already clearly requested direct revision.
+If the user asks for both, review first and then revise; the request authorizes both outputs. If the mode is unclear, infer it from the requested deliverable and ask only when that remains ambiguous.
 
 ## Shared Rules
 
 - Preserve technical meaning. Do not change the scope, certainty, mechanism, temperature range, material system, causal relationship, baseline, or numerical interpretation unless the supplied evidence supports the change.
 - Separate evidence from interpretation. Data, literature claims, limitations, and implications must not be merged into stronger claims than the evidence permits.
 - Keep examples as rewrite patterns only. Do not insert an example's technical content into a manuscript unless the source document or cited evidence supports it.
-- Maintain the author's intended contribution while removing vague language, redundancy, inflated certainty, unsupported novelty, and logical gaps.
+- Maintain the author's intended contribution while improving clarity and concision. Flag unsupported certainty, novelty, and logical gaps; change substantive claims only when evidence supports the correction.
 - When facts cannot be verified from the provided text, citations, figures, tables, or user-supplied context, mark them as requiring verification.
 - Before performing either `revision` or `review`, read `references/revision-checklist.md` and use it as the governing checklist.
-- Execute the checklist phases in order. If a checklist item cannot be completed because required evidence, figures, tables, citations, equations, or constraints are unavailable, flag it under `Needs Verification` instead of skipping it silently.
+- Execute the checklist phases in order. Distinguish checks completed, checks not applicable to the supplied material, and checks blocked by missing evidence. Report blocked checks under `Needs Verification`; do not imply that unseen sections, sources, figures, or tables were checked. A text with no equations does not need an equation-verification warning.
+- Apply checklist edits in `revision` mode and translate them into suggestions in `review` mode. Follow explicit user and venue constraints when they differ from stylistic defaults.
 - Never overwrite the user's original file. For document inputs, write a new output file with a clear suffix such as `-reviewed`, `-commented`, or `-revised`.
 
 ## Document File Handling
@@ -40,14 +41,18 @@ In `revision` mode, apply supported edits directly to the document body in the n
 
 If the available tools cannot safely preserve layout, comments, or annotations for a source format, create the closest faithful new output artifact and state the limitation clearly. Do not modify the original file.
 
+Use native anchored comments in a DOCX copy and annotations in a PDF review copy when supported. Convert legacy `.doc` files to a new `.docx` when necessary. For PDF revision, use a faithful editable conversion if direct editing is unreliable, and disclose the output format and conversion limitations. If annotations cannot be produced, return a separate review report with exact quoted anchors and locations and identify it as a fallback, not a commented document.
+
+Before delivery, reopen the output and inspect comment anchors and rendered layout where tools permit. In review mode, compare the manuscript text with the source to confirm that annotations did not alter it. In revision mode, inspect the text diff for unintended changes to claims, numbers, citations, equations, tables, and figures. Preserve existing comments and tracked changes; flag any conversion loss. State which output checks could not be performed.
+
 ## Revision Mode: Edit the Document
 
-1. Identify the target audience, venue constraints, required tone, and whether edits should be in-place, returned as revised prose, or provided as a separate revised file.
+1. Identify the target audience, venue constraints, required tone, and output format. For pasted text, return revised prose. For document files, create a separate revised file and never overwrite the source.
 2. Read the full relevant text before editing so terminology, claims, abbreviations, figures, and equations are handled consistently.
 3. Apply `references/revision-checklist.md` sequentially: scope setup, precision, concision, tone, scientific rigor, and final audit.
-4. Preserve citations and factual claims unless the user provides evidence for a correction. If a claim is unsupported, keep the text conservative or insert a visible verification note rather than fabricating support.
+4. Preserve citations and factual claims unless supplied or verified evidence supports a correction. Missing support alone does not justify replacing a claim with a different or weaker scientific claim. Add a verification note for pasted text or a comment for document files; do not treat a hedge or citation placeholder as verification.
 5. Prefer objective active voice with the data, model, method, or literature as the subject.
-6. Remove orphan facts, redundant modifiers, unsupported hyperbole, repeated arguments, and transition words that do not mark a clear logical relationship.
+6. Remove redundant modifiers, rhetorical praise, repeated arguments, and transitions without a clear logical relationship. Delete or relocate orphan facts only when the supplied context establishes their irrelevance; flag uncertain relevance and unsupported substantive claims for author review.
 7. Check numerical consistency, percentage logic, figure/table sequencing, equation-variable definitions, and citation specificity when the required materials are available.
 8. Perform a final sentence-level, paragraph-level, and section-level flow audit so revised prose does not become a list of disconnected facts.
 9. For document files, save the revised copy as a new file and keep comments limited to unresolved verification needs, rationale, or author questions.

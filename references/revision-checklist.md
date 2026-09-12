@@ -4,11 +4,13 @@ Use this checklist strictly and sequentially when revising or reviewing scientif
 
 Example sentences in this checklist illustrate editing patterns. Do not treat their technical content as verified facts or insert them into a manuscript unless the manuscript or cited evidence supports them.
 
-## Phase 0: Revision Scope Setup
+## Phase 0: Scope Setup
 
-- [ ] **Identify Revision Constraints**
+- [ ] **Identify Task Constraints**
 
-Identify the target audience, journal or proposal format, word limit, and required tone before revising.
+Identify the target audience, journal or proposal format, word limit, required tone, requested mode, and output format before revising or reviewing.
+
+Use the supplied constraints and reasonable defaults; ask only when missing information affects the task materially. Explicit user and venue requirements take precedence over stylistic defaults. Apply the checklist as suggestions in review mode.
 
 - [ ] **Preserve Technical Meaning**
 
@@ -16,9 +18,11 @@ Preserve the author's intended technical meaning. Do not improve style by changi
 
 Decision rule: If a revision changes the scope, certainty, mechanism, temperature range, material system, or causal relationship of the original claim, flag it instead of silently rewriting it.
 
-Bad: "The data proves that cryogenic operation eliminates current collapse."
+Source: "The data proves that cryogenic operation eliminates current collapse."
 
-Good: "The data indicates reduced current collapse under the tested conditions."
+With supplied measurements showing a reduction but a nonzero residual: "The data indicate reduced current collapse under the tested conditions."
+
+Without those measurements: flag "proves" and "eliminates" for verification. Do not infer a reduction or change the reported outcome merely to soften the wording.
 
 ## Phase 1: Precision and Clarity Verification
 
@@ -62,7 +66,9 @@ Identify highly domain-specific jargon. Provide a brief, seamless, in-line expla
 
 - [ ] **Remove Orphan Abbreviations**
 
-Delete acronyms or defined concepts if the term only appears once in the entire text.
+Remove an unused acronym definition while retaining the spelled-out term and its scientific content. Check the supplied document, including captions and tables, before treating an acronym as unused. For an excerpt, limit the conclusion to that excerpt.
+
+Example: "Long-term potentiation (LTP) strengthens synaptic connections" becomes "Long-term potentiation strengthens synaptic connections" when LTP is not used again.
 
 ## Phase 2: Conciseness and Flow Engineering
 
@@ -84,11 +90,11 @@ Good: "Property X improves outcome Y under [verified condition]."
 
 - [ ] **Verify Sentence Purpose**
 
-Evaluate every sentence individually. Delete "orphan facts", even if technically true, if they do not actively advance the core argument or provide immediate, necessary context.
+Evaluate every sentence individually. Delete or relocate an "orphan fact" when the available context establishes that it does not advance the argument or provide necessary context. If its relevance is unclear because context is missing, retain it and flag the connection for clarification.
 
-Decision rule: A sentence should define the problem, justify the approach, explain evidence, interpret results, state a limitation, or advance the conclusion. If it does none of these, delete or relocate it.
+Decision rule: A sentence should define the problem, justify the approach, explain evidence, interpret results, state a limitation, or advance the conclusion. Use the full supplied context to judge its role before deleting it.
 
-Example: A historical detail about a material should be removed unless it directly explains the present experiment, design choice, or research gap.
+Example: Remove a historical detail when the supplied context establishes that it is unrelated to the experiment, design choice, or research gap. If only an excerpt is available and its role is uncertain, retain it and ask the author to clarify its relevance.
 
 - [ ] **Remove Argument Echoing**
 
@@ -108,15 +114,17 @@ Acceptable: "The measured resistance increased after thermal cycling. Therefore,
 
 - [ ] **Strip Hyperbole**
 
-Delete subjective, exaggerated, or non-scientific adjectives, such as "exceptional", "first-ever", "unprecedented", and "perfect".
+Remove subjective praise and rhetorical exaggeration that add no technical meaning. Evaluate substantive priority or performance claims, such as "first-ever", "unprecedented", or "perfect", against evidence before changing them. Flag unsupported claims; preserve supported technical meanings and report substantive changes in the revision log.
 
 - [ ] **Calibrate Scientific Certainty (Hedging)**
 
-Replace absolute verbs, such as "proves" and "guarantees", with precise, empirically appropriate verbs, such as "demonstrates", "indicates", and "suggests", unless dealing with pure mathematical certainty.
+Calibrate verbs such as "proves" and "guarantees" to the supplied evidence. Use "demonstrates", "indicates", or "suggests" only when the resulting level of certainty is supported; retain mathematically established certainty. If the evidence is unavailable, flag the wording rather than choosing a weaker scientific claim by default.
 
 Bad: "The data proves that mechanism X causes outcome Y."
 
-Good: "The data indicates that mechanism X contributes to outcome Y."
+If the supplied evidence supports the causal relationship: "The data indicate that mechanism X causes outcome Y."
+
+If causality itself is unresolved, flag it for verification. Substituting "contributes to" or "is associated with" changes the claim and also requires support.
 
 - [ ] **Enforce Objective Active Voice**
 
@@ -152,7 +160,7 @@ Good: "Existing studies report [known condition], but do not quantify [specific 
 
 Check all factual claims, baseline metrics, and novelty statements to ensure they are anchored by appropriate references.
 
-Action: If an author claims a method is "novel" or "first-of-its-kind", ensure the preceding literature is accurately cited and contextualized to prove the gap. Additionally, check the publication years of these cited references to verify that the comparison is against recent, state-of-the-art work rather than outdated literature.
+Action: For "novel" or "first-of-its-kind" claims, check relevant prior work and recent competing methods. Retain relevant foundational references; publication year alone does not establish relevance or superiority. Report the scope of literature actually inspected, and flag an unverified priority claim when coverage is insufficient.
 
 Decision rule: Claims about prior work, performance benchmarks, material properties, mechanisms, and novelty require citations unless they are directly supported by data presented in the same text.
 
@@ -183,7 +191,7 @@ Confirm that citations support the specific claim being made, not just the gener
 
 Bad: "Cryogenic operation improves reliability [1]." Citation [1] only describes cryogenic measurement methods.
 
-Good: "Cryogenic operation requires specialized measurement methods [1]."
+Suggested action: Flag that [1] does not support the reliability claim and request supporting evidence or an author-approved correction. Do not replace the claim with a different statement simply because [1] supports that statement.
 
 - [ ] **Cross-Examine Data Consistency**
 
@@ -207,23 +215,25 @@ Decision rule: Do not convert correlation into causation, limited measurements i
 
 Bad: "The reduced resistance proves that the interface mechanism controls device reliability."
 
-Good: "The reduced resistance is consistent with an interface-related contribution to device behavior."
+Suggested action: Flag the causal and reliability interpretations for supporting evidence. A resistance reduction alone does not supply the missing link in this example; do not substitute an interface-related interpretation unless the supplied evidence supports it.
 
 - [ ] **Audit Multi-Level Flow and Logic**
 
 Perform a final logic-flow pass at the sentence, paragraph, and section levels. Ensure each sentence connects to the preceding and following context rather than reading as an isolated fact. Confirm that each paragraph has a clear internal progression, and that each section advances the larger argument in a coherent order.
 
-Decision rule: A technically correct sentence should still be revised or relocated if its relationship to the surrounding argument is unclear.
+Decision rule: A technically correct sentence can still need a clearer connection to its context. Revise or relocate it when the relationship is supported; otherwise retain it and flag the missing connection.
 
-Bad: "The device was measured at 77 K. Gallium nitride has a wide bandgap. The packaging parasitics were reduced."
+Connect only relationships stated in the source or supported by available evidence. If the connection is missing, flag it or suggest relocation; do not invent a mechanism, experimental purpose, or causal bridge to make the prose flow.
 
-Good: "The device was measured at 77 K to evaluate low-temperature operation. In this regime, gallium nitride's wide bandgap supports high-field operation, while reduced packaging parasitics help isolate the device-level response."
+Before: "The resistance increased from 10 ohms to 15 ohms. This increase occurred after thermal cycling. The cause of the increase was not determined."
+
+After: "After thermal cycling, the resistance increased from 10 ohms to 15 ohms. The cause of this increase was not determined."
 
 ## Phase 5: Final Output Audit
 
-- [ ] **Produce a Revision Log**
+- [ ] **Produce Mode-Appropriate Output Summary**
 
-Produce a concise revision log identifying major changes to claims, structure, terminology, and evidence support.
+For `revision` mode, produce a concise revision log identifying major changes to claims, structure, terminology, and evidence support. For `review` mode, produce grouped comments or suggestions without implying that edits were already applied.
 
 Example revision log:
 
@@ -233,4 +243,10 @@ Example revision log:
 
 - [ ] **Perform Final Accuracy and Prose Review**
 
-Re-read the revised text once for scientific accuracy and once for prose quality.
+For `revision` mode, re-read the revised text once for scientific accuracy and once for prose quality. For `review` mode, re-read the comments or suggestions once to ensure they are actionable, evidence-bounded, and do not introduce unsupported claims.
+
+- [ ] **Verify Output Integrity and Check Coverage**
+
+For document files, confirm that the original is unchanged, the new file opens, and comments point to the intended text. In review mode, verify that the manuscript body is unchanged. In revision mode, compare against the source for unintended changes to claims, numerical values, citations, equations, and other document content. Inspect rendered layout when tools permit and disclose conversion or validation limitations.
+
+Distinguish completed checks from those not applicable to the supplied material and those blocked by unavailable evidence. Report the latter under `Needs Verification`; do not claim a full-manuscript or literature audit when only an excerpt or partial sources were available.
