@@ -10,13 +10,13 @@ Example sentences in this checklist illustrate editing patterns. Do not treat th
 
 Identify the target audience, journal or proposal format, word limit, required tone, requested mode, and output format before revising or reviewing.
 
-Use the supplied constraints and reasonable defaults; ask only when missing information affects the task materially. Explicit user and venue requirements take precedence over stylistic defaults. Apply the checklist as suggestions in review mode.
+Use the supplied constraints and reasonable defaults; ask only when missing information affects the task materially. Explicit user and venue requirements take precedence over stylistic defaults. Apply the checklist as suggestions in review mode. For a narrowly scoped task, consider phases in order but apply only relevant items; do not add unrelated edits or verification requests.
 
 - [ ] **Preserve Technical Meaning**
 
 Preserve the author's intended technical meaning. Do not improve style by changing claims beyond the available evidence.
 
-Decision rule: If a revision changes the scope, certainty, mechanism, temperature range, material system, or causal relationship of the original claim, flag it instead of silently rewriting it.
+Decision rule: Change the scope, certainty, mechanism, conditions, material system, or causal relationship only when evidence supports the correction, and record the correction and support in the revision log. Otherwise retain the claim and flag the unresolved issue.
 
 Source: "The data proves that cryogenic operation eliminates current collapse."
 
@@ -28,11 +28,11 @@ Without those measurements: flag "proves" and "eliminates" for verification. Do 
 
 - [ ] **Specify Vague Language**
 
-Scan for open-ended statements and replace them with exact parameters or specific context.
+Replace open-ended statements with parameters or context supported by the supplied material or an inspected source. If specificity is unavailable, flag what is missing rather than inventing it.
 
 Bad: "This is an unresolved problem."
 
-Good: "The scaling behavior remains unquantified under the tested operating conditions."
+With supporting context: "The scaling behavior remains unquantified under [verified operating conditions]."
 
 - [ ] **Resolve Ambiguous Adjectives**
 
@@ -43,6 +43,8 @@ Example: Change "fragile" to "mechanically brittle", "phase unstable", or "posse
 - [ ] **Quantify Qualitative Adverbs ("Show, Don't Tell")**
 
 Replace qualitative descriptors with exact metrics, percentages, or mathematical orders of magnitude when those values are provided.
+
+Distinguish rhetorical "significantly" from statistical significance. Preserve supported statistical meaning, uncertainty, and test information; do not infer significance from effect size alone.
 
 Bad: "The measured response changes significantly at low temperature."
 
@@ -126,15 +128,13 @@ If the supplied evidence supports the causal relationship: "The data indicate th
 
 If causality itself is unresolved, flag it for verification. Substituting "contributes to" or "is associated with" changes the claim and also requires support.
 
-- [ ] **Enforce Objective Active Voice**
+- [ ] **Prefer Objective Active Voice**
 
-Rewrite first-person pronouns, such as "we" and "I", and clunky passive voice, such as "It was demonstrated that". Make the data, the model, or the literature the active subject of the sentence.
+Prefer the data, model, method, or literature as the active subject. Preserve first person when requested by the user or venue and retain passive voice when it expresses the intended focus more clearly. Preserve the actual source of evidence; a voice change must not turn a calculation into an experiment.
 
-Bad: "It was demonstrated that condition X exacerbates response Y."
+Before: "It was demonstrated by the model that condition X exacerbates response Y."
 
-Bad: "We demonstrated that condition X exacerbates response Y."
-
-Good: "Empirical testing demonstrates that condition X exacerbates response Y."
+After: "The model demonstrates that condition X exacerbates response Y."
 
 - [ ] **Convert Bullets to Natural Prose**
 
@@ -142,13 +142,13 @@ Transform bullet-heavy explanations into cohesive paragraph flow where prose is 
 
 - [ ] **Remove Endless Dashes and Hyphens**
 
-Break up long, disjointed clauses bridged by dashes into clear, properly punctuated, separate sentences.
+Break up long, disjointed clauses bridged by dashes into clear, properly punctuated sentences. Preserve grammatical compound-word hyphens, minus signs, and range notation.
 
 ## Phase 4: Scientific Rigor and Structural Integrity Verification
 
 - [ ] **Validate Problem Statements**
 
-Ensure the core research gap is rooted in established physics or documented literature. Flag and rewrite any contrived, "strawman" problems that do not reflect actual scientific or engineering challenges.
+Check the core research gap against relevant disciplinary theory, data, or inspected literature. Flag unsupported or misrepresented gaps; rewrite only when that evidence supports the replacement. Missing literature access is not evidence that a problem is contrived.
 
 Decision rule: A valid problem statement should identify what remains unknown, why existing methods do not resolve it, and why the gap matters scientifically or technically.
 
@@ -179,7 +179,7 @@ Example:
 
 Check that limitations and boundary conditions are stated where the evidence does not support general conclusions.
 
-Decision rule: When a conclusion depends on a specific temperature range, bias condition, geometry, sample size, measurement setup, or model assumption, state that boundary explicitly.
+Decision rule: When a conclusion depends on a specific temperature range, bias condition, geometry, sample size, measurement setup, or model assumption, state that boundary when supported by the supplied evidence. If the boundary is unknown, flag it rather than inventing a restriction.
 
 Bad: "The device is stable at cryogenic temperatures."
 
@@ -195,7 +195,7 @@ Suggested action: Flag that [1] does not support the reliability claim and reque
 
 - [ ] **Cross-Examine Data Consistency**
 
-Cross-reference all numerical values, percentages, and metrics mentioned in the text against the data presented in the accompanying figures and tables to guarantee exact alignment. Verify that mathematical logic is strictly sound, particularly regarding baselines.
+Cross-reference numerical values, percentages, and metrics against accompanying figures and tables. Account for units, stated rounding, and uncertainty before flagging discrepancies; a visually estimated plot value cannot establish exact equality. Verify mathematical logic, particularly comparison baselines, and preserve significant figures unless a correction is supported.
 
 Example: Ensure percentage comparisons use the correct denominator. "A shows a 20% increase from B" with B = 100 and A = 120 does not equate to "B is a 20% reduction from A" because a 20% reduction of 120 is 96, not 100.
 
@@ -205,7 +205,7 @@ Confirm that all figures and tables are numbered sequentially, such as Figure 1 
 
 - [ ] **Define Equation Variables**
 
-Audit every mathematical equation. Ensure every variable is clearly defined immediately before or after the equation appears.
+Check that each variable, symbol, and relevant unit is defined at first use or in a clearly referenced notation section. Reuse consistent definitions; redefine only when meaning or scope changes.
 
 - [ ] **Evaluate Evidence Presentation**
 
@@ -247,6 +247,6 @@ For `revision` mode, re-read the revised text once for scientific accuracy and o
 
 - [ ] **Verify Output Integrity and Check Coverage**
 
-For document files, confirm that the original is unchanged, the new file opens, and comments point to the intended text. In review mode, verify that the manuscript body is unchanged. In revision mode, compare against the source for unintended changes to claims, numerical values, citations, equations, and other document content. Inspect rendered layout when tools permit and disclose conversion or validation limitations.
+For document files, confirm that the original is unchanged, the new file opens, and comments point to the intended text. In review mode, verify that the manuscript body is unchanged. In revision mode, compare against the source for unintended changes to claims, numerical values, citations, equations, figures, and tables. Check that existing comments and tracked changes survived. Inspect rendered layout when tools permit and disclose conversion or validation limitations.
 
-Distinguish completed checks from those not applicable to the supplied material and those blocked by unavailable evidence. Report the latter under `Needs Verification`; do not claim a full-manuscript or literature audit when only an excerpt or partial sources were available.
+Distinguish completed checks from those not applicable, outside the user's requested scope, or blocked by unavailable evidence. Report consequential blocked checks under `Needs Verification`; do not claim a full-manuscript or literature audit when only an excerpt or partial sources were available.

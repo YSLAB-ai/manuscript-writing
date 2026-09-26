@@ -23,7 +23,7 @@ Both modes read `references/revision-checklist.md` before acting and follow the 
 
 ![AI detector smoke test](assets/detector-check.png)
 
-In the user-reported GPTZero check for the example below, the original paragraph was reported as `100% AI-written`, while the revised paragraph was reported as human-written. That before/after result is a useful smoke test for what the checklist targets: unsupported praise, metaphor-heavy explanations, overconfident causality, missing citation boundaries, and disconnected fact-stacking.
+In a user-reported GPTZero check of an earlier revision of this example, the original paragraph was reported as `100% AI-written`, while that revision was reported as human-written. The current example has since changed and has not been retested. The generated graphic illustrates the reported result; it is not a detector screenshot or a reproducible benchmark. The checklist targets unsupported praise, metaphor-heavy explanations, overconfident causality, missing citation boundaries, and disconnected fact-stacking.
 
 This is not a promise that every output will pass any detector, and it is not a claim that detector scores prove authorship. GPTZero's own support documentation describes AI-detection results as probabilistic and advises against using a detector result as the only proof for academic punishment or discipline. Use this section as a practical "less AI slop" demonstration, not as an authorship guarantee. See GPTZero's note on [interpreting AI-detection results](https://support.gptzero.me/articles/7549392421-how-do-i-interpret-results-from-gptzero-s-advanced-sentence-scanning).
 
@@ -33,7 +33,7 @@ The image below demonstrates `review` mode: the source text remains unchanged wh
 
 ![manuscript-writing review demo](assets/demo-review.png)
 
-The paragraph below is a user-provided example of AI-written prose. The revised version demonstrates `revision` mode under the current checklist: preserve technical meaning, remove hyperbole, hedge unsupported causality, permit logical transitions, and flag claims that require citations. Citation placeholders mark unresolved verification needs; they do not add evidence.
+The paragraph below is a user-provided example of AI-written prose. The revision demonstrates editing with no supporting sources supplied: remove rhetorical flourishes, preserve the source's scientific claims, and flag what needs verification. The retained claims are not verified neuroscience or publication-ready conclusions. Citation placeholders do not add evidence or resolve the listed issues.
 
 ### Before
 
@@ -47,19 +47,19 @@ The paragraph below is a user-provided example of AI-written prose. The revised 
 
 - **Strip hyperbole**
   - Flagged text: "remarkable", "intricate", "elegant biological symphony"
-  - Suggested action: Replace subjective praise with specific mechanisms.
+  - Suggested action: Remove subjective praise; add specific mechanisms only when supported by available evidence.
 
 - **Explain or remove metaphors**
   - Flagged text: "memory librarian", "hard-wiring"
-  - Suggested action: Use mechanistic terms or define the analogy briefly.
+  - Suggested action: Retain the explanation already present in the source; do not invent a mechanistic replacement for an unsupported analogy.
 
 - **Calibrate certainty**
   - Flagged text: "which is why we vividly remember"
-  - Suggested action: Hedge unless cited evidence supports the causal claim.
+  - Suggested action: Flag the causal claim for evidence. Change its certainty only when evidence supports the new wording.
 
 - **Verify numerical claims**
   - Flagged text: "billions of neurons"
-  - Suggested action: Cite the magnitude or remove it.
+  - Suggested action: Request evidence for the magnitude and its scope. Do not silently replace the number or remove a substantive claim.
 
 - **Use transitions logically**
   - Flagged text: "In short"
@@ -71,30 +71,31 @@ The paragraph below is a user-provided example of AI-written prose. The revised 
 
 - **Audit multi-level flow and logic**
   - Flagged text: the paragraph sequence moves from sensory encoding to working memory, hippocampal consolidation, synaptic plasticity, emotional modulation, and cortical distribution.
-  - Suggested action: Add sentence-to-sentence links so these claims read as one process rather than separate facts.
+  - Suggested action: Clarify relationships supported by the source. Flag missing relationships rather than inventing a single sequence or causal connection.
 
 ### Revision Mode Output
 
-> Memory formation transforms sensory experience into knowledge, emotional associations, and skills. The process begins when sensory inputs are converted into electrical and chemical neural signals. Some of this information can be maintained briefly in short-term or working memory, a process associated with the prefrontal cortex [citation needed]. For information to persist beyond this temporary state, it must undergo encoding and consolidation. The hippocampus supports this transition by indexing new experiences and linking them to existing knowledge [citation needed].
+> Memory formation transforms experiences into lasting knowledge, emotions, and skills. It begins the instant we perceive sensory inputs, which are rapidly converted into electrical and chemical signals that travel along neural pathways [citation needed]. These signals first enter short-term or working memory, a temporary store supported by the prefrontal cortex [citation needed]. For information to endure, it must undergo encoding and consolidation. The hippocampus coordinates this process by indexing new experiences and linking them to existing knowledge [citation needed].
 >
-> These systems-level changes depend on cellular mechanisms. Synaptic plasticity allows synaptic connections to strengthen or weaken over time. When an experience is repeated or receives attention, synaptic efficacy can increase through mechanisms such as long-term potentiation (LTP) [citation needed]. Emotional events can receive additional reinforcement from the amygdala, which may help explain stronger recall of major life events [citation needed]. Over hours to days, especially during deep sleep, initially fragile memory traces can stabilize and become distributed across the cortex [citation needed].
+> At the cellular level, memory formation relies on synaptic plasticity, the strengthening or weakening of connections between neurons [citation needed]. When an experience is repeated or receives close attention, synapses fire more efficiently through long-term potentiation [citation needed]. Emotional events receive additional reinforcement from the amygdala, which explains vivid recall of major life events [citation needed]. Over hours and days, especially during deep sleep, these memory traces stabilize and become distributed across the cortex for long-term storage [citation needed].
 >
-> In short, memory formation links sensory encoding, temporary maintenance, consolidation, synaptic adaptation, emotional modulation, and cortical distribution. These connected processes convert sensory experience into information that can be maintained, consolidated, and later recalled.
+> In short, every memory results from billions of neurons communicating, adapting, and reorganizing [citation needed].
 
 ### Revision Log
 
 - Removed subjective intensifiers and metaphor-heavy phrasing.
-- Replaced broad identity-focused language with evidence-bounded descriptions drawn from the source paragraph.
-- Hedged causal statements about emotional salience and recall.
-- Kept a logical summary transition where it accurately connects the conclusion to the preceding paragraph.
-- Added sentence-to-sentence links so the revision reads as a connected process rather than isolated facts.
-- Added citation placeholders instead of inventing support.
+- Used explanations already present in the source in place of the librarian and hard-wiring metaphors.
+- Removed the unused abbreviation after long-term potentiation.
+- Kept the systems-to-cellular paragraph transition without adding a new causal bridge.
+- Retained unresolved scientific claims and marked them for verification rather than treating softer wording as a correction.
 
 ### Needs Verification
 
-- Add citations for the roles of working memory, the prefrontal cortex, hippocampal consolidation, synaptic plasticity, LTP, amygdala modulation, and sleep-dependent consolidation.
+- Verify the asserted sequence from perception to working memory and consolidation, including the scope of the hippocampus and prefrontal-cortex claims.
+- Verify the description of synapses firing more efficiently, its relationship to long-term potentiation, and the claimed causal explanation for emotional recall.
+- Verify the timing, sleep-stage, and cortical-storage claims and the assertion that every memory involves billions of neurons.
 - Confirm whether the paragraph should remain general or be narrowed to a specific memory type, organism, method, or evidence base.
-- Verify whether the intended audience needs simplified definitions for LTP, consolidation, and cortical distribution.
+- Supply references for retained scientific claims before treating this as a publication-ready revision.
 
 ## Compatibility
 
