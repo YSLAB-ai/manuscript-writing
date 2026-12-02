@@ -1,4 +1,4 @@
 interface:
   display_name: "Manuscript Writing"
   short_description: "Revise or review academic manuscripts"
-  default_prompt: "Use $manuscript-writing to revise this academic manuscript for precision, concision, and scientific rigor."
+  default_prompt: "Use $manuscript-writing to revise this manuscript so readers can follow the argument from one paragraph to the next. Preserve the author's meaning, voice, and level of certainty."

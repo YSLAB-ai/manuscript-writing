@@ -8,16 +8,16 @@
 
 `manuscript-writing` is an installable `SKILL.md` skill for revising and reviewing scientific, technical, and academic writing.
 
-A few years ago, dissertation polishing meant a committee comment, a reference manager, and a 2 a.m. argument with Track Changes. This repo plays the toughest committee member for your AI assistant: every claim gets questioned, every vague flourish gets circled, and only evidence-bounded prose gets to walk across the stage.
+Use it for a full manuscript review or a targeted edit. The editor works at the paragraph level, keeping the explanation readers need to follow what the author found, why it matters, and what remains uncertain. It removes needless repetition and ornate wording and clarifies terms that only make sense to someone who saw the drafting notes.
 
 ## What It Does
 
 This skill has two modes:
 
 - `revision`: edits the manuscript or supplied text directly. For `.doc`, `.docx`, or `.pdf` inputs, it creates a new revised document and leaves the original unchanged; comments are reserved for unresolved verification needs, rationale, or author questions.
-- `review`: comments on issues without editing the source. For pasted text, it lists actionable suggestions. For `.doc`, `.docx`, or `.pdf` inputs, it creates a new commented document with suggested revisions in the comments.
+- `review`: comments on issues without editing the source. For pasted text, it lists actionable suggestions. For `.doc`, `.docx`, or `.pdf` inputs, it places suggestions in a new commented copy when annotations are available. Otherwise, it provides a separate review report with quoted passages and locations.
 
-Both modes read `references/revision-checklist.md` before acting and follow the checklist sequentially. The skill uses verified facts only and flags unavailable evidence under `Needs Verification`.
+Both modes read `references/revision-checklist.md` before acting and apply the relevant checks in order. Factual additions and corrections require evidence. When support is missing, preserve the author's claim. By default, verification notes go under `Needs Verification` for pasted text or in anchored comments for document files. Report limitations affecting the whole task once at delivery. A request for revised text alone returns just the passage.
 
 ## AI Slop Smoke Test
 
@@ -33,7 +33,7 @@ The image below demonstrates `review` mode: the source text remains unchanged wh
 
 ![manuscript-writing review demo](assets/demo-review.png)
 
-The paragraph below is a user-provided example of AI-written prose. The revision demonstrates editing with no supporting sources supplied: remove rhetorical flourishes, preserve the source's scientific claims, and flag what needs verification. The retained claims are not verified neuroscience or publication-ready conclusions. Citation placeholders do not add evidence or resolve the listed issues.
+This example treats the supplied text as a complete, standalone passage. The user supplied AI-written prose without supporting sources. The revision removes rhetorical flourishes, preserves the author's scientific claims, and flags what needs verification. The verification notes identify the retained claims that still need sources.
 
 ### Before
 
@@ -45,13 +45,7 @@ The paragraph below is a user-provided example of AI-written prose. The revision
 
 ### Review Mode Comments
 
-- **Strip hyperbole**
-  - Flagged text: "remarkable", "intricate", "elegant biological symphony"
-  - Suggested action: Remove subjective praise; add specific mechanisms only when supported by available evidence.
-
-- **Explain or remove metaphors**
-  - Flagged text: "memory librarian", "hard-wiring"
-  - Suggested action: Retain the explanation already present in the source; do not invent a mechanistic replacement for an unsupported analogy.
+#### Needs Verification
 
 - **Calibrate certainty**
   - Flagged text: "which is why we vividly remember"
@@ -61,30 +55,40 @@ The paragraph below is a user-provided example of AI-written prose. The revision
   - Flagged text: "billions of neurons"
   - Suggested action: Request evidence for the magnitude and its scope. Do not silently replace the number or remove a substantive claim.
 
-- **Use transitions logically**
-  - Flagged text: "In short"
-  - Suggested action: Keep the transition only if the sentence accurately summarizes the preceding evidence; revise the overgeneralized claim.
-
 - **Verify citation coverage**
   - Flagged text: claims about working memory, hippocampus, LTP, amygdala, sleep, and cortical distribution
   - Suggested action: Add citations or mark these claims as needing verification.
+
+#### Flow and style
 
 - **Audit multi-level flow and logic**
   - Flagged text: the paragraph sequence moves from sensory encoding to working memory, hippocampal consolidation, synaptic plasticity, emotional modulation, and cortical distribution.
   - Suggested action: Clarify relationships supported by the source. Flag missing relationships rather than inventing a single sequence or causal connection.
 
+- **Use transitions logically**
+  - Flagged text: "In short"
+  - Suggested action: Keep "In short" only if the final sentence summarizes the preceding passage.
+
+- **Strip hyperbole**
+  - Flagged text: "remarkable", "intricate", "elegant biological symphony"
+  - Suggested action: Remove subjective praise; add specific mechanisms only when supported by available evidence.
+
+- **Explain or remove metaphors**
+  - Flagged text: "memory librarian", "hard-wiring"
+  - Suggested action: Retain the explanation already present in the source; do not invent a mechanistic replacement for an unsupported analogy.
+
 ### Revision Mode Output
 
-> Memory formation transforms experiences into lasting knowledge, emotions, and skills. It begins the instant we perceive sensory inputs, which are rapidly converted into electrical and chemical signals that travel along neural pathways [citation needed]. These signals first enter short-term or working memory, a temporary store supported by the prefrontal cortex [citation needed]. For information to endure, it must undergo encoding and consolidation. The hippocampus coordinates this process by indexing new experiences and linking them to existing knowledge [citation needed].
+> Memory formation in the human brain transforms experiences into lasting knowledge, emotions, and skills. It begins the instant we perceive sensory inputs, which are rapidly converted into electrical and chemical signals that travel along neural pathways. These signals first enter short-term or working memory, a temporary store supported by the prefrontal cortex. For information to endure, it must undergo encoding and consolidation. The hippocampus coordinates this process by indexing new experiences and linking them to existing knowledge.
 >
-> At the cellular level, memory formation relies on synaptic plasticity, the strengthening or weakening of connections between neurons [citation needed]. When an experience is repeated or receives close attention, synapses fire more efficiently through long-term potentiation [citation needed]. Emotional events receive additional reinforcement from the amygdala, which explains vivid recall of major life events [citation needed]. Over hours and days, especially during deep sleep, these memory traces stabilize and become distributed across the cortex for long-term storage [citation needed].
+> At the cellular level, memory formation relies on synaptic plasticity, the strengthening or weakening of connections between neurons. When an experience is repeated or receives close attention, synapses fire more efficiently through long-term potentiation, essentially “hard-wiring” the memory into neural circuits. Emotional events receive additional reinforcement from the amygdala, which explains why we vividly remember where we were during major life events. Over hours and days, especially during deep sleep, these fragile memory traces stabilize and become distributed across the cortex for long-term storage.
 >
-> In short, every memory results from billions of neurons communicating, adapting, and reorganizing [citation needed].
+> In short, every memory we form results from billions of neurons communicating, adapting, and reorganizing.
 
 ### Revision Log
 
 - Removed subjective intensifiers and metaphor-heavy phrasing.
-- Used explanations already present in the source in place of the librarian and hard-wiring metaphors.
+- Replaced “memory librarian” with the author's description of indexing experiences. Retained “hard-wiring” pending clarification of its intended meaning.
 - Removed the unused abbreviation after long-term potentiation.
 - Kept the systems-to-cellular paragraph transition without adding a new causal bridge.
 - Retained unresolved scientific claims and marked them for verification rather than treating softer wording as a correction.
@@ -92,10 +96,9 @@ The paragraph below is a user-provided example of AI-written prose. The revision
 ### Needs Verification
 
 - Verify the asserted sequence from perception to working memory and consolidation, including the scope of the hippocampus and prefrontal-cortex claims.
-- Verify the description of synapses firing more efficiently, its relationship to long-term potentiation, and the claimed causal explanation for emotional recall.
-- Verify the timing, sleep-stage, and cortical-storage claims and the assertion that every memory involves billions of neurons.
-- Confirm whether the paragraph should remain general or be narrowed to a specific memory type, organism, method, or evidence base.
-- Supply references for retained scientific claims before treating this as a publication-ready revision.
+- Clarify what “hard-wiring” means here and what evidence links long-term potentiation to the stated change in firing and memory persistence. Verify the proposed explanation for remembering where an emotional event occurred.
+- Specify what “fragile” means for these memory traces. Verify the timing, sleep-stage, and cortical-storage claims and the estimate of billions of neurons per memory.
+- Check whether studies supporting this claim cover the human memory types included in the closing phrase “every memory we form.”
 
 ## Compatibility
 
@@ -172,7 +175,7 @@ Create a new revised document. Apply supported edits in the text, keep my origin
 For Claude Code:
 
 ```text
-/manuscript-writing revision mode: edit this paragraph for academic precision and concision.
+/manuscript-writing revision mode: help readers follow the reasoning in this paragraph and preserve its technical meaning.
 ```
 
 ### Review Mode

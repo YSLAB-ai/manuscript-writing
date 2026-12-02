@@ -11,7 +11,7 @@ Thank you for improving `manuscript-writing`.
 
 ## Contribution Rules
 
-- Use verified facts only.
+- Support factual additions and corrections with evidence. When an example retains an unresolved author claim, identify what needs verification.
 - Do not add fabricated citations, benchmarks, novelty claims, or domain claims.
 - Keep examples clearly labeled as examples unless they are backed by citations.
 - Preserve the two public modes: `revision` applies edits; `review` provides suggestions in chat or document comments. Both modes create a new output file for document inputs and preserve the original.

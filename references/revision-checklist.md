@@ -1,6 +1,6 @@
 # Academic Writing Revision Checklist
 
-Use this checklist strictly and sequentially when revising or reviewing scientific and academic texts. The goal is to maximize precision, conciseness, logical cohesion, and scientific rigor while preserving verified meaning.
+Consider the phases in order. Apply the checks relevant to the requested task and genre. Preserve the author's meaning, including claims that need verification.
 
 Example sentences in this checklist illustrate editing patterns. Do not treat their technical content as verified facts or insert them into a manuscript unless the manuscript or cited evidence supports them.
 
@@ -8,13 +8,13 @@ Example sentences in this checklist illustrate editing patterns. Do not treat th
 
 - [ ] **Identify Task Constraints**
 
-Identify the target audience, journal or proposal format, word limit, required tone, requested mode, and output format before revising or reviewing.
+Identify the intended reader, the purpose of the document, and any constraints on format, length, or tone.
 
 Use the supplied constraints and reasonable defaults; ask only when missing information affects the task materially. Explicit user and venue requirements take precedence over stylistic defaults. Apply the checklist as suggestions in review mode. For a narrowly scoped task, consider phases in order but apply only relevant items; do not add unrelated edits or verification requests.
 
 - [ ] **Preserve Technical Meaning**
 
-Preserve the author's intended technical meaning. Do not improve style by changing claims beyond the available evidence.
+Before a substantive edit, identify the main point of the passage and the role of its examples, methods, and supporting results. Preserve the relative emphasis, including which outcomes are primary, optional, or conditional. Use explicit author clarifications or a version the author designates as authoritative to resolve intent. Flag consequential ambiguities that remain.
 
 Decision rule: Change the scope, certainty, mechanism, conditions, material system, or causal relationship only when evidence supports the correction, and record the correction and support in the revision log. Otherwise retain the claim and flag the unresolved issue.
 
@@ -46,9 +46,7 @@ Replace qualitative descriptors with exact metrics, percentages, or mathematical
 
 Distinguish rhetorical "significantly" from statistical significance. Preserve supported statistical meaning, uncertainty, and test information; do not infer significance from effect size alone.
 
-Bad: "The measured response changes significantly at low temperature."
-
-Good: "The measured response changes by [verified value] at [verified temperature range]."
+If “significantly” is rhetorical and the measurements are supplied, “The measured response changes significantly at low temperature” can become “The measured response changes by [verified value] at [verified temperature range].” If the author reports statistical significance, retain the supported statistical finding alongside any reported effect size.
 
 - [ ] **Standardize Terminology**
 
@@ -62,55 +60,51 @@ Bad: "Completely eliminate", "absolutely essential", "future potential", "new in
 
 Good: "Eliminate", "essential", "potential", "innovation".
 
-- [ ] **Explain Niche Jargon**
+- [ ] **Write for the Intended Reader**
 
-Identify highly domain-specific jargon. Provide a brief, seamless, in-line explanation for readers outside the immediate sub-field.
+Read the passage as a member of its intended audience without access to the drafting conversation. Keep useful technical terms and explain unfamiliar ones when their meaning is supported. When a private label carries substantive meaning, describe the action, object, or condition it denotes using the supplied context. If the meaning is unclear, retain the phrase and flag it for clarification in the requested feedback. Keep drafting chatter and revision rationale out of reader-facing prose unless the deliverable itself calls for them.
+
+For example, if the author explains that “cleared records” are entries checked by two cataloguers, a public report can say “entries checked by two cataloguers.” Without that clarification or equivalent support, the editor cannot tell whether “cleared” means checked, approved, or released.
 
 - [ ] **Remove Orphan Abbreviations**
 
-Remove an unused acronym definition while retaining the spelled-out term and its scientific content. Check the supplied document, including captions and tables, before treating an acronym as unused. For an excerpt, limit the conclusion to that excerpt.
+For a complete manuscript, check the text, captions, and tables for later uses. Assess a standalone text, such as an independently read abstract, within its own scope. If the acronym is unused within that scope, remove the parenthetical acronym and retain the spelled-out term. In an excerpt from a larger manuscript, keep the definition when later usage cannot be checked.
 
 Example: "Long-term potentiation (LTP) strengthens synaptic connections" becomes "Long-term potentiation strengthens synaptic connections" when LTP is not used again.
 
-## Phase 2: Conciseness and Flow Engineering
+## Phase 2: Paragraph Flow and Plain Language
 
-- [ ] **Convert Nominalizations to Strong Verbs**
+- [ ] **Develop the Paragraph**
 
-Find core actions hidden inside nouns and convert them to direct verbs to propel the sentence forward.
+Read the paragraph as a whole before polishing individual sentences. Identify the question it answers and where the reader may lose the thread. For example, when a passage moves from a finding to a proposed test, the reader may need to know which question the finding leaves open. Restore or write a connecting sentence when the source supplies that relationship. If the relationship is uncertain, retain that uncertainty or flag it for the author.
 
-Bad: "The model provides an estimation of the channel temperature."
+Draft: “We log when each parcel leaves the warehouse. We log when it is delivered. We want to know where delays occur. We plan to record when it reaches the depot.”
 
-Good: "The model estimates the channel temperature."
+Revision: “The dispatch and delivery records give us the total transit time for each parcel. On their own, those records cannot tell us how much of that time elapsed before the parcel reached the depot. We therefore plan to record its arrival there so we can examine the two legs separately.”
 
-- [ ] **Combine into "Property/Action -> Consequence" Structures**
+Choose sentence forms to express the relationships. A condition can introduce a conclusion, related steps can share a sentence, and an important result may deserve a short sentence of its own. Repeated subject–verb openings can obscure how ideas build, even when each sentence is clear. Keep parallel structure when readers need to scan comparable items, responsibilities, or instructions. A direct verb helps when a noun construction obscures the action.
 
-Merge fragmented sentences and remove excessive bridging phrases. Combine statements of fact directly with their resulting impact.
+- [ ] **Preserve the Point When Combining Sentences**
 
-Bad: "The material has property X. This property improves outcome Y."
+When tightening a passage, preserve what was found, why the author presents it, and any condition on the inference. Combine sentences only when the relationship and the subject of each claim remain clear. If a word limit forces a choice, trim incidental detail before cutting the author's central implication. If the source leaves the implication open, keep it open.
 
-Good: "Property X improves outcome Y under [verified condition]."
+For example, an author writes, “Both explanations predict the first observation. Their predictions diverge later. Later observations could distinguish them if the difference is detectable.” A concise revision is “Both explanations predict the first observation, but later observations could distinguish them if they resolve the difference between the predictions.”
 
 - [ ] **Verify Sentence Purpose**
 
-Evaluate every sentence individually. Delete or relocate an "orphan fact" when the available context establishes that it does not advance the argument or provide necessary context. If its relevance is unclear because context is missing, retain it and flag the connection for clarification.
+Judge each sentence by its role in the surrounding paragraph. A sentence that orients the reader, explains a shift in scale, or connects two steps can be essential even when it introduces no new fact. Delete or relocate a detail when the available context establishes that it has no useful role. If its relevance is unclear because context is missing, retain it and flag the connection for clarification.
 
-Decision rule: A sentence should define the problem, justify the approach, explain evidence, interpret results, state a limitation, or advance the conclusion. Use the full supplied context to judge its role before deleting it.
+Sentences serve many purposes, including defining the problem, justifying an approach, documenting methods, interpreting results, or stating limitations. Preserve procedural details needed to reproduce the work, such as a calibration step or sampling interval. Use the full supplied context to judge a sentence's role before deleting it.
 
 Example: Remove a historical detail when the supplied context establishes that it is unrelated to the experiment, design choice, or research gap. If only an excerpt is available and its role is uncertain, retain it and ask the author to clarify its relevance.
 
-- [ ] **Remove Argument Echoing**
+- [ ] **Cut Repetition and Ornate Phrasing**
 
-Check for repetitive looping of the exact same argument across a paragraph or section. Make the point clearly once and advance the narrative.
+Cut a restatement when it repeats a point the reader has already understood. Repeating a key term can help the reader follow that same idea into the next sentence. Replace showy metaphors, inflated wording, and elaborate constructions when plainer language conveys the intended meaning. Keep necessary restatements in independently read sections such as an abstract or executive summary.
 
-- [ ] **Use Transitions Only for Clear Logical Relationships**
+- [ ] **Make Transitions Informative**
 
-Permit transition words, such as "Furthermore", "Moreover", "Additionally", "Consequently", and "Therefore", only when they accurately mark a clear logical relationship. Remove them when they merely decorate the prose or disguise a weak connection. When possible, connect sentences by linking the subject of the new sentence to the object of the previous one.
-
-Bad: "Furthermore, the device shows reduced degradation. Moreover, this behavior supports the design."
-
-Good: "The reduced degradation supports the device design."
-
-Acceptable: "The measured resistance increased after thermal cycling. Therefore, the analysis treats cycling as a stress condition rather than a neutral storage interval."
+Choose the transition that tells the reader how the next thought relates to the last. A familiar term, a clause, or a word such as “because” or “however” may be enough. When the reader also needs the reason, explain it using information supported by the source. Cut a stock transition if it adds no meaning. Adjacent facts alone establish neither cause nor purpose.
 
 ## Phase 3: Tone and Formatting Calibration
 
@@ -128,9 +122,9 @@ If the supplied evidence supports the causal relationship: "The data indicate th
 
 If causality itself is unresolved, flag it for verification. Substituting "contributes to" or "is associated with" changes the claim and also requires support.
 
-- [ ] **Prefer Objective Active Voice**
+- [ ] **Choose Voice to Fit the Emphasis**
 
-Prefer the data, model, method, or literature as the active subject. Preserve first person when requested by the user or venue and retain passive voice when it expresses the intended focus more clearly. Preserve the actual source of evidence; a voice change must not turn a calculation into an experiment.
+Choose a subject that carries the paragraph forward while keeping responsibility and the source of evidence clear. First person can clarify an author's decision. A finding or an object can remain the subject across a shift from observation to interpretation. Use active or passive voice as appropriate to the author's emphasis and the venue.
 
 Before: "It was demonstrated by the model that condition X exacerbates response Y."
 
@@ -148,9 +142,7 @@ Break up long, disjointed clauses bridged by dashes into clear, properly punctua
 
 - [ ] **Validate Problem Statements**
 
-Check the core research gap against relevant disciplinary theory, data, or inspected literature. Flag unsupported or misrepresented gaps; rewrite only when that evidence supports the replacement. Missing literature access is not evidence that a problem is contrived.
-
-Decision rule: A valid problem statement should identify what remains unknown, why existing methods do not resolve it, and why the gap matters scientifically or technically.
+When a passage argues that a research gap exists, check what the author says remains unknown and why it matters. Compare the claim with relevant theory, data, or inspected literature. If sources are unavailable, flag the gap for verification. Propose a substantive correction only when evidence supports it.
 
 Bad: "No one has studied this material carefully."
 
@@ -158,22 +150,17 @@ Good: "Existing studies report [known condition], but do not quantify [specific 
 
 - [ ] **Verify Citation Coverage**
 
-Check all factual claims, baseline metrics, and novelty statements to ensure they are anchored by appropriate references.
+Identify the evidence for each factual claim, including baseline metrics and novelty statements.
 
 Action: For "novel" or "first-of-its-kind" claims, check relevant prior work and recent competing methods. Retain relevant foundational references; publication year alone does not establish relevance or superiority. Report the scope of literature actually inspected, and flag an unverified priority claim when coverage is insufficient.
 
-Decision rule: Claims about prior work, performance benchmarks, material properties, mechanisms, and novelty require citations unless they are directly supported by data presented in the same text.
+A study's own data or analysis can support claims about its results. Cite inspected sources for published benchmarks, established properties or mechanisms, and claims about prior work. When a sentence reports both a measurement and a claim to be first, verify the measurement against the study's data and the priority claim against the literature.
 
-- [ ] **Classify Claims Correctly**
+- [ ] **Preserve the Status of Each Claim**
 
-Verify that each claim is classified correctly as evidence, interpretation, limitation, or implication.
+Keep the wording faithful to how the author knows something and how far the work has progressed. A simulation predicts, an observation records, and an interpretation explains what a finding might mean. A plan, an expression of interest, and a confirmed commitment each support different statements. Use the distinctions relevant to the passage.
 
-Example:
-
-  - Evidence: "The measured resistance increased from 10 ohms to 15 ohms."
-  - Interpretation: "This increase is consistent with additional scattering."
-  - Limitation: "The measurement does not isolate the contribution of contact resistance."
-  - Implication: "The result suggests that interface quality may constrain performance."
+For example, a pilot report times one run of each procedure at 8 and 11 minutes and proposes repeating the comparison. The three-minute difference describes those two runs. The proposed repeats would test whether the difference persists. The pilot alone cannot establish that one procedure is consistently faster.
 
 - [ ] **State Limitations and Boundary Conditions**
 
@@ -187,7 +174,7 @@ Good: "The device remained stable across the tested cryogenic temperature range 
 
 - [ ] **Confirm Citation Specificity**
 
-Confirm that citations support the specific claim being made, not just the general topic.
+Check what each inspected source supports. Where neighboring clauses rely on different sources, place each citation close enough to identify the claim it supports, following the venue's citation style.
 
 Bad: "Cryogenic operation improves reliability [1]." Citation [1] only describes cryogenic measurement methods.
 
@@ -195,13 +182,15 @@ Suggested action: Flag that [1] does not support the reliability claim and reque
 
 - [ ] **Cross-Examine Data Consistency**
 
-Cross-reference numerical values, percentages, and metrics against accompanying figures and tables. Account for units, stated rounding, and uncertainty before flagging discrepancies; a visually estimated plot value cannot establish exact equality. Verify mathematical logic, particularly comparison baselines, and preserve significant figures unless a correction is supported.
+After combining or shortening sentences, identify the quantity each number describes, its comparator, and the conditions of comparison. Compare values and metric definitions across prose, figures, and tables. For durations, preserve the start and end events when they affect interpretation.
+
+When a calculation supports a conclusion or decision, reproduce it if the inputs are available. Check that each rate, denominator, population, and unit matches the comparison described. Allow for reported uncertainty, rounding, and the precision of the source before flagging a discrepancy. Preserve significant figures unless a correction is supported.
 
 Example: Ensure percentage comparisons use the correct denominator. "A shows a 20% increase from B" with B = 100 and A = 120 does not equate to "B is a 20% reduction from A" because a 20% reduction of 120 is 96, not 100.
 
 - [ ] **Audit Figure/Table Sequencing**
 
-Confirm that all figures and tables are numbered sequentially, such as Figure 1 and Figure 2, and that every figure and table is explicitly called out and discussed in the main text.
+Follow the document's numbering and callout conventions for figures and tables. Check that each reference leads to the intended item, including after passages move.
 
 - [ ] **Define Equation Variables**
 
@@ -209,7 +198,9 @@ Check that each variable, symbol, and relevant unit is defined at first use or i
 
 - [ ] **Evaluate Evidence Presentation**
 
-Verify that logical leaps are avoided. Ensure that empirical evidence directly and logically supports the subsequent conclusions without overextending the data's implications.
+Read each conclusion beside the observations, analysis, reasoning, or sources the author uses to support it. Preserve the inference they support and the conditions under which it holds.
+
+When the text uses a result to guide a decision, keep the stated criterion together with the action it informs. If a missing criterion prevents the reader from understanding the decision, flag it for the author. Supply a threshold or next step only when the source establishes it.
 
 Decision rule: Do not convert correlation into causation, limited measurements into general laws, or a single device result into a technology-wide conclusion.
 
@@ -219,7 +210,7 @@ Suggested action: Flag the causal and reliability interpretations for supporting
 
 - [ ] **Audit Multi-Level Flow and Logic**
 
-Perform a final logic-flow pass at the sentence, paragraph, and section levels. Ensure each sentence connects to the preceding and following context rather than reading as an isolated fact. Confirm that each paragraph has a clear internal progression, and that each section advances the larger argument in a coherent order.
+Read the edited paragraphs continuously, including their boundaries. If a passage sounds like a roll call or a list of tasks, identify the relationship a reader needs and revise the order, phrasing, or connection accordingly. Preserve purposeful parallelism in procedures and other scannable passages. Check that each section advances the larger argument.
 
 Decision rule: A technically correct sentence can still need a clearer connection to its context. Revise or relocate it when the relationship is supported; otherwise retain it and flag the missing connection.
 
@@ -233,20 +224,20 @@ After: "After thermal cycling, the resistance increased from 10 ohms to 15 ohms.
 
 - [ ] **Produce Mode-Appropriate Output Summary**
 
-For `revision` mode, produce a concise revision log identifying major changes to claims, structure, terminology, and evidence support. For `review` mode, produce grouped comments or suggestions without implying that edits were already applied.
+Follow the requested output format and the [delivery defaults](../SKILL.md#delivery). In a revision log, identify major changes to claims, structure, terminology, and evidence support. In review comments, describe each proposed change as a suggestion.
 
 Example revision log:
 
   - Clarified the research gap by specifying the tested operating range.
-  - Replaced unsupported novelty language with a cited comparison to prior work.
+  - Corrected a claim of priority and cited the earlier paper that reported the same measurement.
   - Added boundary conditions to prevent overgeneralizing the measured result.
 
 - [ ] **Perform Final Accuracy and Prose Review**
 
-For `revision` mode, re-read the revised text once for scientific accuracy and once for prose quality. For `review` mode, re-read the comments or suggestions once to ensure they are actionable, evidence-bounded, and do not introduce unsupported claims.
+For `revision`, compare the edited passage with the source before the final prose read. Would the intended reader take away the same main point, the same reason the result matters, and the same degree of certainty? Can the reader understand it without access to drafting notes? After cuts or moves, check any affected definitions, citations, and cross-references at their new locations. For `review`, apply the same checks to proposed wording and verify that comments are actionable.
 
 - [ ] **Verify Output Integrity and Check Coverage**
 
-For document files, confirm that the original is unchanged, the new file opens, and comments point to the intended text. In review mode, verify that the manuscript body is unchanged. In revision mode, compare against the source for unintended changes to claims, numerical values, citations, equations, figures, and tables. Check that existing comments and tracked changes survived. Inspect rendered layout when tools permit and disclose conversion or validation limitations.
+For document files, confirm that the original is unchanged and that each file produced opens. Verify comment anchors when annotations were created, or quoted locations when using a fallback report. In a review copy, verify that the manuscript body is unchanged. In a revised copy, check for unintended changes to claims, numerical values, citations, equations, figures, and tables. Check that existing comments and tracked changes survived in document copies. Inspect rendered layout when tools permit and disclose conversion or validation limitations.
 
-Distinguish completed checks from those not applicable, outside the user's requested scope, or blocked by unavailable evidence. Report consequential blocked checks under `Needs Verification`; do not claim a full-manuscript or literature audit when only an excerpt or partial sources were available.
+Distinguish completed checks from those not applicable, outside the user's requested scope, or blocked by unavailable evidence. Report consequential blocked checks as specified in [Delivery](../SKILL.md#delivery). Describe the scope of the manuscript and sources actually inspected.
