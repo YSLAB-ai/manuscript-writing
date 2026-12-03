@@ -15,15 +15,16 @@ For a prose revision, give the paragraph's logical progression priority over the
 - `review`: for comments, feedback, critique, or suggestions. Preserve the manuscript body and place proposed changes in feedback.
 - Both requested: review first, then revise; create separate outputs from the original source. Infer the mode from the deliverable; ask only if it remains ambiguous.
 
-Read the full relevant material and identify the requested scope, audience, venue, and output format. Follow the user's scope and deliverable requirements and the venue's style conventions. For a narrow task, such as abbreviation cleanup, apply only relevant checks within that scope.
+Identify the requested scope, audience, venue, and output format. Read the relevant material before editing. Even for a single sentence, use the surrounding passage and current exhibits when available, keeping edits within the requested span. Follow the user's scope and deliverable requirements and the venue's style conventions. For a narrow task, such as abbreviation cleanup, apply only relevant checks within that scope.
 
 ## Evidence Rules
 
 - Preserve scope, certainty, mechanisms, conditions, causal relationships, baselines, and numerical meaning unless available evidence supports a correction. Identify substantive corrections and their support in the revision log.
 - Use the author's clarifications to interpret what a result is meant to show. Preserve that inference and its limits when tightening prose. A comment can clarify intent while the underlying claim still needs evidence.
-- Do not invent facts, citations, data, definitions, or explanations to improve style or connect sentences. Checklist examples demonstrate editing patterns, not reusable scientific evidence.
+- Keep observational comparisons descriptive. When the author explicitly proposes or asserts a cause, preserve that explanation and its degree of certainty. Flag any gap in its support separately as specified under [Delivery](#delivery). Do not add related outcomes or benefits for fluency, even in familiar phrases.
+- Do not invent facts, citations, data, definitions, or explanations to improve style or connect sentences. Checklist examples illustrate editing patterns and supply no scientific evidence.
 - A manuscript assertion or citation marker alone is not verification. Distinguish consistency with supplied material from verification against an inspected source. State when relevant evidence is unavailable.
-- Missing support does not justify substituting a different or weaker claim. Retain unresolved claims with clearly located verification notes; hedges and citation placeholders do not supply evidence. Separate evidence from interpretation and flag unsupported novelty or logical connections.
+- Missing support does not justify substituting a different or weaker claim. When several readings are plausible, preserve the unresolved wording or its shared meaning. Flag consequential uncertainty as specified under [Delivery](#delivery). Retain unresolved claims. Hedges and citation placeholders do not supply evidence. Separate evidence from interpretation and flag unsupported novelty or logical connections.
 
 ## Workflow
 

@@ -16,6 +16,10 @@ Use the supplied constraints and reasonable defaults; ask only when missing info
 
 Before a substantive edit, identify the main point of the passage and the role of its examples, methods, and supporting results. Preserve the relative emphasis, including which outcomes are primary, optional, or conditional. Use explicit author clarifications or a version the author designates as authoritative to resolve intent. Flag consequential ambiguities that remain.
 
+Trace expressions such as “these results” to the quantity, group, or event established in the surrounding passage. Check what a nearby modifier describes before moving it or turning it into the subject. If the context leaves several readings open, edit around the ambiguity. Preserve the original term when a more specific one would select a reading. In feedback, identify what would resolve the uncertainty.
+
+For an isolated sentence, match the requested degree of intervention. In proofreading, keep natural phrasing and the author's register where they already work. Repair ordinary grammar and recoverable omissions when the sentence itself makes the intended reading clear. Preserve placeholders, incomplete references, and links to neighboring sentences. If a fragment lacks a subject, action, or ending, avoid supplying one that the source leaves open.
+
 Decision rule: Change the scope, certainty, mechanism, conditions, material system, or causal relationship only when evidence supports the correction, and record the correction and support in the revision log. Otherwise retain the claim and flag the unresolved issue.
 
 Source: "The data proves that cryogenic operation eliminates current collapse."
@@ -81,6 +85,12 @@ Read the paragraph as a whole before polishing individual sentences. Identify th
 Draft: “We log when each parcel leaves the warehouse. We log when it is delivered. We want to know where delays occur. We plan to record when it reaches the depot.”
 
 Revision: “The dispatch and delivery records give us the total transit time for each parcel. On their own, those records cannot tell us how much of that time elapsed before the parcel reached the depot. We therefore plan to record its arrival there so we can examine the two legs separately.”
+
+Read each new transition as a claim. Phrases such as “allowing,” “thereby,” and “which led to” can turn simultaneous observations into a mechanism. Check the subject and verb as well. Making a condition the subject of “improves,” “reduces,” or “prevents” can turn a comparison into a causal claim even without a connecting phrase. Preserve an explicit causal claim with its original qualifications.
+
+For example, “Samples stored indoors showed less wear” reports a difference. “Indoor storage reduced wear” attributes the difference to storage. Keep the comparison unless the author makes that attribution or evidence supports a correction. Adding “may” still introduces a causal hypothesis.
+
+Likewise, “The seal held and the pressure remained stable” supports “The pressure remained stable while the seal held.” Writing “The seal held, keeping the pressure stable” also attributes the stability to the seal.
 
 Choose sentence forms to express the relationships. A condition can introduce a conclusion, related steps can share a sentence, and an important result may deserve a short sentence of its own. Repeated subject–verb openings can obscure how ideas build, even when each sentence is clear. Keep parallel structure when readers need to scan comparable items, responsibilities, or instructions. A direct verb helps when a noun construction obscures the action.
 
@@ -188,9 +198,9 @@ When a calculation supports a conclusion or decision, reproduce it if the inputs
 
 Example: Ensure percentage comparisons use the correct denominator. "A shows a 20% increase from B" with B = 100 and A = 120 does not equate to "B is a 20% reduction from A" because a 20% reduction of 120 is 96, not 100.
 
-- [ ] **Audit Figure/Table Sequencing**
+- [ ] **Check Figure and Table References**
 
-Follow the document's numbering and callout conventions for figures and tables. Check that each reference leads to the intended item, including after passages move.
+Follow the document’s numbering and callout conventions. Match each callout to the current caption and, where available, the panel, legend, axis, or table entry that supports the specific statement. Recheck after renumbering or moving material. A caption may establish which panel plots a quantity while leaving a visual interpretation unresolved. Correct a reference when the destination is unambiguous. If the cited panel conflicts with the caption and several alternatives remain plausible, preserve the reference for author review and flag the conflict according to the requested format. Avoid guessing a replacement or silently dropping the panel letter.
 
 - [ ] **Define Equation Variables**
 
@@ -232,9 +242,17 @@ Example revision log:
   - Corrected a claim of priority and cited the earlier paper that reported the same measurement.
   - Added boundary conditions to prevent overgeneralizing the measured result.
 
+- [ ] **Check for Added Meaning**
+
+Read the revision back against the source. Could the original be true while a new part of the revision is false? Check each added item in a list or familiar pairing, any broader category, and any newly implied cause. When linking findings, carry a comparison group, condition, or explanation from one finding to the next only if the source applies it to both. For example, “lower costs” leaves delivery time open. “Lower costs and faster delivery” adds an outcome, and “better overall performance” broadens the claim. Remove unsupported additions while keeping explanations and transitions that convey the original reasoning.
+
 - [ ] **Perform Final Accuracy and Prose Review**
 
-For `revision`, compare the edited passage with the source before the final prose read. Would the intended reader take away the same main point, the same reason the result matters, and the same degree of certainty? Can the reader understand it without access to drafting notes? After cuts or moves, check any affected definitions, citations, and cross-references at their new locations. For `review`, apply the same checks to proposed wording and verify that comments are actionable.
+For `revision`, compare the edited passage with the source before the final prose read. Would the intended reader take away the same main point, the same reason the result matters, and the same degree of certainty? Can the reader understand it without access to drafting notes? Check that the revision identifies the same measured quantities and comparisons.
+
+When recasting a sentence, check who performed the action and whether it was possible, required, planned, or actually done. “The team need not repeat the test” leaves open whether the team repeated it. Likewise, an omission in an assessment may say nothing about the method being assessed.
+
+After cuts or moves, check any affected definitions, citations, and cross-references at their new locations. For `review`, apply the same checks to proposed wording and verify that comments are actionable.
 
 - [ ] **Verify Output Integrity and Check Coverage**
 
