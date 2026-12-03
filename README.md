@@ -4,101 +4,82 @@
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20OpenClaw-purple.svg)
 
-![manuscript-writing hero](assets/hero.png)
+`manuscript-writing` helps AI editors revise scientific manuscripts, proposals, and technical reports. It follows the argument across sentences, preserves the author’s level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-`manuscript-writing` is an installable `SKILL.md` skill for revising and reviewing scientific, technical, and academic writing.
+**In a blind test of 42 scientific revisions, both reviewers preferred the skill over unaided AI on 22 examples. They preferred unaided AI on one, tied the editors on 12, and gave mixed votes on seven.**
 
-Use it for a full manuscript review or a targeted edit. The editor works at the paragraph level, keeping the explanation readers need to follow what the author found, why it matters, and what remains uncertain. It removes needless repetition and ornate wording and clarifies terms that only make sense to someone who saw the drafting notes.
+[Install the skill](#install) · [Try revision or review mode](#use) · [Read the editing checklist](references/revision-checklist.md)
+
+## Scientific editing results
+
+Two AI editors received identical prompts and original passages. One used the skill and the other worked unaided. Two independent AI reviewers ranked both revisions alongside a reference edit, with the authors hidden and the order varied. They judged preservation of meaning first, then clarity, logical flow, grammar, and fit to the request.
+
+### Fresh examples
+
+| Material | Examples | Skill preferred | Unaided AI preferred | Tied | Mixed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Academic sentences | 24 | 12 | 0 | 7 | 5 |
+| Research paragraphs from 10 projects | 18 | 10 | 1 | 5 | 2 |
+| **Scientific subtotal** | **42** | **22** | **1** | **12** | **7** |
+| General proofreading | 12 | 2 | 1 | 7 | 2 |
+| **All examples** | **54** | **24** | **2** | **19** | **9** |
+
+A preference or tie counts when both reviewers agreed. Mixed votes include a preference paired with a tie or opposing preferences. Among the 23 scientific cases with a unanimous winner, the skill won **22 (95.7%)**.
+
+### Earlier comparison
+
+| Material | Examples | Skill preferred | Unaided AI preferred | Tied | Mixed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Academic sentences | 40 | 13 | 4 | 16 | 7 |
+| Research manuscript sentences | 24 | 7 | 2 | 14 | 1 |
+| General proofreading | 18 | 6 | 3 | 6 | 3 |
+| **All examples** | **82** | **26** | **9** | **36** | **11** |
+
+The second round used fresh material and included whole research paragraphs. The different samples limit comparisons between rounds. Both rounds preceded the [final refinements to causality and scope](https://github.com/YSLAB-ai/manuscript-writing/commit/2a5c854039bafb74ede7cf5c7a91f536ca86240d), which received targeted follow-up tests.
+
+<details>
+<summary>What the scores measure</summary>
+
+The tables compare the two AI edits within each three-way ranking. The research references came from tracked human edits. The other references came from a sentence-editing dataset with unverified authorship. The reviewers saw the same source excerpts as the AI editors. The human editor had access to the larger manuscript.
+
+A third blind reviewer checked the 18 research paragraphs for changes in scientific meaning. That reviewer flagged four unaided revisions and zero skill-assisted revisions. The two ranking reviewers caught a possible causal overstatement the third reviewer missed. The skill described a growth condition as improving film quality where the source reported better quality in films grown under that condition.
+
+The editors and reviewers used the same model family and may share stylistic preferences. The scores measure editorial preferences on these samples. Scientific accuracy still depends on the underlying evidence.
+
+</details>
+
+## Two examples from the blind test
+
+These excerpts show why the reviewers preferred the skill in two research paragraphs.
+
+### Keep the physical relationship intact
+
+The original says that both thickness and thermal conductivity affect thermal resistance.
+
+| Editor | Excerpt |
+| --- | --- |
+| Unaided AI | “Minimizing overall thermal resistance requires selecting the epitaxial layer thickness with its effect on thermal conductivity in mind.” |
+| With the skill | “Because overall thermal resistance depends on both layer thickness and thermal conductivity, designers should account for both when selecting the thickness that minimizes thermal resistance.” |
+
+The unaided edit implies that thickness changes thermal conductivity. The skill keeps the two factors distinct.
+
+### Preserve the stated measurement conditions
+
+The original describes a calibration performed before measuring gate resistance.
+
+| Editor | Excerpt |
+| --- | --- |
+| Unaided AI | “Before measuring gate resistance under operating conditions, we calibrated the temperature coefficient of resistance (TCR) of the gate metal.” |
+| With the skill | “Before measuring the gate resistance, we calibrated the temperature coefficient of resistance (TCR) of the gate metal.” |
+
+The phrase “under operating conditions” adds a detail the source never specifies.
 
 ## What It Does
 
-This skill has two modes:
+- **Revision** edits the supplied text directly. For document inputs, the skill creates a revised copy and reserves comments for unresolved questions or verification needs.
+- **Review** gives actionable feedback. For documents, it places comments in a new copy where supported. Otherwise, it provides a separate report with quoted passages and locations.
 
-- `revision`: edits the manuscript or supplied text directly. For `.doc`, `.docx`, or `.pdf` inputs, it creates a new revised document and leaves the original unchanged; comments are reserved for unresolved verification needs, rationale, or author questions.
-- `review`: comments on issues without editing the source. For pasted text, it lists actionable suggestions. For `.doc`, `.docx`, or `.pdf` inputs, it places suggestions in a new commented copy when annotations are available. Otherwise, it provides a separate review report with quoted passages and locations.
-
-Both modes read `references/revision-checklist.md` before acting and apply the relevant checks in order. Factual additions and corrections require evidence. When support is missing, preserve the author's claim. By default, verification notes go under `Needs Verification` for pasted text or in anchored comments for document files. Report limitations affecting the whole task once at delivery. A request for revised text alone returns just the passage.
-
-## AI Slop Smoke Test
-
-![AI detector smoke test](assets/detector-check.png)
-
-In a user-reported GPTZero check of an earlier revision of this example, the original paragraph was reported as `100% AI-written`, while that revision was reported as human-written. The current example has since changed and has not been retested. The generated graphic illustrates the reported result; it is not a detector screenshot or a reproducible benchmark. The checklist targets unsupported praise, metaphor-heavy explanations, overconfident causality, missing citation boundaries, and disconnected fact-stacking.
-
-This is not a promise that every output will pass any detector, and it is not a claim that detector scores prove authorship. GPTZero's own support documentation describes AI-detection results as probabilistic and advises against using a detector result as the only proof for academic punishment or discipline. Use this section as a practical "less AI slop" demonstration, not as an authorship guarantee. See GPTZero's note on [interpreting AI-detection results](https://support.gptzero.me/articles/7549392421-how-do-i-interpret-results-from-gptzero-s-advanced-sentence-scanning).
-
-## Example
-
-The image below demonstrates `review` mode: the source text remains unchanged while the skill marks weak spots and explains why they need attention.
-
-![manuscript-writing review demo](assets/demo-review.png)
-
-This example treats the supplied text as a complete, standalone passage. The user supplied AI-written prose without supporting sources. The revision removes rhetorical flourishes, preserves the author's scientific claims, and flags what needs verification. The verification notes identify the retained claims that still need sources.
-
-### Before
-
-> Memory formation in the human brain is one of the most remarkable and intricate processes in biology, transforming fleeting moments of experience into lasting knowledge, emotions, and skills that define who we are. It begins the instant we perceive the world through our senses--sights, sounds, smells, and touches are rapidly converted into electrical and chemical signals that travel along neural pathways. These signals first enter short-term or working memory, a temporary "holding area" supported by the prefrontal cortex. For information to endure, it must undergo encoding and consolidation, a process heavily orchestrated by the hippocampus, which acts as a kind of "memory librarian," indexing new experiences and linking them to existing knowledge.
->
-> At the cellular level, memory formation relies on synaptic plasticity--the brain's ability to strengthen or weaken connections between neurons. When we repeat an experience or pay close attention to it, synapses fire more efficiently through a mechanism called long-term potentiation (LTP), essentially "hard-wiring" the memory into neural circuits. Emotional events receive extra reinforcement from the amygdala, which is why we vividly remember where we were during major life moments. Over hours and days (especially during deep sleep), these fragile traces are stabilized and distributed across the cortex for long-term storage.
->
-> In short, every memory we form is the result of billions of neurons communicating, adapting, and reorganizing themselves--an elegant biological symphony that turns the chaos of daily life into the coherent story of our lives.
-
-### Review Mode Comments
-
-#### Needs Verification
-
-- **Calibrate certainty**
-  - Flagged text: "which is why we vividly remember"
-  - Suggested action: Flag the causal claim for evidence. Change its certainty only when evidence supports the new wording.
-
-- **Verify numerical claims**
-  - Flagged text: "billions of neurons"
-  - Suggested action: Request evidence for the magnitude and its scope. Do not silently replace the number or remove a substantive claim.
-
-- **Verify citation coverage**
-  - Flagged text: claims about working memory, hippocampus, LTP, amygdala, sleep, and cortical distribution
-  - Suggested action: Add citations or mark these claims as needing verification.
-
-#### Flow and style
-
-- **Audit multi-level flow and logic**
-  - Flagged text: the paragraph sequence moves from sensory encoding to working memory, hippocampal consolidation, synaptic plasticity, emotional modulation, and cortical distribution.
-  - Suggested action: Clarify relationships supported by the source. Flag missing relationships rather than inventing a single sequence or causal connection.
-
-- **Use transitions logically**
-  - Flagged text: "In short"
-  - Suggested action: Keep "In short" only if the final sentence summarizes the preceding passage.
-
-- **Strip hyperbole**
-  - Flagged text: "remarkable", "intricate", "elegant biological symphony"
-  - Suggested action: Remove subjective praise; add specific mechanisms only when supported by available evidence.
-
-- **Explain or remove metaphors**
-  - Flagged text: "memory librarian", "hard-wiring"
-  - Suggested action: Retain the explanation already present in the source; do not invent a mechanistic replacement for an unsupported analogy.
-
-### Revision Mode Output
-
-> Memory formation in the human brain transforms experiences into lasting knowledge, emotions, and skills. It begins the instant we perceive sensory inputs, which are rapidly converted into electrical and chemical signals that travel along neural pathways. These signals first enter short-term or working memory, a temporary store supported by the prefrontal cortex. For information to endure, it must undergo encoding and consolidation. The hippocampus coordinates this process by indexing new experiences and linking them to existing knowledge.
->
-> At the cellular level, memory formation relies on synaptic plasticity, the strengthening or weakening of connections between neurons. When an experience is repeated or receives close attention, synapses fire more efficiently through long-term potentiation, essentially “hard-wiring” the memory into neural circuits. Emotional events receive additional reinforcement from the amygdala, which explains why we vividly remember where we were during major life events. Over hours and days, especially during deep sleep, these fragile memory traces stabilize and become distributed across the cortex for long-term storage.
->
-> In short, every memory we form results from billions of neurons communicating, adapting, and reorganizing.
-
-### Revision Log
-
-- Removed subjective intensifiers and metaphor-heavy phrasing.
-- Replaced “memory librarian” with the author's description of indexing experiences. Retained “hard-wiring” pending clarification of its intended meaning.
-- Removed the unused abbreviation after long-term potentiation.
-- Kept the systems-to-cellular paragraph transition without adding a new causal bridge.
-- Retained unresolved scientific claims and marked them for verification rather than treating softer wording as a correction.
-
-### Needs Verification
-
-- Verify the asserted sequence from perception to working memory and consolidation, including the scope of the hippocampus and prefrontal-cortex claims.
-- Clarify what “hard-wiring” means here and what evidence links long-term potentiation to the stated change in firing and memory persistence. Verify the proposed explanation for remembering where an emotional event occurred.
-- Specify what “fragile” means for these memory traces. Verify the timing, sleep-stage, and cortical-storage claims and the estimate of billions of neurons per memory.
-- Check whether studies supporting this claim cover the human memory types included in the closing phrase “every memory we form.”
+Both modes follow the [revision checklist](references/revision-checklist.md). For pasted text, unresolved evidence questions appear under `Needs Verification` by default. Ask for revised text only to receive just the passage.
 
 ## Compatibility
 
