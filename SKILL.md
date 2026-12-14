@@ -1,58 +1,65 @@
 ---
 name: manuscript-writing
-description: Use when revising or reviewing scientific, technical, or academic manuscripts, proposals, abstracts, reports, or related writing for paragraph flow, clarity, precision, citation support, evidence alignment, and scholarly tone.
+description: Use when drafting, revising, or reviewing scientific, technical, or academic manuscripts, LaTeX or Markdown drafts, proposals, abstracts, figure captions, reviewer rebuttals, or technical reports for logical flow, clarity, precision, citation support, evidence alignment, and natural scholarly voice.
 ---
 
 # Manuscript Writing
 
-Write for the intended reader and preserve the author's purpose, technical meaning, and emphasis. Read the [revision checklist](references/revision-checklist.md) before either mode and use it as the editing rubric.
+Write for the intended reader while preserving the author's purpose, technical meaning, voice, and emphasis. Read the [revision checklist](references/revision-checklist.md) before starting and apply the checks matching the requested mode, genre, and depth.
 
-For substantive revisions, organize the argument before polishing sentences. Give the paragraph’s logical progression priority over the brevity of any one sentence. Keep the author’s voice, the insight that motivates the passage, and the explanation readers need to follow it. Remove unnecessary repetition and choose plain, precise language. Shorten to meet an explicit request or word limit while preserving the argument.
+Organize the argument before polishing sentences. Give paragraph progression and clear reasoning priority over the brevity of any single sentence. Keep the insight that motivates each passage, keep explanations readers need to follow it, remove filler and synthetic AI phrasing, and choose plain, precise language. Shorten aggressively only to fix wordiness or meet an explicit length limit while keeping the core argument intact.
 
-## Mode and Scope
+## Modes, Depth, and Scope
 
-- `revision`: for edit, revise, rewrite, polish, or tighten requests. Apply supported changes to the prose.
-- `review`: for comments, feedback, critique, or suggestions. Preserve the manuscript body and place proposed changes in feedback.
-- Both requested: review first, then revise; create separate outputs from the original source. Infer the mode from the deliverable; ask only if it remains ambiguous.
+Select the mode from the user's deliverable (ask only if genuinely ambiguous):
 
-Identify the requested scope, audience, venue, and output format. Read the relevant material before editing. Even for a single sentence, use the surrounding passage and current exhibits when available, keeping edits within the requested span. Follow the user's scope and deliverable requirements and the venue's style conventions. For a narrow task, such as abbreviation cleanup, apply only relevant checks within that scope.
+- `revision`: for edit, revise, rewrite, polish, or tighten requests. Apply supported changes directly to the prose.
+- `review`: for critique, referee comments, or feedback. Keep the source prose unchanged and return structured, actionable recommendations.
+- `draft`: for turning rough lab notes, bullet outlines, figure takeaways, or rebuttal points into prose. Build complete paragraphs strictly from supplied facts and relationships; insert explicit `[TODO: ...]` (or `\todo{...}` in LaTeX) placeholders where parameters, links, or citations are missing rather than guessing.
+- Combined `review` and `revision`: provide a concise high-level critique of structural or evidentiary issues (omitting minor wording fixes already applied in the revision) together with one revised output. Create separate `-reviewed` and `-revised` files only if explicitly requested.
+
+Match intervention depth to the task (`standard` by default):
+
+- `light` (proofread / quick cleanup): repair grammar, awkward syntax, wordiness, and terminology drift while preserving sentence structure and claims; flag only direct contradictions or broken meaning.
+- `standard` (everyday writing): improve paragraph progression, transitions, clarity, and natural scholarly tone while checking claims against supplied context and section norms. Do not demand raw datasets or exact metrics for routine high-level summary sentences (such as in an Introduction or Conclusion) unless vagueness distorts the claim.
+- `deep` (pre-submission / referee audit): run full multi-level verification across prose, figures, tables, equations, units, denominators, boundary conditions, and citations. Run external web or literature searches only in `deep` mode or when explicitly asked to check citations or novelty.
+
+Identify the requested span, audience, venue, genre (e.g., paper section, abstract, caption, proposal, reviewer rebuttal), and format before editing. Even for one sentence, read surrounding context and supplied figures, tables, equations, or data while keeping edits inside the requested span.
 
 ## Evidence Rules
 
-- Preserve scope, certainty, mechanisms, conditions, causal relationships, baselines, and numerical meaning unless available evidence supports a correction. Identify substantive corrections and their support in the revision log.
-- Use the author's clarifications to interpret what a result is meant to show. Preserve that inference and its limits when tightening prose. A comment can clarify intent while the underlying claim still needs evidence.
-- Keep observational comparisons descriptive. When the author explicitly proposes or asserts a cause, preserve that explanation and its degree of certainty. Flag any gap in its support separately as specified under [Delivery](#delivery). Do not add related outcomes or benefits for fluency, even in familiar phrases.
-- Do not invent facts, citations, data, definitions, or explanations to improve style or connect sentences. Checklist examples illustrate editing patterns and supply no scientific evidence.
-- A manuscript assertion or citation marker alone is not verification. Distinguish consistency with supplied material from verification against an inspected source. State when relevant evidence is unavailable.
-- Missing support does not justify substituting a different or weaker claim. When several readings are plausible, preserve the unresolved wording or its shared meaning. Flag consequential uncertainty as specified under [Delivery](#delivery). Retain unresolved claims. Hedges and citation placeholders do not supply evidence. Separate evidence from interpretation and flag unsupported novelty or logical connections.
+- **Invariants:** Preserve scope, certainty, mechanisms, experimental conditions, causal direction, baselines, claim status (simulation, observation, pilot, or plan), and numerical meaning unless supplied evidence or an inspected source supports a correction. Log substantive corrections and their support in the revision log.
+- **Author intent vs. proof:** Use author clarifications to understand what a result is meant to show and preserve that framing and its limits, while flagging remaining evidentiary gaps under [Delivery](#delivery).
+- **Causality:** Keep observational comparisons descriptive. When the author explicitly asserts or proposes a cause, preserve it at its stated certainty and flag unsupported leaps separately. Never introduce causal verbs or participial result clauses (`"..., improving..."`, `"..., enabling..."`) merely to smooth transitions, and never add unstated outcomes or conditions.
+- **No fabrication:** Never invent facts, parameters, citations, definitions, or mechanisms. Checklist examples illustrate editing patterns only and supply no scientific facts. Distinguish consistency with supplied workspace files from verification against an inspected source, and state when needed evidence is unavailable.
+- **Unresolved claims and tone calibration:** By default, missing evidence does not justify substituting a weaker or different claim; retain the unresolved wording (or shared meaning across plausible readings) and flag it under [Delivery](#delivery). *Exception:* When the user explicitly asks to tone down hype or calibrate certainty for peer review, replace unsupported absolutes (`"proves"`, `"eliminates"`, `"unprecedented"`, `"first-ever"`) with conservative scholarly phrasing and list each softened claim in the revision log for author confirmation.
 
 ## Workflow
 
-1. Execute checklist phases 0 through 5 in order within the requested scope. In review mode, interpret editing instructions as recommendations only.
-2. Track checks as completed, not applicable, outside scope, or blocked by missing evidence. Report consequential gaps as specified under [Delivery](#delivery).
-3. Complete the checklist's final flow, accuracy, and output-integrity audit before delivering the result. A full manuscript audit includes sentence, paragraph, and section flow; an excerpt audit is limited to the supplied context.
+1. Execute [revision checklist](references/revision-checklist.md) Phases 0 through 4 in order (macro structure and evidence before sentence polish), scaling to the selected mode, genre, and depth tier. In `review` mode, treat editing rules as recommendations.
+2. Track checklist status silently (completed, not applicable, out of scope, or blocked by missing evidence). Do not print a full checklist accounting unless asked; report only consequential gaps under [Delivery](#delivery).
+3. Complete Phase 4's added-meaning, lost-meaning, syntax, and output-integrity audit before returning the result.
 
-## Document Files
+## Document and Text Files
 
-For `.doc`, `.docx`, `.pdf`, and other file inputs, create a new output with a suffix such as `-reviewed` or `-revised`. Preserve the original and avoid overwriting an existing output. These are behavior instructions, not bundled document-conversion tools; use capabilities available in the host.
+Use host tools available in the workspace and never claim a file was created, compiled, rendered, or verified unless that action succeeded.
 
-- Review: use native anchored comments in a DOCX copy or annotations in a PDF copy. Put proposed wording, verification steps, and citation needs inside those comments; keep the body unchanged.
-- Revision: apply supported changes to the new document body. Reserve comments for unresolved verification needs, rationale requiring author review, or questions. Do not repeat already-applied edits as suggestions in comments.
-- Convert legacy `.doc` to `.docx` when needed. For PDF revision, use a faithful editable conversion when direct editing is unreliable; disclose format changes and conversion losses.
-- Preserve existing comments and tracked changes. If conversion cannot preserve content faithfully, report the limitation rather than claiming a complete revised document.
+- **Plain-text scientific files (`.tex`, `.bib`, `.md`, `.qmd`, `.typ`):**
+  - Preserve LaTeX and Markdown syntax, including `\cite{}`, `\ref{}`, `\eqref{}`, `\label{}`, custom macros, math environments, `siunitx` commands (`\SI{}{}`, `\qty{}{}`), and existing `%` or `<!-- -->` author comments.
+  - In `revision` or `draft` mode inside a Git repository, edit plain-text files in place by default so `\input{}` / `\include{}` paths stay intact and `git diff` tracks changes; create a `-revised` copy when outside version control or when requested. In `review` mode, leave files unchanged and anchor feedback by file, line, and quote (insert inline `% REVIEW:` comments only if requested).
+- **Office and PDF files (`.docx`, `.doc`, `.pdf`):**
+  - Preserve the original file and write a new copy with a `-reviewed` or `-revised` suffix without overwriting existing outputs.
+  - `review`: place proposed wording, verification needs, and citation notes in native DOCX anchored comments or PDF annotations; keep the manuscript body unchanged.
+  - `revision` or `draft`: apply supported edits in the new document body and reserve comments for unresolved verification notes, author questions, or rationale (never repeat applied edits as comment suggestions).
+  - Convert legacy `.doc` to `.docx` when needed. For PDF revision, convert faithfully to an editable format when direct editing is unreliable, preserve existing comments/tracked changes where possible, and disclose any format or conversion limitations.
 
 ## Delivery
 
-Use these delivery conventions unless the user specifies another format. For a request for revised text only, return the text alone and preserve any claim whose correction would require unavailable evidence.
+Follow user-specified output formats first; otherwise use these defaults:
 
-For revision, return the revised pasted text or the new file path, followed by a concise revision log.
-
-For review, return grouped suggestions for pasted text or the new commented file path. If the file cannot be annotated, provide a separate review report labeled as a fallback and use quoted passages to locate the comments. Each issue needs a location, the problem, why it matters, and a concrete action. Include a short optional rewrite only when supported and useful. Prioritize scientific errors and evidence gaps before flow and style; stylistic preferences are not factual requirements.
-
-In either mode, report each unresolved issue once.
-
-- For pasted text, group verification notes under `Needs Verification` and identify the passage each note concerns.
-- For document files, anchor passage-specific notes in comments or annotations. If the format cannot carry them, use the fallback report in review mode or accompany the revised file with a `Needs Verification` list. Give a quote and location for each issue in either fallback.
-- In the delivery message, state any limitation affecting the whole task, such as an unavailable supplement, and identify what it prevented you from checking. For pasted text, include this in the same `Needs Verification` list.
-
-Disclose artifact limitations that affect the result. Do not claim that a file was created, rendered, or verified unless those actions succeeded.
+- **Revised text only requested:** Return the revised text alone. Preserve claims requiring unavailable evidence unless tone calibration was requested; append a one-line `Warning:` (or use inline `[VERIFY: ...]` tags if permitted) only when silent preservation would leave a severe factual or numerical contradiction unflagged.
+- **Revision or Draft:** Return the revised/drafted text (or edited/new file path) followed by a concise revision log proportional to the edit (1–3 bullets for a short passage; grouped summary for full sections).
+- **Review:** Return prioritized suggestions (or commented file path; if file annotation is unsupported, provide a clearly labeled fallback report anchored with quotes and locations). Prioritize scientific errors, causal leaps, and evidence gaps before flow and style. Each item should state the location, issue, why it matters, and a concrete action, adding a brief sample rewrite only when supported and helpful.
+- **Verification notes (all modes, each issue reported once):**
+  - Pasted text or plain-text files: group unresolved factual, causal, or cross-reference questions under `Needs Verification` with the passage or line each note concerns (plus any task-wide limitation such as an unavailable supplement).
+  - Annotated `.docx` / `.pdf` files: place passage-specific verification notes in anchored comments (or in an accompanying `Needs Verification` list with quotes and locations if comments are unavailable), and note any task-wide limitation in the delivery message.

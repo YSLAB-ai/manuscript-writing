@@ -8,8 +8,8 @@ Explain why this improves the skill or repository.
 
 ## Validation
 
-- [ ] `quick_validate.py .`
-- [ ] README links and repository layout checked
+- [ ] `python3 scripts/quick_validate.py .`
+- [ ] `README.md` links, repository layout, and `CHANGELOG.md` checked
 - [ ] New or changed factual claims are verified or marked as needing verification
 
 ## Notes

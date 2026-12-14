@@ -1,0 +1,38 @@
+# Changelog
+
+All notable changes to `manuscript-writing` are documented in this file.
+
+## [1.1.0] - 2026-12-13
+
+### Added
+- **`draft` mode for everyday science writing:** Turn rough lab notes, bullet outlines, figure takeaways, or point-by-point reviewer rebuttal notes into connected scientific prose using only supplied facts and explicit `[TODO: ...]` (or `\todo{...}`) placeholders for missing details.
+- **Edit-depth tiers (`light`, `standard`, `deep`):** Match editing intensity to the task so quick proofreading or single-paragraph revisions stay focused without triggering full pre-submission verification lists, while `deep` mode runs comprehensive cross-reference, unit/denominator, and optional literature checks.
+- **First-class LaTeX, Markdown, and Git workflows:** Explicit syntax preservation for `.tex`, `.bib`, `.md`, `.qmd`, and `.typ` (`\cite{}`, `\ref{}`, `\eqref{}`, `\label{}`, math environments, `siunitx` macros, and author comments), defaulting to in-place edits inside Git repositories so `\input{}` builds and `git diff` work naturally.
+- **Section and everyday genre guidance:** Tailored micro-rules in [references/revision-checklist.md](references/revision-checklist.md) for abstracts, introductions, methods, results vs. discussion, figure/table captions, point-by-point reviewer responses (rebuttals), and grant proposals/technical reports.
+- **Concrete anti-LLM-tic guardrails:** Explicit prohibitions against synthetic AI participial commentary tails (`"..., highlighting its potential for..."`, `"..., paving the way for..."`) and cliché filler vocabulary.
+- **Repository validator (`scripts/quick_validate.py`):** Automated check for `SKILL.md` frontmatter, internal Markdown links/heading anchors, and `README.md` repository layout consistency.
+- **Antigravity / `.agents` installation support:** Added Antigravity and `.agents/skills` install targets to [README.md](README.md).
+
+### Changed
+- **Reordered checklist top-down (Phases 0–4):** Moved macro argument structure, paragraph flow, and evidence alignment ahead of word-level precision and tone polishing so execution order matches the macro-first editing principle.
+- **Opt-in tone calibration for peer review:** Preserved strict non-alteration of unverified claims by default, while allowing conservative softening of unsupported absolutes (`"proves"`, `"unprecedented"`, `"first-ever"`) when the author explicitly asks to tone down hype (logged in the revision log).
+- **Clarified literature search, dual-mode output, and silent check tracking:** Scoped external literature searches to `deep` mode or explicit requests, consolidated combined `review` + `revision` deliverables to avoid duplicate comment churn, and made internal checklist tracking silent by default.
+- **Fixed boundary-condition example in checklist:** Explicitly labeled the supplied temperature and bias inputs in Phase 2 so models do not imitate adding unstated `"and bias conditions"` qualifiers.
+
+## [1.0.0] - 2026-12-13
+
+Baseline commit: `3787a59`
+
+### Added
+- **Blind scientific editing evaluation (2026-12-02):** Published 3-way blind review benchmarks across 42 scientific passages (22 unanimous wins for the skill vs. 1 for unaided AI) and side-by-side causal/condition preservation examples in [README.md](README.md).
+- **Author voice, causal scope, and paragraph progression safeguards (2026-12-02 – 2026-12-13):** Strengthened rules protecting author intent, motivating insights, observational vs. causal grammar, and added/lost meaning checks.
+
+## [0.2.0] - 2026-09-26
+
+### Changed
+- **Document output and evidence alignment (2026-05-18 – 2026-09-26):** Defined non-destructive `-reviewed` and `-revised` file handling for `.docx` and `.pdf`, anchored comment conventions, and streamlined scope rules in [SKILL.md](SKILL.md).
+
+## [0.1.0] - 2026-04-30
+
+### Added
+- **Initial release:** Core `SKILL.md` and `references/revision-checklist.md` supporting `revision` and `review` modes across Codex, Claude Code, OpenClaw, and generic AI chat workflows.

@@ -1,14 +1,15 @@
 # manuscript-writing
 
+![Version: 1.1.0](https://img.shields.io/badge/version-1.1.0-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
-![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20OpenClaw-purple.svg)
+![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
-`manuscript-writing` helps AI editors revise scientific manuscripts, proposals, and technical reports. It follows the argument across sentences, preserves the author’s level of certainty, and checks that smoother wording still conveys the same scientific claim.
+`manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s voice and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
 **In a blind test of 42 scientific revisions, both reviewers preferred the skill over unaided AI on 22 examples. They preferred unaided AI on one, tied the editors on 12, and gave mixed votes on seven.**
 
-[Install the skill](#install) · [Try revision or review mode](#use) · [Read the editing checklist](references/revision-checklist.md)
+[Install the skill](#install) · [Try revision, review, or draft mode](#use) · [Read the editing checklist](references/revision-checklist.md) · [Version notes (v1.1.0)](CHANGELOG.md)
 
 ## Scientific editing results
 
@@ -76,10 +77,12 @@ The phrase “under operating conditions” adds a detail the source never speci
 
 ## What It Does
 
-- **Revision** edits the supplied text directly. For document inputs, the skill creates a revised copy and reserves comments for unresolved questions or verification needs.
-- **Review** gives actionable feedback. For documents, it places comments in a new copy where supported. Otherwise, it provides a separate report with quoted passages and locations.
+- **Revision (`revision`)** edits existing prose directly. In Git-tracked plain-text files (`.tex`, `.md`), it edits in place while preserving macros, citations, and math so `git diff` tracks changes; for `.docx` and `.pdf`, it writes a new `-revised` copy and reserves comments for unresolved questions.
+- **Review (`review`)** delivers prioritized, actionable feedback without altering the manuscript body, using anchored comments in a `-reviewed` `.docx`/`.pdf` copy or quote-anchored notes for pasted text and `.tex`/`.md` files.
+- **Draft (`draft`)** turns rough lab notes, bullet outlines, figure takeaways, or reviewer-rebuttal points into connected scientific prose strictly from supplied facts, inserting explicit `[TODO: ...]` (or `\todo{...}`) placeholders instead of guessing missing details.
+- **Edit-depth tiers (`light`, `standard`, `deep`)** scale from quick grammar/wordiness cleanup (`light`), to everyday paragraph flow and section-aware clarity (`standard`, default), to full pre-submission verification across figures, equations, units, and literature (`deep`).
 
-Both modes follow the [revision checklist](references/revision-checklist.md). For pasted text, unresolved evidence questions appear under `Needs Verification` by default. Ask for revised text only to receive just the passage.
+All modes follow the top-down [revision checklist](references/revision-checklist.md) (Phases 0–4: scope and genre setup → macro flow → evidence alignment → sentence precision and natural voice → final meaning audit). Unresolved factual questions appear under `Needs Verification` by default; ask for revised text only when you just want the passage.
 
 ## Compatibility
 
@@ -87,9 +90,10 @@ Both modes follow the [revision checklist](references/revision-checklist.md). Fo
 | --- | --- | --- |
 | Codex | `${CODEX_HOME:-$HOME/.codex}/skills/manuscript-writing` | `Use $manuscript-writing ...` |
 | Claude Code | `~/.claude/skills/manuscript-writing` or `.claude/skills/manuscript-writing` | `/manuscript-writing ...` |
+| Antigravity / Gemini | `~/.gemini/config/skills/manuscript-writing` or `.agents/skills/manuscript-writing` | Automatic on matching tasks or ask to use `manuscript-writing` |
 | OpenClaw | `~/.openclaw/skills/manuscript-writing` or `skills/manuscript-writing` | Use when the request matches the skill description |
 | Generic AI agent with web or repo access | Send the repo link: `https://github.com/YSLAB-ai/manuscript-writing` | Ask it to read `SKILL.md` and follow `references/revision-checklist.md` |
-| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs; otherwise paste `SKILL.md` and `references/revision-checklist.md` | Ask for `revision` mode to edit text or `review` mode to list suggestions only |
+| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs; otherwise paste `SKILL.md` and `references/revision-checklist.md` | Ask for `revision`, `review`, or `draft` mode (and optional `light`, `standard`, or `deep` depth) |
 
 ## Install
 
@@ -117,6 +121,20 @@ git clone https://github.com/YSLAB-ai/manuscript-writing.git .claude/skills/manu
 
 Claude Code can invoke skills directly with `/skill-name`, and personal skills live under `~/.claude/skills/<skill-name>/SKILL.md`. See the [Claude Code skills documentation](https://code.claude.com/docs/en/skills).
 
+### Antigravity
+
+Global skill:
+
+```bash
+git clone https://github.com/YSLAB-ai/manuscript-writing.git ~/.gemini/config/skills/manuscript-writing
+```
+
+Workspace skill:
+
+```bash
+git clone https://github.com/YSLAB-ai/manuscript-writing.git .agents/skills/manuscript-writing
+```
+
 ### OpenClaw
 
 Global skill:
@@ -139,14 +157,14 @@ OpenClaw loads skills from directories containing `SKILL.md`, including `~/.open
 
 ### Revision Mode
 
-Use this when you want the document edited.
+Everyday paragraph or LaTeX section revision (`standard` depth by default; add `light` for quick proofreading or `deep` for a pre-submission audit):
 
 ```text
-Use $manuscript-writing in revision mode on this manuscript section.
-Edit the text directly, preserve technical meaning, and return a revision log plus any Needs Verification items.
+Use $manuscript-writing in revision mode on sections/results.tex.
+Improve paragraph flow, keep all LaTeX citations and siunitx macros intact, preserve technical meaning, and return a brief revision log plus any Needs Verification items.
 ```
 
-For document files:
+For `.docx` or `.pdf` files:
 
 ```text
 Use $manuscript-writing in revision mode on this DOCX/PDF.
@@ -156,35 +174,43 @@ Create a new revised document. Apply supported edits in the text, keep my origin
 For Claude Code:
 
 ```text
-/manuscript-writing revision mode: help readers follow the reasoning in this paragraph and preserve its technical meaning.
+/manuscript-writing revision mode: help readers follow the reasoning in this paragraph, tone down any unsupported hype for peer review, and preserve its technical meaning.
 ```
 
 ### Review Mode
 
-Use this when you want comments only.
+Use this when you want referee-style comments without changing the manuscript text:
 
 ```text
-Use $manuscript-writing in review mode on this draft.
-Do not edit the document. List issues, why they matter, and specific suggested actions.
+Use $manuscript-writing in review mode (deep) on this draft.
+Do not edit the document. Prioritize scientific and evidentiary gaps before style, and list concrete suggested actions.
 ```
 
-For document files:
+For `.docx` or `.pdf` files:
 
 ```text
 Use $manuscript-writing in review mode on this DOCX/PDF.
 Create a new commented document. Do not edit the manuscript body; put suggested revisions, citation needs, and verification steps in comments.
 ```
 
-For Claude Code:
+### Draft Mode (Lab Notes, Captions, and Reviewer Rebuttals)
+
+Use this to turn rough experimental bullets or rebuttal points into clean prose without invented details:
 
 ```text
-/manuscript-writing review mode: critique this introduction without editing it.
+Use $manuscript-writing in draft mode to turn these lab bullets and Figure 3 takeaways into a Results subsection (or point-by-point reviewer response).
+Use only the supplied facts and insert [TODO] placeholders wherever parameters or citations are missing.
 ```
+
+## Version Notes
+
+Latest release: **v1.1.0 (2026-12-13)** — adds `draft` mode, `light`/`standard`/`deep` depth tiers, Git-friendly LaTeX and Markdown support, top-down macro-to-micro checklist ordering (Phases 0–4), section and everyday genre norms (including captions, proposals, and reviewer rebuttals), anti-AI-cliché rules, and `scripts/quick_validate.py`. See [CHANGELOG.md](CHANGELOG.md) for full release notes.
 
 ## Repository Layout
 
 ```text
 LICENSE
+CHANGELOG.md
 CONTRIBUTING.md
 CONTRIBUTORS.md
 SKILL.md
@@ -197,6 +223,7 @@ assets/demo-review.png
 assets/detector-check.png
 agents/openai.yaml
 references/revision-checklist.md
+scripts/quick_validate.py
 ```
 
 ## Contributing
