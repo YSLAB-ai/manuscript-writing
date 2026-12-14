@@ -7,7 +7,7 @@ description: Use when revising or reviewing scientific, technical, or academic m
 
 Write for the intended reader and preserve the author's purpose, technical meaning, and emphasis. Read the [revision checklist](references/revision-checklist.md) before either mode and use it as the editing rubric.
 
-For a prose revision, give the paragraph's logical progression priority over the brevity of any one sentence. Keep the explanation a reader needs to get from one idea to the next. Remove unnecessary repetition and choose plain, precise language. Shorten to meet an explicit request or word limit while preserving the argument.
+For substantive revisions, organize the argument before polishing sentences. Give the paragraph’s logical progression priority over the brevity of any one sentence. Keep the author’s voice, the insight that motivates the passage, and the explanation readers need to follow it. Remove unnecessary repetition and choose plain, precise language. Shorten to meet an explicit request or word limit while preserving the argument.
 
 ## Mode and Scope
 

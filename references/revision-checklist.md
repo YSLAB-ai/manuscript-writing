@@ -14,7 +14,9 @@ Use the supplied constraints and reasonable defaults; ask only when missing info
 
 - [ ] **Preserve Technical Meaning**
 
-Before a substantive edit, identify the main point of the passage and the role of its examples, methods, and supporting results. Preserve the relative emphasis, including which outcomes are primary, optional, or conditional. Use explicit author clarifications or a version the author designates as authoritative to resolve intent. Flag consequential ambiguities that remain.
+Before a substantive edit, identify what the author wants readers to take away and which observations, decisions, or interpretations make that point specific to this work. Preserve the relative emphasis, including which outcomes are primary, optional, or conditional. Use explicit author clarifications or a version the author designates as authoritative to resolve intent. Flag consequential ambiguities that remain.
+
+Plan the order within the requested scope before polishing sentences. If the reader must search for the question, finding, or decision that gives the details meaning, consider moving it earlier or bringing related material together. Respect required headings, procedural sequence, and any setup the reader needs first.
 
 Trace expressions such as “these results” to the quantity, group, or event established in the surrounding passage. Check what a nearby modifier describes before moving it or turning it into the subject. If the context leaves several readings open, edit around the ambiguity. Preserve the original term when a more specific one would select a reading. In feedback, identify what would resolve the uncertainty.
 
@@ -66,7 +68,9 @@ Good: "Eliminate", "essential", "potential", "innovation".
 
 - [ ] **Write for the Intended Reader**
 
-Read the passage as a member of its intended audience without access to the drafting conversation. Keep useful technical terms and explain unfamiliar ones when their meaning is supported. When a private label carries substantive meaning, describe the action, object, or condition it denotes using the supplied context. If the meaning is unclear, retain the phrase and flag it for clarification in the requested feedback. Keep drafting chatter and revision rationale out of reader-facing prose unless the deliverable itself calls for them.
+Read the passage without access to the drafting conversation. What can this audience reasonably be expected to know? What must they understand to follow the next step? Look for missing reasoning as well as unfamiliar terms. A reader may understand a measurement yet need to know why the author chose that comparison. Draw the explanation from the supplied material. If a necessary premise is missing, flag the specific gap for the author.
+
+Keep useful technical terms and explain unfamiliar ones when the source supports a definition. When a private label carries substantive meaning, describe the action, object, or condition it denotes using the supplied context. If the meaning is unclear, retain the phrase and flag it for clarification in the requested feedback. Keep drafting chatter and revision rationale out of reader-facing prose unless the deliverable itself calls for them.
 
 For example, if the author explains that “cleared records” are entries checked by two cataloguers, a public report can say “entries checked by two cataloguers.” Without that clarification or equivalent support, the editor cannot tell whether “cleared” means checked, approved, or released.
 
@@ -109,6 +113,8 @@ Sentences serve many purposes, including defining the problem, justifying an app
 Example: Remove a historical detail when the supplied context establishes that it is unrelated to the experiment, design choice, or research gap. If only an excerpt is available and its role is uncertain, retain it and ask the author to clarify its relevance.
 
 - [ ] **Cut Repetition and Ornate Phrasing**
+
+If a paragraph could fit almost any document on the topic, check what it contributes here. Keep necessary background, standard methods, and orientation. Where generic praise obscures the contribution, bring forward the author’s specific result, choice, or reasoning. If the draft never supplies it, identify what the reader still needs to know.
 
 Cut a restatement when it repeats a point the reader has already understood. Repeating a key term can help the reader follow that same idea into the next sentence. Replace showy metaphors, inflated wording, and elaborate constructions when plainer language conveys the intended meaning. Keep necessary restatements in independently read sections such as an abstract or executive summary.
 
@@ -220,7 +226,7 @@ Suggested action: Flag the causal and reliability interpretations for supporting
 
 - [ ] **Audit Multi-Level Flow and Logic**
 
-Read the edited paragraphs continuously, including their boundaries. If a passage sounds like a roll call or a list of tasks, identify the relationship a reader needs and revise the order, phrasing, or connection accordingly. Preserve purposeful parallelism in procedures and other scannable passages. Check that each section advances the larger argument.
+Check how each section advances the larger argument. For continuous prose, mentally set the headings aside. At each paragraph break, ask what question or expectation the preceding paragraph leaves and how the next one follows. If the heading alone supplies the connection, check the order and any missing reasoning before adding a transition. Respect the requested format. Independent entries and procedures can stand on their own.
 
 Decision rule: A technically correct sentence can still need a clearer connection to its context. Revise or relocate it when the relationship is supported; otherwise retain it and flag the missing connection.
 
@@ -246,9 +252,15 @@ Example revision log:
 
 Read the revision back against the source. Could the original be true while a new part of the revision is false? Check each added item in a list or familiar pairing, any broader category, and any newly implied cause. When linking findings, carry a comparison group, condition, or explanation from one finding to the next only if the source applies it to both. For example, “lower costs” leaves delivery time open. “Lower costs and faster delivery” adds an outcome, and “better overall performance” broadens the claim. Remove unsupported additions while keeping explanations and transitions that convey the original reasoning.
 
+- [ ] **Check for Lost Meaning**
+
+Could every revised sentence be accurate while the reader misses the author’s central insight? Recover the reason for a choice or the implication of a finding from the source and the author’s clarifications. Keep the original conditions and leave open questions open.
+
+When the author clarifies the point, revise any wording that pulls readers toward a different conclusion. If a difference is the signal of interest, keep its reported magnitude and the use the author proposes for it. Remove words such as “only” or “negligible” when they dismiss that signal. Keep them when the author intends the limitation or the word restricts scope, as in “only the treated samples.”
+
 - [ ] **Perform Final Accuracy and Prose Review**
 
-For `revision`, compare the edited passage with the source before the final prose read. Would the intended reader take away the same main point, the same reason the result matters, and the same degree of certainty? Can the reader understand it without access to drafting notes? Check that the revision identifies the same measured quantities and comparisons.
+Read the revised prose continuously for rhythm and voice. Keep effective original phrasing, especially a concrete observation or turn of phrase that conveys the author’s judgment. Revise repetitive openings or labored clauses where they interrupt the thought. Preserve deliberate repetition and parallel structure. Check that readers can follow the reasoning without drafting notes and that the quantities, comparisons, and degree of certainty remain faithful to the source.
 
 When recasting a sentence, check who performed the action and whether it was possible, required, planned, or actually done. “The team need not repeat the test” leaves open whether the team repeated it. Likewise, an omission in an assessment may say nothing about the method being assessed.
 
