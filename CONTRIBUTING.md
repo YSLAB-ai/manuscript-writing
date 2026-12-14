@@ -14,7 +14,9 @@ Thank you for improving `manuscript-writing`.
 - Support factual additions and corrections with evidence. When an example retains an unresolved author claim, identify what needs verification.
 - Do not add fabricated citations, benchmarks, novelty claims, or domain claims.
 - Keep examples clearly labeled as examples unless they are backed by citations, and specify which inputs are supplied when showing quantitative or boundary-condition edits.
-- Preserve the three public modes (`revision` applies edits, `review` provides suggestions without altering prose, `draft` builds prose from notes using `[TODO]` placeholders for missing facts) and non-destructive file rules (new `-revised` / `-reviewed` copies for `.docx`/`.pdf` and non-Git files; in-place edits by default for Git-tracked `.tex`/`.md` files in `revision` or `draft` mode).
+- Preserve all three modes. Revision applies supported edits, review leaves the body unchanged, and draft uses explicit placeholders for necessary missing facts.
+- Protect source files and existing outputs. Default to in-place edits only for tracked plain-text targets. Preserve untracked originals, notes, and Office or PDF sources.
+- Test changes against both sides of the relevant decision, such as first use and later reuse of a term. Keep unpublished material and local paths out of public examples.
 - Keep `SKILL.md` concise and place detailed rubric items in `references/`.
 
 ## Validation

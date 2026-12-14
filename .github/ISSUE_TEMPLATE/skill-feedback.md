@@ -11,6 +11,7 @@ assignees: ""
 - [ ] Checklist improvement
 - [ ] Revision mode issue
 - [ ] Review mode issue
+- [ ] Draft mode issue
 - [ ] Install or compatibility issue
 - [ ] Documentation issue
 

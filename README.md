@@ -1,88 +1,91 @@
 # manuscript-writing
 
-![Version: 1.1.0](https://img.shields.io/badge/version-1.1.0-teal.svg)
+![Version: 1.2.0](https://img.shields.io/badge/version-1.2.0-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
 `manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s voice and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-**In a blind test of 42 scientific revisions, both reviewers preferred the skill over unaided AI on 22 examples. They preferred unaided AI on one, tied the editors on 12, and gave mixed votes on seven.**
+**In a blind comparison of 168 scientific revisions, both AI reviewers preferred v1.2.0 over unaided AI in 82 cases and preferred unaided AI in 11.** They tied the editors in 52 cases and gave mixed votes in 23.
 
-[Install the skill](#install) · [Try revision, review, or draft mode](#use) · [Read the editing checklist](references/revision-checklist.md) · [Version notes (v1.1.0)](CHANGELOG.md)
+[Install](#install) · [Use the skill](#use) · [Editing checklist](references/revision-checklist.md) · [Version notes](CHANGELOG.md) · [Anonymous rankings](benchmark/v1.2.0-rankings.csv)
 
 ## Scientific editing results
 
-Two AI editors received identical prompts and original passages. One used the skill and the other worked unaided. Two independent AI reviewers ranked both revisions alongside a reference edit, with the authors hidden and the order varied. They judged preservation of meaning first, then clarity, logical flow, grammar, and fit to the request.
+### v1.2.0 · December 14, 2026
 
-### Fresh examples
+The editors received the same prompts and source passages. One used this skill and the other worked unaided. Two AI reviewers per case ranked both revisions and a reference edit in varying order, with identities hidden. They judged fidelity first, followed by clarity, flow, grammar, natural voice, and fit to the request.
 
-| Material | Examples | Skill preferred | Unaided AI preferred | Tied | Mixed |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Academic sentences | 24 | 12 | 0 | 7 | 5 |
-| Research paragraphs from 10 projects | 18 | 10 | 1 | 5 | 2 |
-| **Scientific subtotal** | **42** | **22** | **1** | **12** | **7** |
-| General proofreading | 12 | 2 | 1 | 7 | 2 |
-| **All examples** | **54** | **24** | **2** | **19** | **9** |
+| Material | Cases | Skill wins | Unaided wins | Both tie | Mixed | Skill score / 100 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Academic sentences | 144 | 64 | 9 | 52 | 19 | 69.6 |
+| Research passages with earlier context | 24 | 18 | 2 | 0 | 4 | 83.3 |
+| **Scientific subtotal** | 168 | 82 | 11 | 52 | 23 | 71.6 |
+| General proofreading | 72 | 28 | 3 | 35 | 6 | 67.4 |
+| **All cases** | 240 | 110 | 14 | 87 | 29 | 70.3 |
 
-A preference or tie counts when both reviewers agreed. Mixed votes include a preference paired with a tie or opposing preferences. Among the 23 scientific cases with a unanimous winner, the skill won **22 (95.7%)**.
+Wins and ties require agreement. Mixed votes include a preference paired with a tie or opposite preferences. The score averages individual reviewer votes, giving one point for a skill win, half for a tie, and zero for a loss, then scales the result to 100. The scientific score of **71.6** comes from 180 votes for the skill, 35 for unaided AI, and 121 ties. The two ratings of each passage describe one case.
 
-### Earlier comparison
+### What the comparisons tell us
 
-| Material | Examples | Skill preferred | Unaided AI preferred | Tied | Mixed |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Academic sentences | 40 | 13 | 4 | 16 | 7 |
-| Research manuscript sentences | 24 | 7 | 2 | 14 | 1 |
-| General proofreading | 18 | 6 | 3 | 6 | 3 |
-| **All examples** | **82** | **26** | **9** | **36** | **11** |
-
-The second round used fresh material and included whole research paragraphs. The different samples limit comparisons between rounds. Both rounds preceded the [final refinements to causality and scope](https://github.com/YSLAB-ai/manuscript-writing/commit/2a5c854039bafb74ede7cf5c7a91f536ca86240d), which received targeted follow-up tests.
+- **Manuscript context.** In 20 passages, earlier excerpts defined 31 terms used again in the target, counting a term once per passage. The v1.2 editor, the unaided editor, and a separate v1.1 editor each reused all 31 short forms without repeating the definitions. No improvement over v1.1 was demonstrated on this check.
+- **Human references.** Only the 24 research passages had verified human edits. Both reviewers preferred each AI revision to the tracked edit in all 24. A tracked edit can change just one detail or reflect information elsewhere in the manuscript. The AI editors revised the entire excerpt, and the reviewers saw selected context. This result cannot establish superiority over human editing.
+- **Limitations.** The editors and reviewers were separate agents from the same model family. The 216 external references have distinctive punctuation spacing that may have biased rankings against those references. Shared preferences and repeated projects limit generalization. These scores measure editorial preference. Scientific accuracy still requires checking the evidence. The 240-case study compared v1.2 with unaided AI. The direct comparison with v1.1 below uses just the research subset.
 
 <details>
-<summary>What the scores measure</summary>
+<summary>Sample, scoring data, and separate behavior checks</summary>
 
-The tables compare the two AI edits within each three-way ranking. The research references came from tracked human edits. The other references came from a sentence-editing dataset with unverified authorship. The reviewers saw the same source excerpts as the AI editors. The human editor had access to the larger manuscript.
+The sample used 144 academic sentences from `sft_scientific`, 72 general sentences from `sft_pro_editor`, and 24 tracked passages from nine research projects. Reference authorship in the two sentence datasets is unverified. The main comparison uses the two AI edits within each ranking. The external sentences were sampled across seven editing prompts with seed `20261214`, screening for duplicates, previously tested originals, and extraction quality. The tracked set includes two full paragraphs and 22 complete-sentence excerpts from longer paragraphs. Selection favored available context.
 
-A third blind reviewer checked the 18 research paragraphs for changes in scientific meaning. That reviewer flagged four unaided revisions and zero skill-assisted revisions. The two ranking reviewers caught a possible causal overstatement the third reviewer missed. The skill described a growth condition as improving film quality where the source reported better quality in films grown under that condition.
+The 24 research cases included earlier text supplied to both editors and reviewers as prior context in the same section for the exercise. This setup tests continuity in excerpts. The model did not edit complete manuscripts. An isolated sentence received no automatic advantage for expanding or retaining abbreviations. Figure captions were excluded from the scored sample because tracked caption changes can anticipate later artwork.
 
-The editors and reviewers used the same model family and may share stylistic preferences. The scores measure editorial preferences on these samples. Scientific accuracy still depends on the underlying evidence.
+After editing, four fresh reviewers each ranked 120 cases. Candidate positions were balanced by source group and rotated for the second review. In 61 cases the two AI versions were identical after whitespace normalization. Both reviewers tied each of those pairs.
+
+The [anonymous rankings](benchmark/v1.2.0-rankings.csv) contain one row per case. Each reviewer’s three rank columns use 1 for the best candidate and equal numbers for ties. Compare the skill and unaided ranks within each reviewer, then apply the agreement and score rules above. The reviewer numbers identify two passes per item. Source passages, manuscript paths, and unpublished edits are omitted.
+
+Separately, v1.1 and v1.2 each met the criteria for 12 constructed tasks covering abbreviation reuse, figure versions and callouts, qualifiers, notation, fragments, causality, drafting, review, and author intent. The figure tasks supplied descriptions of the artwork. These checks are outside the 240 scored cases.
 
 </details>
 
+### How did v1.2 compare with v1.1?
+
+Two additional blind reviewers compared the versions on the same 24 research passages with the same preceding context. The order was reversed between reviewers.
+
+| Cases | v1.2 wins | v1.1 wins | Both tie | Mixed | v1.2 score / 100 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 24 | 11 | 4 | 2 | 7 | 62.5 |
+
+This [exploratory comparison](benchmark/version-comparison.csv) reuses the research subset. It is too small to establish a general advantage or isolate the effect of an individual rule. In case 237, both reviewers preferred v1.1. It kept the broader phrase “prepared by” for a list of processing methods. The v1.2 edit changed it to “grown by,” implying that every listed step was a growth method.
+
+A separate blind AI reviewer comparing all 72 research edits with their source text flagged substantive differences in 0 of 24 v1.2 edits, 6 of 24 unaided edits, and 13 of 24 tracked human edits. Those flags measure departures from the excerpt, including possible corrections. The reviewer missed the wording issue in case 237.
+
 ## Two examples from the blind test
 
-These excerpts show why the reviewers preferred the skill in two research paragraphs.
+These short excerpts show one preference in each direction. The case numbers refer to the anonymous rankings.
 
-### Keep the physical relationship intact
+| Case | With the skill | Unaided AI | What mattered |
+| --- | --- | --- | --- |
+| 014 · Optimization | “The optimal parameter values” | “the best-fit parameters” | The source mentions minimization. Both reviewers preferred the skill because fitting was unspecified. |
+| 118 · Mixing temperature | “in thicker hydrogen layers” | “for thicker hydrogen layers” | Both preferred unaided AI. “In” can imply a location, while the source gives a condition. |
 
-The original says that both thickness and thermal conductivity affect thermal resistance.
+<details>
+<summary>Historical comparisons on earlier versions</summary>
 
-| Editor | Excerpt |
-| --- | --- |
-| Unaided AI | “Minimizing overall thermal resistance requires selecting the epitaxial layer thickness with its effect on thermal conductivity in mind.” |
-| With the skill | “Because overall thermal resistance depends on both layer thickness and thermal conductivity, designers should account for both when selecting the thickness that minimizes thermal resistance.” |
+Before v1.1, a 54-case study recorded 24 unanimous wins for the skill, 2 for unaided AI, 19 ties, and 9 mixed cases. Its 42 scientific cases gave 22, 1, 12, and 7 respectively. An earlier 82-case study gave 26, 9, 36, and 11. Both rounds preceded the [causality and scope refinements](https://github.com/YSLAB-ai/manuscript-writing/commit/2a5c854039bafb74ede7cf5c7a91f536ca86240d).
 
-The unaided edit implies that thickness changes thermal conductivity. The skill keeps the two factors distinct.
+The earlier 240-case v1.1 study included captions and used different inputs. It recorded 83 unanimous skill wins, 30 unaided wins, 86 ties, and 41 mixed cases. The caption subset included a table title and repeated artwork. In several cases a later figure supported a human change that readers of the caption alone had questioned. Differences in sampling, context, and judging prevent attributing score changes across studies to a particular rule.
 
-### Preserve the stated measurement conditions
-
-The original describes a calibration performed before measuring gate resistance.
-
-| Editor | Excerpt |
-| --- | --- |
-| Unaided AI | “Before measuring gate resistance under operating conditions, we calibrated the temperature coefficient of resistance (TCR) of the gate metal.” |
-| With the skill | “Before measuring the gate resistance, we calibrated the temperature coefficient of resistance (TCR) of the gate metal.” |
-
-The phrase “under operating conditions” adds a detail the source never specifies.
+</details>
 
 ## What It Does
 
-- **Revision (`revision`)** edits existing prose directly. In Git-tracked plain-text files (`.tex`, `.md`), it edits in place while preserving macros, citations, and math so `git diff` tracks changes; for `.docx` and `.pdf`, it writes a new `-revised` copy and reserves comments for unresolved questions.
-- **Review (`review`)** delivers prioritized, actionable feedback without altering the manuscript body, using anchored comments in a `-reviewed` `.docx`/`.pdf` copy or quote-anchored notes for pasted text and `.tex`/`.md` files.
-- **Draft (`draft`)** turns rough lab notes, bullet outlines, figure takeaways, or reviewer-rebuttal points into connected scientific prose strictly from supplied facts, inserting explicit `[TODO: ...]` (or `\todo{...}`) placeholders instead of guessing missing details.
-- **Edit-depth tiers (`light`, `standard`, `deep`)** scale from quick grammar/wordiness cleanup (`light`), to everyday paragraph flow and section-aware clarity (`standard`, default), to full pre-submission verification across figures, equations, units, and literature (`deep`).
+- **Revision** edits existing prose. It keeps the reasoning that connects sentences, checks definitions across the manuscript, and preserves qualifiers, symbols, and attribution.
+- **Review** gives prioritized feedback while leaving the body unchanged. It identifies the relevant version when captions and artwork disagree.
+- **Draft** turns supplied facts into connected prose. Missing inputs receive explicit placeholders. A research request can also use evidence from inspected sources.
+- **Depth** ranges from `light` proofreading through `standard` everyday editing to `deep` verification of the relevant evidence, calculations, and references.
 
-All modes follow the top-down [revision checklist](references/revision-checklist.md) (Phases 0–4: scope and genre setup → macro flow → evidence alignment → sentence precision and natural voice → final meaning audit). Unresolved factual questions appear under `Needs Verification` by default; ask for revised text only when you just want the passage.
+The [checklist](references/revision-checklist.md) starts with the reading context and ends with an audit for added or lost meaning. For tracked plain-text targets the default is to edit in place. The skill preserves untracked originals and creates separate Office and PDF outputs. Ask for revised text only to omit the log and verification notes.
 
 ## Compatibility
 
@@ -157,7 +160,7 @@ OpenClaw loads skills from directories containing `SKILL.md`, including `~/.open
 
 ### Revision Mode
 
-Everyday paragraph or LaTeX section revision (`standard` depth by default; add `light` for quick proofreading or `deep` for a pre-submission audit):
+Everyday paragraph or LaTeX section revision (`standard` depth by default; add `light` for quick proofreading or `deep` for a pre-submission audit).
 
 ```text
 Use $manuscript-writing in revision mode on sections/results.tex.
@@ -190,7 +193,7 @@ For `.docx` or `.pdf` files:
 
 ```text
 Use $manuscript-writing in review mode on this DOCX/PDF.
-Create a new commented document. Do not edit the manuscript body; put suggested revisions, citation needs, and verification steps in comments.
+Create a new commented document. Keep the manuscript body unchanged. Put suggested revisions, citation needs, and verification steps in comments.
 ```
 
 ### Draft Mode (Lab Notes, Captions, and Reviewer Rebuttals)
@@ -204,7 +207,7 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 
 ## Version Notes
 
-Latest release: **v1.1.0 (2026-12-13)** — adds `draft` mode, `light`/`standard`/`deep` depth tiers, Git-friendly LaTeX and Markdown support, top-down macro-to-micro checklist ordering (Phases 0–4), section and everyday genre norms (including captions, proposals, and reviewer rebuttals), anti-AI-cliché rules, and `scripts/quick_validate.py`. See [CHANGELOG.md](CHANGELOG.md) for full release notes.
+**v1.2.0 · December 14, 2026** clarifies when to reuse abbreviations, how to repair incomplete grammar without inventing facts, and how to handle figures that change between drafts. It also strengthens checks for qualifiers and notation and resolves conflicts in review and file delivery. See the [changelog](CHANGELOG.md).
 
 ## Repository Layout
 
@@ -222,6 +225,8 @@ assets/hero.png
 assets/demo-review.png
 assets/detector-check.png
 agents/openai.yaml
+benchmark/v1.2.0-rankings.csv
+benchmark/version-comparison.csv
 references/revision-checklist.md
 scripts/quick_validate.py
 ```

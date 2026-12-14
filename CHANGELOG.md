@@ -2,6 +2,16 @@
 
 All notable changes to `manuscript-writing` are documented in this file.
 
+## [1.2.0] - 2026-12-14
+
+### Changed
+
+- Check first use across the document, reuse established abbreviations, and revisit definitions after moving text. Account for standalone abstracts, captions, tables, and partial excerpts.
+- Clarify relationships supported by the source, repair missing grammar, and preserve the author’s reasoning, qualifications, judgments, and notation.
+- Match captions to the intended figure version. Distinguish requested artwork changes from content visible in the current draft.
+- Clarify review, drafting, proofreading, and text-only delivery. Restrict default in-place edits to tracked text targets and check annotated outputs for unintended changes.
+- Report a new blind comparison and separate context and behavior checks in the [README](README.md#scientific-editing-results).
+
 ## [1.1.0] - 2026-12-13
 
 ### Added
