@@ -5,9 +5,11 @@ description: Use when drafting, revising, or reviewing scientific, technical, or
 
 # Manuscript Writing
 
-Write for the intended reader. Preserve the author's purpose, technical meaning, voice, and emphasis. Read the [revision checklist](references/revision-checklist.md) and apply the checks relevant to the requested work.
+Write for the intended reader. Preserve the author's purpose, technical meaning, emphasis, and tone. Read the [revision checklist](references/revision-checklist.md) and apply the checks relevant to the requested work.
 
 Organize the argument before polishing sentences. Keep the reasoning and connections readers need to follow a whole paragraph. Remove repetition and ornate phrasing without optimizing for short sentences. Under a length limit, cut incidental detail before the central insight or its qualifications.
+
+Avoid first person in drafted and revised prose unless the author explicitly requests it. Let the phenomenon, method, comparison, or finding carry the argument. First-person wording in the request, notes, or existing draft does not by itself establish that preference. Respect the requested editing scope and leave quotations intact.
 
 ## Modes, Depth, and Scope
 
@@ -15,7 +17,7 @@ Follow the requested deliverable, scope, and format. Use venue conventions for c
 
 - **Revision** (`revision`) applies supported edits directly to existing prose.
 - **Review** (`review`) gives prioritized recommendations. Leave the manuscript body unchanged.
-- **Draft** (`draft`) turns supplied notes, takeaways, or rebuttal points into connected prose. Use supplied facts and relationships. For a research request, also use evidence from sources actually inspected within the requested scope. Mark necessary missing inputs with a specific `[TODO: ...]` in the draft. In LaTeX use `\todo{...}` only if defined, otherwise use a markup-safe text placeholder.
+- **Draft** (`draft`) builds prose from supplied facts and relationships. Follow the [drafting guide](references/drafting.md) when composing new prose from notes, including new sections within a revision. Organize the evidence around the reader's question before writing. For a research request, also use evidence from sources actually inspected within scope. Mark necessary missing inputs with a specific `[TODO: ...]`. In LaTeX use `\todo{...}` only if defined, otherwise use a markup-safe text placeholder.
 - **Combined review and revision** gives one revision and a brief critique of substantive issues. Do not repeat routine edits as suggestions. Provide separate reviewed and revised files only on request.
 
 Choose depth independently of mode. A narrow request stays narrow at any depth.
@@ -38,7 +40,7 @@ Read relevant surrounding material if available, even for a short edit. Check ea
 
 1. Apply Phases 0–4 of the checklist in order, scaling the work to the task. In review mode, treat edits as recommendations.
 2. Track applicable checks silently. Report consequential limitations once, subject to [Delivery](#delivery).
-3. Compare the final text with the source for added and lost meaning, misplaced modifiers, altered symbols, and repeated or missing definitions. Read it continuously for flow and audience fit.
+3. Read across paragraphs and sections for continuity and audience fit. In drafts, revise passages that still read like a log of actions or a list of facts. Check the final text against the source for added and lost meaning, misplaced modifiers, altered symbols, and repeated or missing definitions.
 
 ## Document and Text Files
 

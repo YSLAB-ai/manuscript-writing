@@ -1,4 +1,4 @@
 interface:
   display_name: "Manuscript Writing"
   short_description: "Draft, revise, or review scientific writing"
-  default_prompt: "Use $manuscript-writing to revise, review, or draft as requested, preserving the author’s meaning, terminology, and voice as the argument develops."
+  default_prompt: "Use $manuscript-writing to draft, revise, or review this work for its intended readers, preserving the scientific meaning and developing a coherent argument."

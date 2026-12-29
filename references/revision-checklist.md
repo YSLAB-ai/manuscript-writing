@@ -13,7 +13,7 @@ Identify the audience, purpose, venue, format, requested span, and any length li
 Tailor flow, detail level, and formatting to the specific scientific genre:
 - **Abstracts.** Make the problem, approach, supported findings, and implication clear within the venue’s length limit. Include quantitative findings when supplied and relevant. Check terminology independently of the body when the abstract must stand alone.
 - **Introductions.** Move from established knowledge to the specific unresolved limitation and how the present work addresses it. Allow high-level summary claims when supported later in the manuscript.
-- **Methods.** Prioritize chronological or modular reproducibility over stylistic variety. Never trim calibration steps, sampling intervals, tolerances, equipment models, or software versions for brevity.
+- **Methods.** Group procedures by what they establish and retain the order needed to reproduce them. Keep calibration steps, sampling intervals, tolerances, equipment models, and software versions. Explain a control or choice where its purpose matters and the source supports it.
 - **Results and discussion.** Anchor Results paragraphs in observations and figures/tables while keeping observation distinct from speculation. In Discussion, allow mechanistic interpretation and literature comparisons matched to stated certainty (`"consistent with"`, `"suggests"`).
 - **Figures and tables.** Map panels to their contents and include relevant supplied units, sample sizes, and error-bar definitions. Respect venue rules for standalone captions and noun-phrase titles. Check the intended version in Phase 2.
 - **Point-by-point responses.** Keep the reviewer’s own words intact. Answer each concern directly, give supporting evidence, and distinguish proposed work from completed changes. Report exact locations only when verified.
@@ -45,11 +45,11 @@ After: "After thermal cycling, the resistance increased from 10 ohms to 15 ohms.
 
 - [ ] **Develop the Paragraph Without Introducing Unstated Causality**
 
-Read each paragraph as a unit: identify the question it answers and where a reader could lose the thread. When moving from a finding to a next step, restore or state the open question connecting them if the source supplies that relationship; if uncertain, preserve the uncertainty or flag it.
+Identify the question each paragraph answers. If several sentences could be shuffled without changing what a reader learns, check whether the passage needs a comparison, a common condition, or a reason the details matter. Group related evidence and carry a subject or idea into the next sentence. When the connection is uncertain, keep the observations distinct and preserve the uncertainty.
 
 Draft: "We log when each parcel leaves the warehouse. We log when it is delivered. We want to know where delays occur. We plan to record when it reaches the depot."
 
-Revision: "The dispatch and delivery records give us the total transit time for each parcel. On their own, those records cannot tell us how much of that time elapsed before the parcel reached the depot. We therefore plan to record its arrival there so we can examine each leg separately and investigate where delays occur."
+Revision: "The dispatch and delivery records show each parcel’s total transit time but leave open how much of it elapsed before the parcel reached the depot. The plan to record arrival at the depot would allow delays on each leg to be examined separately."
 
 Read every new transition and subject–verb pairing as a scientific claim:
 - Participial links (`"allowing"`, `"thereby"`, `"leading to"`) and causal verbs (`"improves"`, `"reduces"`, `"prevents"`) can silently turn simultaneous observations or group comparisons into causal mechanisms.
@@ -131,7 +131,9 @@ Identify the target draft and whether the task concerns the displayed figure or 
 
 - [ ] **Write for the Intended Reader**
 
-Read as someone outside the project. Use the author’s notes to recover intent, then express the relevant reasoning in terms readers can understand. Keep drafting instructions, negotiation history, and internal status labels out of public prose. Replace private shorthand with its documented meaning. If it cannot be resolved, flag the gap without inventing an explanation.
+Read as someone outside the project. Keep drafting instructions, negotiation history, and internal status labels out of public prose. Replace private shorthand with its documented meaning. If it cannot be resolved, flag the gap without inventing an explanation.
+
+Interpret “plain language” in light of the audience and genre. In a research paper, retain precise terms the field relies on, explain unfamiliar ones where needed, and simplify the wording around them. For nonspecialists, introduce the concept through a concrete description and explain why it matters. Use direct instructions or elementary definitions only when they help the intended reader.
 
 - [ ] **Check What Each Phrase Modifies**
 
@@ -164,18 +166,22 @@ Remove generic promotional language when it contributes no meaning. Preserve an 
 
 - [ ] **Choose Voice to Fit Emphasis and Eliminate LLM Editorial Tics**
 
-Choose subjects that carry the logic forward while keeping agency clear. Use first person when it identifies an author decision. Let the result, question, or comparison lead when that helps readers follow the paragraph. Avoid a mechanical succession of identical subject–verb openings.
+Follow the [first-person guidance](../SKILL.md#manuscript-writing) even when describing an author decision. State the criterion and its consequence. If attribution matters, identify the responsible person or group using a role supported by the source. A single passive construction can suit a procedure. Avoid strings of passives or repeated substitutes such as “the authors” and “this study.” When first person is explicitly requested, use it naturally and keep the scientific point in focus.
 
 Read for stock phrasing and unnatural rhythm.
 - Drop commentary tails such as “highlighting its importance” if they add no supported insight. Keep a participial clause that accurately describes a method or relationship.
 - Replace generic emphasis and stock phrases with the actual result or reasoning. Keep an ordinary word when it has a precise technical function.
-- Vary sentence length naturally — use short sentences for key findings or turns in the argument and compound sentences for genuine conditional or comparative relationships.
+- Vary sentence structure with the reasoning. A subordinate clause can place a condition beside the finding it limits. A parallel construction can bring two comparisons together. A short sentence can mark a decisive turn. Keep useful repetition when it helps the reader track the same quantity.
 
 - [ ] **Fit Lists and Punctuation to the Genre**
 
 Use cohesive paragraph prose in journal sections where narrative is expected, while preserving structured bullet lists, numbered aims, and parallel checklists in proposals, reports, protocols, and reviewer rebuttals. Break up sprawling dash-bridged clauses into clean sentences, preserving compound-word hyphens, minus signs (`−`), numeric ranges, and LaTeX notation (`--`, `---`, math mode).
 
 ## Phase 4: Final Output Audit
+
+- [ ] **Read Across the Whole Requested Span**
+
+Read the prose without relying on headings. Follow each important question to its evidence and answer, including any uncertainty that remains. Check whether a change of topic interrupts an unresolved comparison, and whether the abstract and conclusion make the same bounded claims as the body. Read adjacent paragraphs together for repetitive openings, unexplained jumps, and lists disguised as prose. Check for unrequested first person throughout, including possessives such as “our” and “my.” In review, identify the break and recommend a repair. For a narrow task, stay within scope.
 
 - [ ] **Check for Added Meaning**
 
