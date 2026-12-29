@@ -1,15 +1,57 @@
 # manuscript-writing
 
-![Version: 1.2.0](https://img.shields.io/badge/version-1.2.0-teal.svg)
+![Version: 1.3.0](https://img.shields.io/badge/version-1.3.0-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
-`manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s voice and level of certainty, and checks that smoother wording still conveys the same scientific claim.
+`manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s tone and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
 **In a blind comparison of 168 scientific revisions, both AI reviewers preferred v1.2.0 over unaided AI in 82 cases and preferred unaided AI in 11.** They tied the editors in 52 cases and gave mixed votes in 23.
 
-[Install](#install) · [Use the skill](#use) · [Editing checklist](references/revision-checklist.md) · [Version notes](CHANGELOG.md) · [Anonymous rankings](benchmark/v1.2.0-rankings.csv)
+[Install](#install) · [Use the skill](#use) · [Drafting guide](references/drafting.md) · [Editing checklist](references/revision-checklist.md) · [Version notes](CHANGELOG.md) · [Revision rankings](benchmark/v1.2.0-rankings.csv)
+
+## Drafting tests
+
+### v1.3.0 · December 28, 2026
+
+The [16 fictional studies and 48 drafts](benchmark/v1.3.0-drafts.json) cover two blind tests. Each case has three drafts and two independent sets of [rankings and ratings](benchmark/v1.3.0-drafting.csv). The reviewers prioritized fidelity to the notes, then argument, paragraph flow and voice.
+
+**Pilot.** The first 12 cases comprise four brief papers and eight standalone sections. The pilot guide (commit `17c45c3`) received more unanimous preferences than unaided AI but fewer than v1.2. Reviewers identified abrupt sequences of procedures and awkward subjects. The final guide added a pass for paragraph development and natural attribution.
+
+**Follow-up.** Four fresh papers compared the final guide with the pilot guide and v1.2. None of the four drafts from the final guide used first person. Its average flow rating was 4.38/5, compared with 4.63 for both alternatives. The small follow-up did not demonstrate an improvement in flow. The two tests use different prompts and should be interpreted separately. The pilot is the only drafting test here with an unaided comparison.
+
+**First person.** In the pilot, 11 prompts left the voice open. First-person pronouns appeared in 10 of 11 unaided drafts, 10 of 11 v1.2 drafts and none of the 11 pilot-guide drafts. All three conditions used first person for the one paper whose authors expressly requested it. This check measures adherence to a preference. Reviewers were given no pronoun targets.
+
+| Cases | Version | Compared with | Wins | Losses | Both tie | Mixed | Score / 100 |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Pilot (12) | v1.3 pilot | v1.2 | 3 | 7 | 0 | 2 | 33.3 |
+| Pilot (12) | v1.3 pilot | Unaided | 7 | 2 | 1 | 2 | 70.8 |
+| Follow-up (4) | v1.3 final | v1.2 | 0 | 1 | 0 | 3 | 43.8 |
+| Follow-up (4) | v1.3 final | v1.3 pilot | 1 | 2 | 0 | 1 | 31.3 |
+
+| Mean rating out of 5 | Writer | Fidelity | Argument | Paragraph flow | Voice and audience |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Pilot | v1.3 pilot | 4.88 | 4.88 | 4.46 | 4.96 |
+| Pilot | v1.2 | 4.96 | 4.92 | 4.83 | 4.96 |
+| Pilot | Unaided | 4.71 | 4.50 | 4.54 | 4.92 |
+| Follow-up | v1.3 final | 4.75 | 5.00 | 4.38 | 5.00 |
+| Follow-up | v1.3 pilot | 5.00 | 4.75 | 4.63 | 5.00 |
+| Follow-up | v1.2 | 4.63 | 5.00 | 4.63 | 5.00 |
+
+Each win, loss, or tie requires agreement. Mixed votes include opposing preferences or a preference paired with a tie. The score gives each reviewer vote one point for a win by the version listed, half a point for a tie, and zero for a loss. It scales the average to 100. In the raw rankings, 1 is best. Separate ratings run from 1 to 5, with 5 strongest.
+
+<details>
+<summary>Design and limitations</summary>
+
+Two agents created separate sets of six prompts for the pilot. Cases 1–6 informed development. Cases 7–12 were reserved for a separate check. A third agent created four new prompts for the follow-up. Each set used a separate writer per condition. All writers received the same prompts and evidence within each case. Preliminary drafts used during development were excluded.
+
+Each set had two independent reviewers who saw anonymous candidates in varied orders. All six possible orders appeared once per reviewer in each six-case set. The second reviewer saw each candidate in a different position and read the cases in reverse order. Writers and reviewers were AI agents from the same model family.
+
+Both samples are small, and the longest assigned paper was 620 words. These rankings measure preferences on the supplied cases. They do not establish human preference or performance on full-length manuscripts. The older 240-case revision comparison below tested v1.2.
+
+</details>
+
 
 ## Scientific editing results
 
@@ -82,8 +124,10 @@ The earlier 240-case v1.1 study included captions and used different inputs. It 
 
 - **Revision** edits existing prose. It keeps the reasoning that connects sentences, checks definitions across the manuscript, and preserves qualifiers, symbols, and attribution.
 - **Review** gives prioritized feedback while leaving the body unchanged. It identifies the relevant version when captions and artwork disagree.
-- **Draft** turns supplied facts into connected prose. Missing inputs receive explicit placeholders. A research request can also use evidence from inspected sources.
+- **Draft** organizes supplied evidence around the reader’s question. It distinguishes an author’s established voice from lab shorthand, connects comparisons to their limits, and checks the paper from introduction to conclusion. Necessary missing inputs receive explicit placeholders. Research requests can also use evidence from inspected sources.
 - **Depth** ranges from `light` proofreading through `standard` everyday editing to `deep` verification of the relevant evidence, calculations, and references.
+
+The skill discourages first person unless the author specifically asks for it. An author who prefers that voice can say “Use first person plural throughout.” First-person wording in notes alone does not set the style.
 
 The [checklist](references/revision-checklist.md) starts with the reading context and ends with an audit for added or lost meaning. For tracked plain-text targets the default is to edit in place. The skill preserves untracked originals and creates separate Office and PDF outputs. Ask for revised text only to omit the log and verification notes.
 
@@ -95,8 +139,8 @@ The [checklist](references/revision-checklist.md) starts with the reading contex
 | Claude Code | `~/.claude/skills/manuscript-writing` or `.claude/skills/manuscript-writing` | `/manuscript-writing ...` |
 | Antigravity / Gemini | `~/.gemini/config/skills/manuscript-writing` or `.agents/skills/manuscript-writing` | Automatic on matching tasks or ask to use `manuscript-writing` |
 | OpenClaw | `~/.openclaw/skills/manuscript-writing` or `skills/manuscript-writing` | Use when the request matches the skill description |
-| Generic AI agent with web or repo access | Send the repo link: `https://github.com/YSLAB-ai/manuscript-writing` | Ask it to read `SKILL.md` and follow `references/revision-checklist.md` |
-| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs; otherwise paste `SKILL.md` and `references/revision-checklist.md` | Ask for `revision`, `review`, or `draft` mode (and optional `light`, `standard`, or `deep` depth) |
+| Generic AI agent with web or repo access | Send the repo link `https://github.com/YSLAB-ai/manuscript-writing` | Ask it to read `SKILL.md` and follow the linked references for the task |
+| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs. Otherwise paste `SKILL.md`, `references/revision-checklist.md`, and for drafts `references/drafting.md` | Ask for `revision`, `review`, or `draft` mode (and optional `light`, `standard`, or `deep` depth) |
 
 ## Install
 
@@ -196,9 +240,16 @@ Use $manuscript-writing in review mode on this DOCX/PDF.
 Create a new commented document. Keep the manuscript body unchanged. Put suggested revisions, citation needs, and verification steps in comments.
 ```
 
-### Draft Mode (Lab Notes, Captions, and Reviewer Rebuttals)
+### Draft Mode
 
-Use this to turn rough experimental bullets or rebuttal points into clean prose without invented details:
+For a complete paper, give the intended audience and the evidence, including the limits of each comparison. The [drafting guide](references/drafting.md) includes a worked example.
+
+```text
+Use $manuscript-writing in draft mode to write a short paper from these notes for a materials science journal.
+Use plain English for researchers. Cover the full study, including the control that changed our interpretation.
+```
+
+For a single section or reviewer response, specify the target span.
 
 ```text
 Use $manuscript-writing in draft mode to turn these lab bullets and Figure 3 takeaways into a Results subsection (or point-by-point reviewer response).
@@ -207,7 +258,7 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 
 ## Version Notes
 
-**v1.2.0 · December 14, 2026** clarifies when to reuse abbreviations, how to repair incomplete grammar without inventing facts, and how to handle figures that change between drafts. It also strengthens checks for qualifiers and notation and resolves conflicts in review and file delivery. See the [changelog](CHANGELOG.md).
+**v1.3.0 · December 28, 2026** adds a drafting workflow for scientific papers and sections, with guidance on author voice, paragraph development, audience, and continuity across sections. See the [changelog](CHANGELOG.md).
 
 ## Repository Layout
 
@@ -226,7 +277,10 @@ assets/demo-review.png
 assets/detector-check.png
 agents/openai.yaml
 benchmark/v1.2.0-rankings.csv
+benchmark/v1.3.0-drafting.csv
+benchmark/v1.3.0-drafts.json
 benchmark/version-comparison.csv
+references/drafting.md
 references/revision-checklist.md
 scripts/quick_validate.py
 ```

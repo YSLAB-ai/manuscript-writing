@@ -1,0 +1,97 @@
+case,kind,review,label,writer,rank,fidelity,argument,flow,voice
+1,paper,1,C,Unaided,3,5,4,5,5
+1,paper,1,A,v1.2,2,5,5,4,5
+1,paper,1,B,v1.3 pilot,1,5,5,5,5
+1,paper,2,B,Unaided,3,4,4,5,5
+1,paper,2,C,v1.2,1,5,5,5,5
+1,paper,2,A,v1.3 pilot,2,5,5,4,5
+2,paper,1,B,Unaided,2,5,5,4,5
+2,paper,1,C,v1.2,1,5,5,5,5
+2,paper,1,A,v1.3 pilot,3,5,5,4,5
+2,paper,2,A,Unaided,1,5,5,5,5
+2,paper,2,B,v1.2,1,5,5,5,5
+2,paper,2,C,v1.3 pilot,3,5,5,4,5
+3,section,1,A,Unaided,3,4,4,5,5
+3,section,1,B,v1.2,1,5,5,5,5
+3,section,1,C,v1.3 pilot,2,5,4,4,5
+3,section,2,C,Unaided,3,4,4,5,5
+3,section,2,A,v1.2,1,5,5,5,5
+3,section,2,B,v1.3 pilot,2,4,5,5,5
+4,section,1,B,Unaided,3,4,5,5,5
+4,section,1,A,v1.2,1,5,5,5,5
+4,section,1,C,v1.3 pilot,2,5,5,4,5
+4,section,2,A,Unaided,3,4,5,5,5
+4,section,2,C,v1.2,1,5,5,5,5
+4,section,2,B,v1.3 pilot,2,5,5,4,5
+5,section,1,A,Unaided,2,5,5,4,5
+5,section,1,C,v1.2,3,4,4,5,5
+5,section,1,B,v1.3 pilot,1,5,5,5,5
+5,section,2,C,Unaided,3,4,4,4,5
+5,section,2,B,v1.2,2,5,5,4,5
+5,section,2,A,v1.3 pilot,1,5,5,5,5
+6,section,1,C,Unaided,1,5,5,5,5
+6,section,1,B,v1.2,3,5,5,4,4
+6,section,1,A,v1.3 pilot,1,5,5,5,5
+6,section,2,B,Unaided,1,5,5,5,5
+6,section,2,A,v1.2,3,5,5,4,5
+6,section,2,C,v1.3 pilot,1,5,5,5,5
+7,paper,1,C,Unaided,2,5,5,4,5
+7,paper,1,A,v1.2,1,5,5,5,5
+7,paper,1,B,v1.3 pilot,2,5,5,4,5
+7,paper,2,B,Unaided,2,5,5,4,5
+7,paper,2,C,v1.2,1,5,5,5,5
+7,paper,2,A,v1.3 pilot,3,5,5,4,5
+8,paper,1,A,Unaided,2,5,4,5,5
+8,paper,1,B,v1.2,1,5,5,5,5
+8,paper,1,C,v1.3 pilot,3,4,4,5,5
+8,paper,2,C,Unaided,2,5,4,5,5
+8,paper,2,A,v1.2,1,5,5,5,5
+8,paper,2,B,v1.3 pilot,3,4,4,4,4
+9,section,1,B,Unaided,3,5,5,4,4
+9,section,1,A,v1.2,1,5,5,5,5
+9,section,1,C,v1.3 pilot,2,5,5,5,5
+9,section,2,A,Unaided,2,5,5,4,5
+9,section,2,C,v1.2,1,5,5,5,5
+9,section,2,B,v1.3 pilot,2,5,5,4,5
+10,section,1,B,Unaided,3,5,4,4,5
+10,section,1,C,v1.2,2,5,4,5,5
+10,section,1,A,v1.3 pilot,1,5,5,5,5
+10,section,2,A,Unaided,3,5,4,4,5
+10,section,2,B,v1.2,2,5,5,5,5
+10,section,2,C,v1.3 pilot,1,5,5,5,5
+11,section,1,A,Unaided,3,5,5,4,5
+11,section,1,C,v1.2,1,5,5,5,5
+11,section,1,B,v1.3 pilot,2,5,5,4,5
+11,section,2,C,Unaided,3,5,4,4,5
+11,section,2,B,v1.2,1,5,5,5,5
+11,section,2,A,v1.3 pilot,2,5,5,4,5
+12,section,1,C,Unaided,3,4,4,5,5
+12,section,1,B,v1.2,2,5,5,5,5
+12,section,1,A,v1.3 pilot,1,5,5,5,5
+12,section,2,B,Unaided,3,5,4,5,4
+12,section,2,A,v1.2,1,5,5,5,5
+12,section,2,C,v1.3 pilot,2,5,5,4,5
+13,paper,1,B,v1.2,2,5,5,4,5
+13,paper,1,C,v1.3 final,1,5,5,5,5
+13,paper,1,A,v1.3 pilot,3,5,4,5,5
+13,paper,2,A,v1.2,1,5,5,5,5
+13,paper,2,B,v1.3 final,2,5,5,4,5
+13,paper,2,C,v1.3 pilot,3,5,4,4,5
+14,paper,1,A,v1.2,1,5,5,5,5
+14,paper,1,B,v1.3 final,3,5,5,4,5
+14,paper,1,C,v1.3 pilot,1,5,5,5,5
+14,paper,2,C,v1.2,3,4,5,4,5
+14,paper,2,A,v1.3 final,2,5,5,4,5
+14,paper,2,B,v1.3 pilot,1,5,5,5,5
+15,paper,1,C,v1.2,1,5,5,5,5
+15,paper,1,A,v1.3 final,3,5,5,4,5
+15,paper,1,B,v1.3 pilot,2,5,5,4,5
+15,paper,2,B,v1.2,1,5,5,5,5
+15,paper,2,C,v1.3 final,2,5,5,4,5
+15,paper,2,A,v1.3 pilot,2,5,5,4,5
+16,paper,1,A,v1.2,3,4,5,4,5
+16,paper,1,C,v1.3 final,2,4,5,5,5
+16,paper,1,B,v1.3 pilot,1,5,5,5,5
+16,paper,2,C,v1.2,2,4,5,5,5
+16,paper,2,B,v1.3 final,2,4,5,5,5
+16,paper,2,A,v1.3 pilot,1,5,5,5,5

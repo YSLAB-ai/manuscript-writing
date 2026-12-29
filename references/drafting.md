@@ -17,9 +17,11 @@ Before writing a section or paper, state its central question and the answer the
 
 ## Compose paragraphs around a point
 
-Write from the relationships among the notes. Put the shared condition or baseline where it can frame the comparison, then develop what changed, what stayed the same, or what remains uncertain. Let the next sentence pick up the quantity or idea the reader now needs explained. Give a subsidiary detail a clause when that makes its role clearer. Retain a separate sentence when it carries a distinct inference or qualification.
+Before polishing a paragraph, say what the reader should understand by its end. Build the paragraph around that point. Start from something the reader knows and let each sentence pick up an idea the preceding sentence has made relevant. Supply the connecting thought when readers would otherwise have to work out why two facts belong together. When the facts already show their relationship, let them stand.
 
-In Methods, describe the design, how a quantity is defined, or which observations qualify. Connect the operations needed to understand or reproduce that part of the design. In Results, identify the comparison and what the measurements show. In Discussion, explain what the comparison resolves and what it leaves open.
+In Methods, combine routine actions that define a single measurement or comparison. State the actual operation in a natural clause. If an instrument recorded a signal, it can be the subject. If a person applied a treatment, “the samples were coated” may read more naturally than giving a procedure the role of a person. Check who is acting after a phrase such as “to test whether.”
+
+In Results, give readers the comparison directly. Place the relevant baseline and condition near the finding. In Discussion, explain how that finding bears on the question instead of repeating the numerical breakdown. Keep a proposed application distinct from what the study demonstrated. An open question should allow for no effect or a change in either direction unless the evidence narrows those possibilities.
 
 Check each explanation against the supplied evidence. “Consistent with a contribution from X” can introduce a new causal hypothesis even when X was measured. If the source only reports that X and Y differed between groups, describe both observations and the limits of the comparison. Preserve an explicit author interpretation at its stated strength.
 
@@ -41,9 +43,7 @@ Supplied notes
 
 Possible manuscript prose
 
-> The drift study required resolving shifts of 3 µm. On a stationary target, the faster readout reduced scan time from 8 to 2 s, but the standard deviation of repeated measurements rose from 1 to 5 µm across the same set of 20 sensors. This variation exceeded the shift of interest.
->
-> The slower readout was therefore selected for the drift study. Whether the same trade-off holds for moving targets remains untested.
+> The drift study required resolving shifts of 3 µm. In tests of the same 20 sensors on a stationary target, the faster readout cut scan time from 8 to 2 s but increased the standard deviation of repeated measurements from 1 to 5 µm. Since the variation at the faster setting exceeded the shift of interest, the drift study used the slower readout. Whether the same trade-off holds for moving targets remains untested.
 
 Here the measurement requirement gives the comparison meaning. The choice follows from a reason supplied in the notes. Without that reason, report the measurements and the choice separately. If the choice itself were missing, leave it open.
 
@@ -53,4 +53,4 @@ For a paper, read the introduction's question and the discussion's answer togeth
 
 For a section, read its opening and closing alongside any supplied neighboring paragraphs. Repair abrupt changes of subject by moving related sentences together or naming the supported link. If a paragraph only repeats the preceding table, explain which contrast matters when the evidence permits.
 
-Check the grammatical subjects of consecutive sentences, including after phrases such as “at each time point.” If the passage simply lists actions, rewrite it around the design or comparison. Preserve clear attribution and genuine decisions. Read the passage again for a series of passive statements or disconnected facts. Finish with the checklist's accuracy and delivery checks.
+Read the draft once for flow before the final accuracy checks. If a passage sounds like a list, put the sentences aside and reconstruct the paragraph from its main point, supporting evidence, and qualifications. Check that simplifying the voice has preserved the scientific reasoning, natural syntax, and responsibility for decisions. Then check the revised paragraph against the original notes.
