@@ -13,45 +13,62 @@
 
 ## Drafting tests
 
-### v1.3.0 · December 28, 2026
+### v1.3.0 · December 2026
 
-The [16 fictional studies and 48 drafts](benchmark/v1.3.0-drafts.json) cover two blind tests. Each case has three drafts and two independent sets of [rankings and ratings](benchmark/v1.3.0-drafting.csv). The reviewers prioritized fidelity to the notes, then argument, paragraph flow and voice.
+**The pilot guide outscored unaided AI on standalone sections. The advantage was smaller on short papers.** Across three blind reviews per case, its preference score was **89.6/100** for eight sections and **54.2/100** for four short papers. The final guide was tested separately against v1.2 and the pilot guide. There was no direct comparison of the final guide with unaided AI.
 
-**Pilot.** The first 12 cases comprise four brief papers and eight standalone sections. The pilot guide (commit `17c45c3`) received more unanimous preferences than unaided AI but fewer than v1.2. Reviewers identified abrupt sequences of procedures and awkward subjects. The final guide added a pass for paragraph development and natural attribution.
+The [16 fictional studies and 48 drafts](benchmark/v1.3.0-drafts.json) cover two tests. Each case has three drafts and three sets of [rankings and ratings](benchmark/v1.3.0-drafting.csv). Reviewers prioritized fidelity to the notes, followed by the argument, paragraph flow, and voice.
 
-**Follow-up.** Four fresh papers compared the final guide with the pilot guide and v1.2. None of the four drafts from the final guide used first person. Its average flow rating was 4.38/5, compared with 4.63 for both alternatives. The small follow-up did not demonstrate an improvement in flow. The two tests use different prompts and should be interpreted separately. The pilot is the only drafting test here with an unaided comparison.
+| Test | Writer | Compared with | Wins | Ties | Losses | Score / 100 |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Pilot · 12 cases | v1.3 pilot | v1.2 | 15 | 1 | 20 | 43.1 |
+| Pilot · 12 cases | v1.3 pilot | Unaided | 26 | 4 | 6 | 77.8 |
+| Pilot · 12 cases | v1.2 | Unaided | 30 | 1 | 5 | 84.7 |
+| Follow-up · 4 papers | v1.3 final | v1.3 pilot | 5 | 1 | 6 | 45.8 |
+| Follow-up · 4 papers | v1.3 final | v1.2 | 5 | 2 | 5 | 50.0 |
 
-**First person.** In the pilot, 11 prompts left the voice open. First-person pronouns appeared in 10 of 11 unaided drafts, 10 of 11 v1.2 drafts and none of the 11 pilot-guide drafts. All three conditions used first person for the one paper whose authors expressly requested it. This check measures adherence to a preference. Reviewers were given no pronoun targets.
+Wins, ties, and losses count individual reviewer votes. Each vote earns the first writer one point for a win, half a point for a tie, or zero for a loss. The score is the mean multiplied by 100. Three votes on one case still describe one case.
 
-| Cases | Version | Compared with | Wins | Losses | Both tie | Mixed | Score / 100 |
-| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Pilot (12) | v1.3 pilot | v1.2 | 3 | 7 | 0 | 2 | 33.3 |
-| Pilot (12) | v1.3 pilot | Unaided | 7 | 2 | 1 | 2 | 70.8 |
-| Follow-up (4) | v1.3 final | v1.2 | 0 | 1 | 0 | 3 | 43.8 |
-| Follow-up (4) | v1.3 final | v1.3 pilot | 1 | 2 | 0 | 1 | 31.3 |
+**First person.** In the pilot, 11 prompts left the voice open. First-person pronouns appeared in 10 of 11 unaided drafts and 10 of 11 v1.2 drafts. The pilot guide used first person only for the paper whose authors explicitly requested it. None of the four follow-up drafts from the final guide used first person. Reviewers had no pronoun targets.
 
-| Mean rating out of 5 | Writer | Fidelity | Argument | Paragraph flow | Voice and audience |
+**Paragraph flow.** The pilot exposed abrupt lists of procedures and awkward grammatical subjects. The final guide added a pass for paragraph development and natural attribution. On the four follow-up papers, the final guide averaged 4.58/5 for flow, compared with 4.67 for each alternative. This small test did not demonstrate an improvement in flow.
+
+<details>
+<summary>How the reviewers differed</summary>
+
+The third review favored the pilot over v1.2 in seven of 12 cases, with four losses and one tie. The first two reviews together favored v1.2 in 16 of 24 votes. All three reviews are included at equal weight.
+
+| Test | Comparison | Earlier two / 100 | Third / 100 | All three / 100 |
+| --- | --- | ---: | ---: | ---: |
+| Pilot · 12 cases | v1.3 pilot vs v1.2 | 33.3 | 62.5 | 43.1 |
+| Pilot · 12 cases | v1.3 pilot vs Unaided | 70.8 | 91.7 | 77.8 |
+| Pilot · 12 cases | v1.2 vs Unaided | 85.4 | 83.3 | 84.7 |
+| Follow-up · 4 papers | v1.3 final vs v1.3 pilot | 31.3 | 75.0 | 45.8 |
+| Follow-up · 4 papers | v1.3 final vs v1.2 | 43.8 | 62.5 | 50.0 |
+
+Each reviewer also rated four dimensions from 1 to 5, with 5 strongest. The overall rank reflects editorial judgment. Rank 1 is best.
+
+| Test | Writer | Fidelity | Argument | Paragraph flow | Voice and audience |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Pilot | v1.3 pilot | 4.88 | 4.88 | 4.46 | 4.96 |
-| Pilot | v1.2 | 4.96 | 4.92 | 4.83 | 4.96 |
-| Pilot | Unaided | 4.71 | 4.50 | 4.54 | 4.92 |
-| Follow-up | v1.3 final | 4.75 | 5.00 | 4.38 | 5.00 |
-| Follow-up | v1.3 pilot | 5.00 | 4.75 | 4.63 | 5.00 |
-| Follow-up | v1.2 | 4.63 | 5.00 | 4.63 | 5.00 |
+| Pilot · 12 cases | v1.3 pilot | 4.92 | 4.92 | 4.56 | 4.94 |
+| Pilot · 12 cases | v1.2 | 4.97 | 4.94 | 4.78 | 4.94 |
+| Pilot · 12 cases | Unaided | 4.67 | 4.64 | 4.50 | 4.89 |
+| Follow-up · 4 papers | v1.3 final | 4.83 | 5.00 | 4.58 | 5.00 |
+| Follow-up · 4 papers | v1.3 pilot | 5.00 | 4.67 | 4.67 | 5.00 |
+| Follow-up · 4 papers | v1.2 | 4.75 | 4.92 | 4.67 | 5.00 |
 
-Each win, loss, or tie requires agreement. Mixed votes include opposing preferences or a preference paired with a tie. The score gives each reviewer vote one point for a win by the version listed, half a point for a tie, and zero for a loss. It scales the average to 100. In the raw rankings, 1 is best. Separate ratings run from 1 to 5, with 5 strongest.
+</details>
 
 <details>
 <summary>Design and limitations</summary>
 
-Two agents created separate sets of six prompts for the pilot. Cases 1–6 informed development. Cases 7–12 were reserved for a separate check. A third agent created four new prompts for the follow-up. Each set used a separate writer per condition. All writers received the same prompts and evidence within each case. Preliminary drafts used during development were excluded.
-
-Each set had two independent reviewers who saw anonymous candidates in varied orders. All six possible orders appeared once per reviewer in each six-case set. The second reviewer saw each candidate in a different position and read the cases in reverse order. Writers and reviewers were AI agents from the same model family.
-
-Both samples are small, and the longest assigned paper was 620 words. These rankings measure preferences on the supplied cases. They do not establish human preference or performance on full-length manuscripts. The older 240-case revision comparison below tested v1.2.
+- **Pilot.** Two agents created separate sets of six prompts. Cases 1–6 informed development and cases 7–12 were reserved for a separate check. The pilot guide is available at [commit 17c45c3](https://github.com/YSLAB-ai/manuscript-writing/commit/17c45c3f7e045dd9554ca1a0fbadd332bcb18e18).
+- **Follow-up.** A third agent created four new prompts for short papers. Each set used a separate writer per condition. All writers received the same prompts and evidence within each case. Preliminary drafts were excluded.
+- **Original reviews.** Two AI reviewers per case saw anonymous candidates in varied orders. In each six-case set, each reviewer saw all six possible orders once. The second reviewer saw each candidate in a different position and read the cases in reverse order. Writers and original reviewers were from the same model family.
+- **Additional review.** A third set of ratings came from a separately shuffled blind packet. Its model and settings were unverified. Review 3 in the CSV omits packet labels and uses the original case numbers. All submitted ratings were retained. One rationale incorrectly said a 182-word abstract exceeded a 190-word limit.
+- **Scope.** The two tests used different prompts and writers. Neither establishes human preference or performance on full-length manuscripts. The older 240-case revision comparison below tested v1.2.
 
 </details>
-
 
 ## Scientific editing results
 

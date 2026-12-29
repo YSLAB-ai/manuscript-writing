@@ -9,7 +9,7 @@ All notable changes to `manuscript-writing` are documented in this file.
 - Add a [drafting guide](references/drafting.md) for planning a section or paper from evidence. Group findings with the comparisons, controls, and qualifications readers need to interpret them.
 - Distinguish technical plain language from writing for general readers. Discourage first person unless the author explicitly requests it. Preserve attribution without repetitive passive constructions.
 - Check how paragraphs develop a point, how sentences express relationships, and whether the main question receives a supported answer across sections.
-- Evaluate drafting separately from sentence and passage revision.
+- Evaluate drafting separately from sentence and passage revision. Include a third blind review of the same 48 drafts and report results for the pilot and final guides separately.
 
 ## [1.2.0] - 2026-12-14
 
