@@ -1,13 +1,13 @@
 # manuscript-writing
 
-![Version: 1.5.1](https://img.shields.io/badge/version-1.5.1-teal.svg)
+![Version: 1.5.2](https://img.shields.io/badge/version-1.5.2-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
 `manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s tone and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-**New in v1.5.1** · Keep the scientific claims fixed while changing the order of the explanation. Write a complete passage, then check it in both directions. Can the reader recover everything the author meant? Does the source support each implication in the edit? Routine revision now uses 644 words of guidance, down from 4,762 in v1.4.0.
+**New in v1.5.2** · Explain the problem as you would to a colleague encountering it for the first time. Introduce a step where the reader can see why it belongs. Once the passage reads as a whole, check it against the original for changes in meaning and repair the affected wording. Routine revision uses 661 words of guidance, down from 4,762 in v1.4.0.
 
 [Install](#install) · [Use the skill](#use) · [Finishing pass](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
@@ -425,6 +425,8 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 ```
 
 ## Version Notes
+
+**v1.5.2 · December 30, 2026** puts the reader’s question at the center of the first draft. A separate reading checks the scope and force of the scientific claims, then the connections across paragraphs.
 
 **v1.5.1 · December 30, 2026** protects the meaning of each claim during the initial revision. The finishing pass checks for both lost information and new implications. File handling, drafting and detailed review have separate instructions. See the [changelog](CHANGELOG.md).
 

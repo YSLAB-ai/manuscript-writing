@@ -20,6 +20,6 @@ One possible draft follows.
 
 > A single scan from the cave entrance covered the first 80 m of the 120 m passage. At that point, a bend blocked the scanner’s line of sight.
 >
-> To cover the stretch hidden from the entrance, a second scan was made just beyond the bend. Together, the scans covered 114 m. Why the final 6 m yielded no return remains unclear.
+> To cover the stretch hidden from the entrance, a second scan was made beyond the bend. Together, the scans covered 114 m. Why the final 6 m yielded no return remains unclear.
 
 The bend explains the choice of the second position. The notes leave the missing return unexplained.

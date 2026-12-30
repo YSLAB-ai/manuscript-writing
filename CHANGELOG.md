@@ -2,6 +2,14 @@
 
 All notable changes to `manuscript-writing` are documented in this file.
 
+## [1.5.2] - 2026-12-30
+
+### Changed
+
+- Give readers the reason for each step when the source supports it. Keep related findings close together and place technical detail where it helps explain the result.
+- Check meaning independently against the original. Repair a change in scope without breaking the connection between sentences.
+- Clarify the difference between review alone and a combined request to review and revise.
+
 ## [1.5.1] - 2026-12-30
 
 ### Changed
