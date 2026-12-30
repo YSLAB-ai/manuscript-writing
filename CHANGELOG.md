@@ -2,6 +2,15 @@
 
 All notable changes to `manuscript-writing` are documented in this file.
 
+## [1.5.0] - 2026-12-30
+
+### Changed
+
+- Write the complete passage first. Use a separate [finishing pass](references/finish.md) to check the argument, voice, omissions and unsupported implications against the original.
+- Give a step its supported purpose, keep comparisons together and remove repeated explanations across paragraph boundaries. Preserve connections that take a full sentence to explain.
+- Load [file handling](references/files.md), [drafting](references/drafting.md) and [specialized checks](references/revision-checklist.md) when relevant. Keep proofreading narrow and the body unchanged in review mode.
+- Keep uncertainty and author judgments separate from an editor’s verification notes. Reuse established abbreviations. Preserve the choice of first person when explicitly requested.
+
 ## [1.4.0] - 2026-12-30
 
 ### Changed

@@ -1,17 +1,15 @@
 # manuscript-writing
 
-![Version: 1.4.0](https://img.shields.io/badge/version-1.4.0-teal.svg)
+![Version: 1.5.0](https://img.shields.io/badge/version-1.5.0-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
 `manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s tone and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-**New in v1.4.0** · The editor checks what each paragraph contributes before polishing sentences. It makes the purpose of a test clear when the evidence supports it and follows the question through to the conclusion.
+**New in v1.5.0** · The editor writes a complete passage before checking it against the original. The second reading looks for gaps in the argument, repeated explanations and changes to the author’s claims. A routine revision uses 559 words of guidance, down from 4,762 in v1.4.
 
-[Install](#install) · [Use the skill](#use) · [Drafting guide](references/drafting.md) · [Editing checklist](references/revision-checklist.md) · [Version notes](CHANGELOG.md) · [Revision rankings](benchmark/v1.2.0-rankings.csv)
-
-In 20 historical excerpts, the guide preserved meaning well. A separate panel judging only flow often preferred unaided edits. See the [follow-up comparison](#refining-the-paragraph-guidance) and the [source list](benchmark/v1.4.0-sources.csv).
+[Install](#install) · [Use the skill](#use) · [How it edits](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
 ## Comparisons with published work
 
@@ -244,7 +242,7 @@ The earlier 240-case v1.1 study included captions and used different inputs. It 
 
 The skill discourages first person when voice is in scope unless the author specifically asks for it. An author who prefers that voice can say “Use first person plural throughout.” First-person wording in notes alone does not set the style.
 
-The [checklist](references/revision-checklist.md) starts with the reading context and ends with an audit for added or lost meaning. For tracked plain-text targets the default is to edit in place. The skill preserves untracked originals and creates separate Office and PDF outputs. Ask for revised text only to omit the log and verification notes.
+A [finishing pass](references/finish.md) checks the reading experience and scientific meaning. The [editorial guide](references/revision-checklist.md) covers whole papers, specialized formats and deep verification. See [file handling](references/files.md) for document defaults. For tracked plain-text targets the default is to edit in place. The skill preserves untracked originals and creates separate Office and PDF outputs. Ask for revised text only to omit the log and verification notes.
 
 ## Compatibility
 
@@ -255,7 +253,7 @@ The [checklist](references/revision-checklist.md) starts with the reading contex
 | Antigravity / Gemini | `~/.gemini/config/skills/manuscript-writing` or `.agents/skills/manuscript-writing` | Automatic on matching tasks or ask to use `manuscript-writing` |
 | OpenClaw | `~/.openclaw/skills/manuscript-writing` or `skills/manuscript-writing` | Use when the request matches the skill description |
 | Generic AI agent with web or repo access | Send the repo link `https://github.com/YSLAB-ai/manuscript-writing` | Ask it to read `SKILL.md` and follow the linked references for the task |
-| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs. Otherwise paste `SKILL.md`, `references/revision-checklist.md`, and for drafts `references/drafting.md` | Ask for `revision`, `review`, or `draft` mode (and optional `light`, `standard`, or `deep` depth) |
+| Web-based AI chat, such as ChatGPT or Gemini | Send the repo link if the chat can open URLs. Otherwise provide `SKILL.md` and the linked reference files. For a passage, send `references/finish.md` after the first draft | Ask for `revision`, `review`, or `draft` mode (and optional `light`, `standard`, or `deep` depth) |
 
 ## Install
 
@@ -373,7 +371,7 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 
 ## Version Notes
 
-**v1.4.0 · December 30, 2026** extends the paragraph and whole-paper checks to revision and adds examples of supported purpose, missing evidence, and transitions between paragraphs. See the [changelog](CHANGELOG.md).
+**v1.5.0 · December 30, 2026** separates writing from checking. Routine edits use a short guide. Document handling, drafting and detailed review have their own instructions. See the [changelog](CHANGELOG.md).
 
 ## Repository Layout
 
@@ -401,6 +399,8 @@ benchmark/v1.4.0-ratings.csv
 benchmark/v1.4.0-sources.csv
 benchmark/version-comparison.csv
 references/drafting.md
+references/files.md
+references/finish.md
 references/revision-checklist.md
 scripts/quick_validate.py
 ```

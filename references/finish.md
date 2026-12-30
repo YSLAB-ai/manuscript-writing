@@ -1,0 +1,7 @@
+# Finishing pass
+
+How does the paragraph sound if you read it straight through? If it feels like notes, write it again as one sustained explanation. Put related observations in a shared frame so the comparison is immediate. Place background where it helps the reader. Say why a step is needed when the source gives the reason. Cut repeated explanations, including those that straddle a paragraph break.
+
+Check that nothing was lost or invented. A connection can be implicit in the evidence. Sequence alone establishes neither purpose nor cause. Keep the author’s point, attribution, emphasis and level of certainty. Distinguish aims, plans, observations and interpretations. Preserve the technical detail, numbers, notation, citations and markup. Define terms where first needed in the manuscript. Reuse established abbreviations. An isolated excerpt may begin mid-paper. Use author clarifications to resolve intent. Preserve ambiguity and disputed judgments in revisions. Flag concerns separately when allowed. Change a substantive claim only with supporting evidence or an explicit author correction. Respect requests to adjust tone.
+
+Make every line suitable for the intended audience. Exclude internal instructions. Avoid first person unless explicitly requested. Its presence in a draft or notes alone is not a request. Leave quotations intact. Choose natural subjects and direct verbs. If recasting creates a string of passives or repeated nouns, rework the sentences together. Smooth any disruption introduced by your corrections.
