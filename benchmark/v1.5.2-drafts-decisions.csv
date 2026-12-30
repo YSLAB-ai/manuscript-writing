@@ -1,0 +1,73 @@
+case,subject,paragraphs,prompt,batch,doi,overall_v1.5.2_vs_Unaided AI,flow_v1.5.2_vs_Unaided AI,Unaided AI_fidelity,Unaided AI_material,Unaided AI_I,Unaided AI_R,Unaided AI_G,v1.5.2_fidelity,v1.5.2_material,v1.5.2_I,v1.5.2_R,v1.5.2_G
+E01,"Water, oceans and hazards",3,open,g01,10.5194/nhess-17-2213-2017,W,W,4,0,0,0,0,5,0,0,0,0
+E02,"Water, oceans and hazards",2,open,g01,10.5194/nhess-18-2161-2018,W,W,4.333,0,0,0,2,5,0,0,0,2
+E03,Climate and atmosphere,2,open,g01,10.5194/esd-9-1191-2018,W,W,5,0,1,0,0,5,0,0,0,0
+E04,Engineering and instruments,2,open,g01,10.5194/gi-5-321-2016,W,T,4,0,0,0,0,5,0,0,0,0
+E05,"Models, data and software",2,open,g01,10.5194/essd-10-1551-2018,L,W,4.667,0,0,0,0,5,0,0,0,0
+E06,Engineering and instruments,3,open,g01,10.5194/wes-1-153-2016,L,T,5,0,0,0,0,5,0,0,0,0
+E07,Engineering and instruments,3,voice,g02,10.5194/wes-1-129-2016,L,W,4.333,0,0,0,0,4,0,0,0,0
+E08,Land and solid Earth,2,voice,g02,10.5194/soil-2-271-2016,W,W,3.667,1,0,0,3,5,0,0,0,0
+E09,Land and solid Earth,3,voice,g02,10.5194/esurf-4-721-2016,W,W,4.667,0,0,0,0,5,0,0,0,0
+E10,"Water, oceans and hazards",2,voice,g02,10.5194/nhess-17-1697-2017,W,L,4,0,0,0,3,5,0,0,0,3
+E11,Engineering and instruments,2,voice,g02,10.5194/wes-3-805-2018,W,W,4,0,0,0,3,5,0,0,0,0
+E12,"Models, data and software",2,voice,g02,10.5194/essd-10-857-2018,W,L,4,0,0,0,0,5,0,3,0,1
+E13,"Models, data and software",2,open,g03,10.5194/gmd-11-257-2018,W,L,5,0,0,0,0,5,0,0,0,0
+E14,Land and solid Earth,3,open,g03,10.5194/esurf-6-389-2018,W,L,4.667,0,0,0,0,5,0,0,0,0
+E15,Climate and atmosphere,3,open,g03,10.5194/esd-8-477-2017,T,W,5,0,0,0,0,5,0,0,0,0
+E16,Engineering and instruments,2,open,g03,10.5194/gi-6-293-2017,W,L,3,3,0,0,0,5,0,0,0,0
+E17,Engineering and instruments,2,open,g03,10.5194/amt-10-459-2017,W,L,4.333,0,0,0,0,5,0,0,0,0
+E18,Climate and atmosphere,2,open,g03,10.5194/cp-14-2053-2018,W,T,4,0,0,0,0,5,0,0,0,0
+E19,Land and solid Earth,2,voice,g04,10.5194/se-8-379-2017,W,L,4,0,0,0,0,5,0,0,0,0
+E20,"Water, oceans and hazards",2,voice,g04,10.5194/hess-21-4233-2017,W,L,4.333,0,0,0,0,5,0,0,0,0
+E21,"Models, data and software",2,voice,g04,10.5194/gmd-9-4381-2016,T,W,5,0,0,0,0,5,0,0,0,0
+E22,Climate and atmosphere,2,voice,g04,10.5194/esd-8-977-2017,L,W,5,0,3,0,0,5,0,0,0,0
+E23,"Water, oceans and hazards",3,voice,g04,10.5194/nhess-17-515-2017,W,W,4,0,0,0,0,5,0,0,0,0
+E24,Engineering and instruments,3,voice,g04,10.5194/wes-1-177-2016,L,W,5,0,0,0,0,4,0,0,0,0
+E25,"Water, oceans and hazards",2,open,g05,10.5194/nhess-16-1519-2016,W,W,4,0,0,0,0,5,0,0,0,0
+E26,"Water, oceans and hazards",3,open,g05,10.5194/nhess-16-1841-2016,L,L,5,0,0,0,0,4.333,0,0,0,0
+E27,Land and solid Earth,2,open,g05,10.5194/se-9-115-2018,W,W,4,0,0,0,0,5,0,0,0,0
+E28,Land and solid Earth,3,open,g05,10.5194/soil-4-195-2018,W,L,4,0,0,0,0,5,0,0,0,0
+E29,Engineering and instruments,2,open,g05,10.5194/wes-1-115-2016,W,L,4,0,2,0,0,5,0,1,0,0
+E30,"Models, data and software",2,open,g05,10.5194/essd-8-177-2016,W,W,4,0,0,0,0,5,0,0,0,0
+E31,"Water, oceans and hazards",2,voice,g06,10.5194/hess-20-4061-2016,W,W,4,0,0,0,0,5,0,0,0,0
+E32,Engineering and instruments,2,voice,g06,10.5194/wes-3-75-2018,L,L,5,0,0,0,0,5,0,0,0,0
+E33,Land and solid Earth,2,voice,g06,10.5194/esurf-5-293-2017,L,T,5,0,0,0,0,4.667,0,0,0,0
+E34,"Models, data and software",3,voice,g06,10.5194/gmd-10-585-2017,W,W,4,0,0,0,0,5,0,0,0,0
+E35,"Models, data and software",3,voice,g06,10.5194/essd-9-589-2017,W,L,4,0,0,0,0,5,0,0,0,0
+E36,"Water, oceans and hazards",2,voice,g06,10.5194/os-12-1067-2016,L,L,5,0,0,0,0,5,0,0,0,0
+E37,Climate and atmosphere,2,open,g07,10.5194/cp-13-1609-2017,W,W,3,3,1,2,0,5,0,0,0,0
+E38,"Water, oceans and hazards",2,open,g07,10.5194/hess-21-2075-2017,W,L,3.333,2,0,2,0,5,0,0,2,0
+E39,Land and solid Earth,2,open,g07,10.5194/esurf-5-47-2017,W,L,4,0,0,0,0,5,0,0,0,0
+E40,Engineering and instruments,3,open,g07,10.5194/gi-6-103-2017,W,W,4.333,0,0,1,0,5,0,0,0,0
+E41,"Models, data and software",2,open,g07,10.5194/essd-8-461-2016,W,W,4,0,0,0,0,5,0,0,0,0
+E42,Land and solid Earth,3,open,g07,10.5194/esurf-6-551-2018,L,W,5,0,0,2,0,4.333,0,0,0,0
+E43,Land and solid Earth,2,voice,g08,10.5194/esurf-6-319-2018,W,L,4,0,0,0,2,5,0,0,0,2
+E44,"Water, oceans and hazards",2,voice,g08,10.5194/nhess-18-303-2018,W,W,4,0,0,0,0,5,0,0,0,0
+E45,"Water, oceans and hazards",3,voice,g08,10.5194/nhess-17-533-2017,W,L,4,0,0,0,0,5,0,0,0,0
+E46,Climate and atmosphere,2,voice,g08,10.5194/tc-11-541-2017,T,T,5,0,0,0,0,5,0,0,0,0
+E47,Engineering and instruments,3,voice,g08,10.5194/gi-7-67-2018,W,W,5,0,0,0,0,5,0,0,0,0
+E48,Climate and atmosphere,2,voice,g08,10.5194/esd-7-969-2016,W,L,4,0,0,0,0,5,0,0,0,0
+E49,"Models, data and software",2,open,g09,10.5194/essd-9-281-2017,L,W,5,0,0,0,0,5,0,0,0,0
+E50,Land and solid Earth,2,open,g09,10.5194/esurf-5-617-2017,W,W,4,0,0,0,0,5,0,0,0,0
+E51,"Water, oceans and hazards",3,open,g09,10.5194/nhess-17-1337-2017,W,W,4,0,0,0,0,5,0,0,0,0
+E52,Land and solid Earth,3,open,g09,10.5194/esurf-5-369-2017,W,L,4,0,0,0,0,5,0,0,0,0
+E53,"Water, oceans and hazards",2,open,g09,10.5194/hess-22-487-2018,W,W,4.667,0,0,0,0,5,0,0,0,0
+E54,Engineering and instruments,2,open,g09,10.5194/gi-7-151-2018,W,L,4,0,0,0,0,5,0,0,0,0
+E55,Climate and atmosphere,2,voice,g10,10.5194/tc-12-2855-2018,W,W,5,0,0,0,3,5,0,0,0,0
+E56,Land and solid Earth,2,voice,g10,10.5194/soil-3-45-2017,W,W,4,0,0,0,3,4.333,0,0,0,0
+E57,"Models, data and software",3,voice,g10,10.5194/gmd-11-2975-2018,W,W,5,0,0,0,1,5,0,0,0,0
+E58,Engineering and instruments,2,voice,g10,10.5194/gi-5-181-2016,W,W,4,0,0,0,0,5,0,0,0,0
+E59,Engineering and instruments,3,voice,g10,10.5194/wes-2-269-2017,W,W,4,0,0,0,3,5,0,0,0,0
+E60,Engineering and instruments,2,voice,g10,10.5194/wes-3-301-2018,W,L,4,0,0,0,0,4.667,0,0,0,0
+E61,Engineering and instruments,3,open,g11,10.5194/wes-1-71-2016,W,W,4.333,0,0,0,1,5,0,0,0,0
+E62,Land and solid Earth,2,open,g11,10.5194/soil-3-153-2017,W,W,5,0,0,0,0,5,0,0,0,0
+E63,"Water, oceans and hazards",3,open,g11,10.5194/nhess-17-1659-2017,W,W,4,0,2,0,1,4.667,0,0,0,0
+E64,Climate and atmosphere,2,open,g11,10.5194/tc-10-1647-2016,L,W,5,0,0,0,1,5,0,0,0,1
+E65,Climate and atmosphere,2,open,g11,10.5194/tc-11-2033-2017,W,W,4.667,0,0,0,0,5,0,0,0,0
+E66,"Models, data and software",2,open,g11,10.5194/gmd-9-3461-2016,W,W,5,0,2,0,3,5,0,0,0,3
+E67,Land and solid Earth,2,voice,g12,10.5194/esurf-6-401-2018,W,W,4,0,0,0,0,5,0,0,0,0
+E68,Engineering and instruments,2,voice,g12,10.5194/gi-6-367-2017,W,W,5,0,0,0,1,5,0,0,0,0
+E69,Climate and atmosphere,2,voice,g12,10.5194/tc-11-2957-2017,W,W,3,3,0,0,0,5,0,0,0,0
+E70,"Models, data and software",2,voice,g12,10.5194/gmd-11-2231-2018,W,W,5,0,0,0,0,5,0,0,0,0
+E71,"Water, oceans and hazards",3,voice,g12,10.5194/os-14-515-2018,W,W,5,0,0,0,0,5,0,0,0,0
+E72,"Water, oceans and hazards",3,voice,g12,10.5194/nhess-18-555-2018,W,L,4,0,0,0,0,5,0,0,0,0

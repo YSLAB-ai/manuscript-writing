@@ -11,7 +11,54 @@
 
 [Install](#install) · [Use the skill](#use) · [Finishing pass](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
-## Revising connected paragraphs with v1.5.1
+## Revising connected paragraphs with v1.5.2
+
+Blind AI readers preferred the skill overall and for paragraph flow in both samples. It met the planned consistency standard on both. Readers found fewer interruptions and missing connections, but the skill still repeated some explanations in published prose.
+
+Two new tests covered **144 papers** from 2013–2019. Each supplied two or three consecutive paragraphs. Three blind AI readers judged overall quality with the source visible. Another three read the edits for flow alone. Each score compares v1.5.2 with unaided AI. A win earns one point, a tie earns half and 50 out of 100 is an even split. Fidelity is scored out of five.
+
+| Sample | Overall (95% interval) | Flow (95% interval) | Fidelity with skill / unaided |
+| --- | ---: | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.2-drafts-sources.csv) | 82.6 (75.5–89.4) | 66.2 (57.6–74.5) | 4.93 / 4.34 |
+| [Published prose](benchmark/v1.5.2-articles-sources.csv) | 86.3 (79.6–92.1) | 71.5 (63.0–79.6) | 4.85 / 4.19 |
+
+| Papers won / tied / lost | Overall | Flow |
+| --- | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.2-drafts-decisions.csv) | 57 / 3 / 12 | 44 / 5 / 23 |
+| [Published prose](benchmark/v1.5.2-articles-decisions.csv) | 60 / 5 / 7 | 48 / 8 / 16 |
+
+The table below counts warnings in 216 readings per editor in each sample. A fidelity rating of 3 or below marks a material concern about meaning. The other three columns show problems identified by readers judging flow. Different readers can flag the same paper.
+
+| Sample | Editor | Meaning | Interruption | Repetition | Missing link |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.2-drafts-ratings.csv) | v1.5.2 | 0 | 4 | 2 | 12 |
+| [Earlier drafts](benchmark/v1.5.2-drafts-ratings.csv) | Unaided AI | 12 | 11 | 7 | 30 |
+| [Published prose](benchmark/v1.5.2-articles-ratings.csv) | v1.5.2 | 4 | 9 | 6 | 6 |
+| [Published prose](benchmark/v1.5.2-articles-ratings.csv) | Unaided AI | 27 | 12 | 5 | 28 |
+
+The gap count fell from 30 to 12 on early drafts and from 28 to 6 on published passages. Repetition fell on drafts but rose by one flag on published prose. Four material warnings on the published sample concerned three papers. The edits obscured who had conducted a previous study, strengthened a suggested design into a requirement or softened an author’s judgment. A smooth paragraph still merits a check against the source.
+
+In one early manuscript (E08), a PDF page header cut off the last sentence. Both editors saw the same damaged excerpt. Omitting it gave 82.4 overall and 65.7 for flow.
+
+Each test used 12 fresh groups of six papers per editor. Half the prompts explicitly discouraged first person. The two tests used the same frozen instructions and different papers. Each paper appeared in just one of the five paragraph studies, for 336 papers in total. The earlier manuscripts came from 14 journals, mostly in engineering and Earth science. The published sample included eight fields. It tested two edits of each published passage. Readers did not vote on whether to leave the article unchanged.
+
+For a consistent advantage, each sample had to clear 50 at both lower confidence bounds, score above 50 with each request and in each half on both tasks, and match or exceed unaided fidelity. All sessions used the same AI model family. This cannot establish human preference or guarantee performance on other material. Scores average the three judgments within each paper and give each paper equal weight. The 95% intervals resample papers within passage length and prompt in 20,000 draws. The linked tables give sources, paper decisions and rankings with each reader’s letter assignments. They omit manuscript text and reviewer comments.
+
+### A second reading with the order reversed
+
+A separate check gave the same edits to fresh flow readers with the labels reversed. Each edit then appeared first three times and second three times per paper. Across both sets of readings, the skill scored **66.0** on [early drafts](benchmark/v1.5.2-drafts-swapped.csv) and **73.7** on [published passages](benchmark/v1.5.2-articles-swapped.csv). Readers preferred the skill more often when they saw it second. The difference was 17.1 points on drafts and 10.4 on published passages. For early drafts the interval for the skill in first position alone included 50. This check used the same papers and leaves the primary results unchanged.
+
+### How one paragraph motivates the next
+
+In this constructed exercise, the researchers needed an independent test of a displacement model. The first paragraph explains why fitting the model to the test measurements would defeat that purpose. The second gives the solution.
+
+> The numerical model predicts peak displacement, which is sensitive to mount stiffness. The stiffness of each mount was initially unknown. Fitting these values to the displacement data would have made the predictions depend on the measurements used to test the model.
+>
+> Measuring each mount’s stiffness separately allowed an independent test of the model against displacement measurements from three fixtures. For two of the three fixtures, the predicted peak fell within the corresponding measurement interval.
+
+The example illustrates the intended style. The task supplied the purpose of the independent measurement, and the example contributes no votes to the benchmark.
+
+## Earlier v1.5.1 comparisons on 96 different papers
 
 With v1.5.1, readers preferred the revisions overall in both samples. Both flow intervals included an even split, and readers flagged more missing connections with the skill. The revision fell short of the consistency target.
 
@@ -463,6 +510,14 @@ benchmark/v1.5.1-linked-sources.csv
 benchmark/v1.5.1-published-decisions.csv
 benchmark/v1.5.1-published-ratings.csv
 benchmark/v1.5.1-published-sources.csv
+benchmark/v1.5.2-articles-decisions.csv
+benchmark/v1.5.2-articles-ratings.csv
+benchmark/v1.5.2-articles-sources.csv
+benchmark/v1.5.2-articles-swapped.csv
+benchmark/v1.5.2-drafts-decisions.csv
+benchmark/v1.5.2-drafts-ratings.csv
+benchmark/v1.5.2-drafts-sources.csv
+benchmark/v1.5.2-drafts-swapped.csv
 benchmark/version-comparison.csv
 references/drafting.md
 references/files.md
