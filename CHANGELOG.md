@@ -2,6 +2,17 @@
 
 All notable changes to `manuscript-writing` are documented in this file.
 
+## [1.4.0] - 2026-12-30
+
+### Changed
+
+- Rebuild disconnected paragraphs around a question or finding. Check how each paragraph leads to the next and trace the main questions through to the paper’s conclusions.
+- Explain a step’s stated purpose or the function evident from the design. Avoid inventing motives or causes, and distinguish intended outcomes from observed results.
+- Show how to connect a limitation to a follow-up measurement and retain uncertainty about what remains unexplained. Preserve the scope of narrow edits.
+- Compare v1.4, v1.3, and unaided AI on 24 tasks spanning sentences through short papers and six additional paragraphs without explicit guidance on flow. Report [pilot ratings](benchmark/v1.4.0-pilot.csv) and [final ratings](benchmark/v1.4.0-ratings.csv) separately from earlier studies.
+- Evaluate the fixed skill on [20 historical papers](benchmark/v1.4.0-sources.csv) in a separate [four-way comparison](benchmark/v1.4.0-publications.csv) with v1.3, unaided AI and the published text.
+- Separate fidelity-first rankings from a source-free flow comparison. Retest a paragraph revision on the same excerpts with fresh AI judges. The release retains the initial paragraph instructions.
+
 ## [1.3.0] - 2026-12-28
 
 ### Changed

@@ -1,0 +1,481 @@
+id,panel,reviewer,version,position,rank,fidelity,flow,clarity,purpose
+R01,Flow only,1,Refinement,A,2,,,,
+R01,Flow only,1,Unaided,B,3,,,,
+R01,Flow only,1,Published,C,4,,,,
+R01,Flow only,1,Initial v1.4,D,1,,,,
+R01,Flow only,2,Published,A,4,,,,
+R01,Flow only,2,Initial v1.4,B,1,,,,
+R01,Flow only,2,Refinement,C,3,,,,
+R01,Flow only,2,Unaided,D,2,,,,
+R01,Flow only,3,Unaided,A,2,,,,
+R01,Flow only,3,Published,B,4,,,,
+R01,Flow only,3,Initial v1.4,C,1,,,,
+R01,Flow only,3,Refinement,D,2,,,,
+R01,Overall,1,Unaided,A,3,4,5,5,5
+R01,Overall,1,Refinement,B,1,5,5,5,5
+R01,Overall,1,Published,C,4,5,2,3,2
+R01,Overall,1,Initial v1.4,D,1,5,5,5,5
+R01,Overall,2,Published,A,4,5,2,2,2
+R01,Overall,2,Initial v1.4,B,1,5,5,5,5
+R01,Overall,2,Unaided,C,3,4,5,5,5
+R01,Overall,2,Refinement,D,1,5,5,5,5
+R01,Overall,3,Refinement,A,1,5,5,5,5
+R01,Overall,3,Published,B,4,5,3,3,3
+R01,Overall,3,Initial v1.4,C,1,5,5,5,5
+R01,Overall,3,Unaided,D,3,4,5,5,5
+R02,Flow only,1,Initial v1.4,A,3,,,,
+R02,Flow only,1,Published,B,4,,,,
+R02,Flow only,1,Unaided,C,1,,,,
+R02,Flow only,1,Refinement,D,2,,,,
+R02,Flow only,2,Unaided,A,1,,,,
+R02,Flow only,2,Refinement,B,2,,,,
+R02,Flow only,2,Initial v1.4,C,4,,,,
+R02,Flow only,2,Published,D,3,,,,
+R02,Flow only,3,Published,A,4,,,,
+R02,Flow only,3,Unaided,B,1,,,,
+R02,Flow only,3,Refinement,C,2,,,,
+R02,Flow only,3,Initial v1.4,D,3,,,,
+R02,Overall,1,Refinement,A,1,5,5,5,5
+R02,Overall,1,Published,B,4,3,3,2,4
+R02,Overall,1,Initial v1.4,C,1,5,5,5,5
+R02,Overall,1,Unaided,D,3,4,5,5,5
+R02,Overall,2,Initial v1.4,A,1,5,5,5,5
+R02,Overall,2,Unaided,B,3,4,5,5,5
+R02,Overall,2,Refinement,C,1,5,5,5,5
+R02,Overall,2,Published,D,4,3,3,2,4
+R02,Overall,3,Published,A,4,3,3,2,4
+R02,Overall,3,Initial v1.4,B,1,5,5,5,5
+R02,Overall,3,Unaided,C,3,4,5,5,4
+R02,Overall,3,Refinement,D,1,5,5,5,5
+R03,Flow only,1,Refinement,A,1,,,,
+R03,Flow only,1,Initial v1.4,B,3,,,,
+R03,Flow only,1,Unaided,C,2,,,,
+R03,Flow only,1,Published,D,4,,,,
+R03,Flow only,2,Unaided,A,2,,,,
+R03,Flow only,2,Published,B,4,,,,
+R03,Flow only,2,Refinement,C,1,,,,
+R03,Flow only,2,Initial v1.4,D,3,,,,
+R03,Flow only,3,Initial v1.4,A,2,,,,
+R03,Flow only,3,Unaided,B,3,,,,
+R03,Flow only,3,Published,C,4,,,,
+R03,Flow only,3,Refinement,D,1,,,,
+R03,Overall,1,Refinement,A,1,5,5,5,5
+R03,Overall,1,Unaided,B,3,4,5,5,5
+R03,Overall,1,Published,C,4,4,3,3,4
+R03,Overall,1,Initial v1.4,D,1,5,5,5,5
+R03,Overall,2,Published,A,4,4,3,3,4
+R03,Overall,2,Initial v1.4,B,1,5,5,5,5
+R03,Overall,2,Refinement,C,1,5,5,5,5
+R03,Overall,2,Unaided,D,3,4,5,5,5
+R03,Overall,3,Unaided,A,3,4,5,4,5
+R03,Overall,3,Published,B,4,4,3,3,4
+R03,Overall,3,Initial v1.4,C,1,5,5,5,5
+R03,Overall,3,Refinement,D,1,5,5,5,5
+R04,Flow only,1,Unaided,A,1,,,,
+R04,Flow only,1,Published,B,4,,,,
+R04,Flow only,1,Initial v1.4,C,2,,,,
+R04,Flow only,1,Refinement,D,3,,,,
+R04,Flow only,2,Initial v1.4,A,2,,,,
+R04,Flow only,2,Refinement,B,3,,,,
+R04,Flow only,2,Unaided,C,1,,,,
+R04,Flow only,2,Published,D,4,,,,
+R04,Flow only,3,Published,A,4,,,,
+R04,Flow only,3,Initial v1.4,B,2,,,,
+R04,Flow only,3,Refinement,C,3,,,,
+R04,Flow only,3,Unaided,D,1,,,,
+R04,Overall,1,Initial v1.4,A,1,5,5,5,
+R04,Overall,1,Unaided,B,3,4,5,5,
+R04,Overall,1,Refinement,C,1,5,5,5,
+R04,Overall,1,Published,D,4,5,4,3,
+R04,Overall,2,Refinement,A,1,5,5,5,
+R04,Overall,2,Published,B,4,4,3,3,
+R04,Overall,2,Initial v1.4,C,1,5,5,5,
+R04,Overall,2,Unaided,D,3,4,5,5,
+R04,Overall,3,Unaided,A,3,4,5,5,
+R04,Overall,3,Refinement,B,1,5,5,5,
+R04,Overall,3,Published,C,4,5,3,3,
+R04,Overall,3,Initial v1.4,D,1,5,5,5,
+R05,Flow only,1,Unaided,A,3,,,,
+R05,Flow only,1,Refinement,B,1,,,,
+R05,Flow only,1,Published,C,4,,,,
+R05,Flow only,1,Initial v1.4,D,2,,,,
+R05,Flow only,2,Published,A,4,,,,
+R05,Flow only,2,Initial v1.4,B,3,,,,
+R05,Flow only,2,Unaided,C,2,,,,
+R05,Flow only,2,Refinement,D,1,,,,
+R05,Flow only,3,Refinement,A,3,,,,
+R05,Flow only,3,Published,B,4,,,,
+R05,Flow only,3,Initial v1.4,C,2,,,,
+R05,Flow only,3,Unaided,D,1,,,,
+R05,Overall,1,Published,A,4,3,4,3,
+R05,Overall,1,Initial v1.4,B,1,5,5,5,
+R05,Overall,1,Refinement,C,1,5,5,5,
+R05,Overall,1,Unaided,D,3,4,5,5,
+R05,Overall,2,Refinement,A,1,5,5,5,
+R05,Overall,2,Unaided,B,3,4,5,5,
+R05,Overall,2,Published,C,4,4,3,3,
+R05,Overall,2,Initial v1.4,D,1,5,5,5,
+R05,Overall,3,Initial v1.4,A,1,5,5,5,
+R05,Overall,3,Refinement,B,1,5,5,5,
+R05,Overall,3,Unaided,C,3,4,5,5,
+R05,Overall,3,Published,D,4,5,3,3,
+R06,Flow only,1,Refinement,A,3,,,,
+R06,Flow only,1,Published,B,4,,,,
+R06,Flow only,1,Unaided,C,1,,,,
+R06,Flow only,1,Initial v1.4,D,1,,,,
+R06,Flow only,2,Unaided,A,1,,,,
+R06,Flow only,2,Initial v1.4,B,1,,,,
+R06,Flow only,2,Refinement,C,3,,,,
+R06,Flow only,2,Published,D,4,,,,
+R06,Flow only,3,Published,A,4,,,,
+R06,Flow only,3,Unaided,B,1,,,,
+R06,Flow only,3,Initial v1.4,C,1,,,,
+R06,Flow only,3,Refinement,D,3,,,,
+R06,Overall,1,Refinement,A,1,5,5,5,
+R06,Overall,1,Initial v1.4,B,1,5,5,5,
+R06,Overall,1,Unaided,C,1,5,5,5,
+R06,Overall,1,Published,D,4,3,4,3,
+R06,Overall,2,Unaided,A,1,5,5,5,
+R06,Overall,2,Published,B,4,3,4,3,
+R06,Overall,2,Refinement,C,1,5,5,5,
+R06,Overall,2,Initial v1.4,D,1,5,5,5,
+R06,Overall,3,Initial v1.4,A,1,5,5,5,
+R06,Overall,3,Unaided,B,1,5,5,5,
+R06,Overall,3,Published,C,4,4,4,3,
+R06,Overall,3,Refinement,D,1,5,5,5,
+R07,Flow only,1,Initial v1.4,A,1,,,,
+R07,Flow only,1,Refinement,B,3,,,,
+R07,Flow only,1,Published,C,4,,,,
+R07,Flow only,1,Unaided,D,1,,,,
+R07,Flow only,2,Published,A,4,,,,
+R07,Flow only,2,Unaided,B,1,,,,
+R07,Flow only,2,Initial v1.4,C,1,,,,
+R07,Flow only,2,Refinement,D,3,,,,
+R07,Flow only,3,Refinement,A,3,,,,
+R07,Flow only,3,Published,B,4,,,,
+R07,Flow only,3,Unaided,C,1,,,,
+R07,Flow only,3,Initial v1.4,D,1,,,,
+R07,Overall,1,Unaided,A,3,4,5,5,
+R07,Overall,1,Published,B,4,4,4,3,
+R07,Overall,1,Initial v1.4,C,1,5,5,5,
+R07,Overall,1,Refinement,D,1,5,5,5,
+R07,Overall,2,Initial v1.4,A,1,5,5,5,
+R07,Overall,2,Refinement,B,1,5,5,5,
+R07,Overall,2,Unaided,C,3,4,5,5,
+R07,Overall,2,Published,D,4,4,3,3,
+R07,Overall,3,Published,A,4,4,3,3,
+R07,Overall,3,Initial v1.4,B,1,5,5,5,
+R07,Overall,3,Refinement,C,1,5,5,5,
+R07,Overall,3,Unaided,D,3,4,5,5,
+R08,Flow only,1,Published,A,4,,,,
+R08,Flow only,1,Refinement,B,2,,,,
+R08,Flow only,1,Initial v1.4,C,3,,,,
+R08,Flow only,1,Unaided,D,1,,,,
+R08,Flow only,2,Initial v1.4,A,3,,,,
+R08,Flow only,2,Unaided,B,1,,,,
+R08,Flow only,2,Published,C,4,,,,
+R08,Flow only,2,Refinement,D,2,,,,
+R08,Flow only,3,Refinement,A,2,,,,
+R08,Flow only,3,Initial v1.4,B,2,,,,
+R08,Flow only,3,Unaided,C,1,,,,
+R08,Flow only,3,Published,D,4,,,,
+R08,Overall,1,Initial v1.4,A,1,5,5,5,5
+R08,Overall,1,Unaided,B,3,4,5,5,5
+R08,Overall,1,Published,C,4,5,3,3,4
+R08,Overall,1,Refinement,D,1,5,5,5,5
+R08,Overall,2,Published,A,4,5,4,3,3
+R08,Overall,2,Refinement,B,1,5,5,5,5
+R08,Overall,2,Initial v1.4,C,1,5,5,5,5
+R08,Overall,2,Unaided,D,3,4,5,5,5
+R08,Overall,3,Unaided,A,3,4,5,5,4
+R08,Overall,3,Published,B,4,5,3,3,3
+R08,Overall,3,Refinement,C,1,5,5,5,5
+R08,Overall,3,Initial v1.4,D,1,5,5,5,5
+R09,Flow only,1,Initial v1.4,A,3,,,,
+R09,Flow only,1,Unaided,B,1,,,,
+R09,Flow only,1,Published,C,4,,,,
+R09,Flow only,1,Refinement,D,2,,,,
+R09,Flow only,2,Published,A,4,,,,
+R09,Flow only,2,Refinement,B,3,,,,
+R09,Flow only,2,Initial v1.4,C,1,,,,
+R09,Flow only,2,Unaided,D,2,,,,
+R09,Flow only,3,Unaided,A,1,,,,
+R09,Flow only,3,Published,B,4,,,,
+R09,Flow only,3,Refinement,C,3,,,,
+R09,Flow only,3,Initial v1.4,D,2,,,,
+R09,Overall,1,Published,A,4,5,3,3,4
+R09,Overall,1,Refinement,B,1,5,5,5,5
+R09,Overall,1,Initial v1.4,C,1,5,5,5,5
+R09,Overall,1,Unaided,D,1,5,5,5,5
+R09,Overall,2,Initial v1.4,A,1,5,5,5,
+R09,Overall,2,Unaided,B,1,5,5,5,
+R09,Overall,2,Published,C,4,5,3,3,
+R09,Overall,2,Refinement,D,3,5,4,4,
+R09,Overall,3,Refinement,A,1,5,5,5,
+R09,Overall,3,Initial v1.4,B,1,5,5,5,
+R09,Overall,3,Unaided,C,1,5,5,5,
+R09,Overall,3,Published,D,4,5,3,3,
+R10,Flow only,1,Initial v1.4,A,1,,,,
+R10,Flow only,1,Unaided,B,3,,,,
+R10,Flow only,1,Refinement,C,2,,,,
+R10,Flow only,1,Published,D,4,,,,
+R10,Flow only,2,Refinement,A,2,,,,
+R10,Flow only,2,Published,B,4,,,,
+R10,Flow only,2,Initial v1.4,C,1,,,,
+R10,Flow only,2,Unaided,D,3,,,,
+R10,Flow only,3,Unaided,A,3,,,,
+R10,Flow only,3,Refinement,B,2,,,,
+R10,Flow only,3,Published,C,4,,,,
+R10,Flow only,3,Initial v1.4,D,1,,,,
+R10,Overall,1,Unaided,A,3,4,5,5,
+R10,Overall,1,Initial v1.4,B,1,5,5,5,
+R10,Overall,1,Published,C,4,3,3,3,
+R10,Overall,1,Refinement,D,1,5,5,5,
+R10,Overall,2,Published,A,4,3,3,3,
+R10,Overall,2,Refinement,B,1,5,5,5,
+R10,Overall,2,Unaided,C,3,4,5,5,
+R10,Overall,2,Initial v1.4,D,1,5,5,5,
+R10,Overall,3,Initial v1.4,A,1,5,5,5,
+R10,Overall,3,Published,B,4,3,3,3,
+R10,Overall,3,Refinement,C,1,5,5,5,
+R10,Overall,3,Unaided,D,3,4,5,5,
+R11,Flow only,1,Published,A,4,,,,
+R11,Flow only,1,Initial v1.4,B,1,,,,
+R11,Flow only,1,Unaided,C,3,,,,
+R11,Flow only,1,Refinement,D,2,,,,
+R11,Flow only,2,Unaided,A,3,,,,
+R11,Flow only,2,Refinement,B,2,,,,
+R11,Flow only,2,Published,C,4,,,,
+R11,Flow only,2,Initial v1.4,D,1,,,,
+R11,Flow only,3,Initial v1.4,A,2,,,,
+R11,Flow only,3,Unaided,B,3,,,,
+R11,Flow only,3,Refinement,C,1,,,,
+R11,Flow only,3,Published,D,4,,,,
+R11,Overall,1,Initial v1.4,A,1,5,5,5,
+R11,Overall,1,Published,B,4,4,4,3,
+R11,Overall,1,Refinement,C,2,5,4,5,
+R11,Overall,1,Unaided,D,3,3,5,5,
+R11,Overall,2,Refinement,A,2,5,4,5,
+R11,Overall,2,Unaided,B,3,4,5,5,
+R11,Overall,2,Initial v1.4,C,1,5,5,5,
+R11,Overall,2,Published,D,4,4,3,3,
+R11,Overall,3,Published,A,4,4,3,3,
+R11,Overall,3,Refinement,B,1,5,5,5,
+R11,Overall,3,Unaided,C,3,4,5,5,
+R11,Overall,3,Initial v1.4,D,1,5,5,5,
+R12,Flow only,1,Refinement,A,2,,,,
+R12,Flow only,1,Published,B,4,,,,
+R12,Flow only,1,Initial v1.4,C,3,,,,
+R12,Flow only,1,Unaided,D,1,,,,
+R12,Flow only,2,Initial v1.4,A,4,,,,
+R12,Flow only,2,Unaided,B,1,,,,
+R12,Flow only,2,Refinement,C,2,,,,
+R12,Flow only,2,Published,D,3,,,,
+R12,Flow only,3,Published,A,3,,,,
+R12,Flow only,3,Initial v1.4,B,4,,,,
+R12,Flow only,3,Unaided,C,1,,,,
+R12,Flow only,3,Refinement,D,2,,,,
+R12,Overall,1,Refinement,A,1,5,5,5,5
+R12,Overall,1,Initial v1.4,B,3,5,4,4,5
+R12,Overall,1,Published,C,4,3,3,3,3
+R12,Overall,1,Unaided,D,1,5,5,5,5
+R12,Overall,2,Published,A,4,3,3,3,3
+R12,Overall,2,Unaided,B,1,5,5,5,5
+R12,Overall,2,Refinement,C,1,5,5,5,5
+R12,Overall,2,Initial v1.4,D,3,5,4,4,5
+R12,Overall,3,Initial v1.4,A,3,5,4,4,5
+R12,Overall,3,Published,B,4,4,3,3,3
+R12,Overall,3,Unaided,C,1,5,5,5,5
+R12,Overall,3,Refinement,D,1,5,5,5,5
+R13,Flow only,1,Unaided,A,1,,,,
+R13,Flow only,1,Published,B,4,,,,
+R13,Flow only,1,Refinement,C,3,,,,
+R13,Flow only,1,Initial v1.4,D,2,,,,
+R13,Flow only,2,Refinement,A,3,,,,
+R13,Flow only,2,Initial v1.4,B,2,,,,
+R13,Flow only,2,Unaided,C,1,,,,
+R13,Flow only,2,Published,D,4,,,,
+R13,Flow only,3,Published,A,4,,,,
+R13,Flow only,3,Refinement,B,3,,,,
+R13,Flow only,3,Initial v1.4,C,2,,,,
+R13,Flow only,3,Unaided,D,1,,,,
+R13,Overall,1,Published,A,4,3,3,3,4
+R13,Overall,1,Refinement,B,1,5,5,5,5
+R13,Overall,1,Unaided,C,3,4,5,5,5
+R13,Overall,1,Initial v1.4,D,1,5,5,5,5
+R13,Overall,2,Unaided,A,3,4,5,5,5
+R13,Overall,2,Initial v1.4,B,1,5,5,5,5
+R13,Overall,2,Published,C,4,4,3,3,4
+R13,Overall,2,Refinement,D,1,5,5,4,5
+R13,Overall,3,Refinement,A,1,5,5,4,5
+R13,Overall,3,Unaided,B,3,4,5,5,5
+R13,Overall,3,Initial v1.4,C,1,5,5,5,5
+R13,Overall,3,Published,D,4,4,3,3,4
+R14,Flow only,1,Unaided,A,2,,,,
+R14,Flow only,1,Initial v1.4,B,3,,,,
+R14,Flow only,1,Refinement,C,1,,,,
+R14,Flow only,1,Published,D,4,,,,
+R14,Flow only,2,Refinement,A,2,,,,
+R14,Flow only,2,Published,B,4,,,,
+R14,Flow only,2,Unaided,C,1,,,,
+R14,Flow only,2,Initial v1.4,D,2,,,,
+R14,Flow only,3,Initial v1.4,A,3,,,,
+R14,Flow only,3,Refinement,B,2,,,,
+R14,Flow only,3,Published,C,4,,,,
+R14,Flow only,3,Unaided,D,1,,,,
+R14,Overall,1,Initial v1.4,A,1,5,5,5,5
+R14,Overall,1,Published,B,4,3,4,3,4
+R14,Overall,1,Unaided,C,1,5,5,5,5
+R14,Overall,1,Refinement,D,1,5,5,5,5
+R14,Overall,2,Unaided,A,1,5,5,5,5
+R14,Overall,2,Refinement,B,1,5,5,5,5
+R14,Overall,2,Initial v1.4,C,1,5,5,5,5
+R14,Overall,2,Published,D,4,3,3,2,4
+R14,Overall,3,Published,A,4,3,3,3,4
+R14,Overall,3,Unaided,B,1,5,5,5,5
+R14,Overall,3,Refinement,C,1,5,5,5,5
+R14,Overall,3,Initial v1.4,D,1,5,5,5,5
+R15,Flow only,1,Published,A,4,,,,
+R15,Flow only,1,Unaided,B,2,,,,
+R15,Flow only,1,Initial v1.4,C,3,,,,
+R15,Flow only,1,Refinement,D,1,,,,
+R15,Flow only,2,Initial v1.4,A,3,,,,
+R15,Flow only,2,Refinement,B,1,,,,
+R15,Flow only,2,Published,C,4,,,,
+R15,Flow only,2,Unaided,D,2,,,,
+R15,Flow only,3,Unaided,A,2,,,,
+R15,Flow only,3,Initial v1.4,B,3,,,,
+R15,Flow only,3,Refinement,C,1,,,,
+R15,Flow only,3,Published,D,4,,,,
+R15,Overall,1,Refinement,A,1,5,5,5,5
+R15,Overall,1,Unaided,B,4,3,4,5,4
+R15,Overall,1,Initial v1.4,C,1,5,5,5,5
+R15,Overall,1,Published,D,3,5,4,3,4
+R15,Overall,2,Initial v1.4,A,1,5,5,5,5
+R15,Overall,2,Published,B,3,5,4,3,4
+R15,Overall,2,Refinement,C,1,5,5,5,5
+R15,Overall,2,Unaided,D,4,4,4,5,4
+R15,Overall,3,Unaided,A,4,3,5,5,4
+R15,Overall,3,Initial v1.4,B,1,5,5,5,5
+R15,Overall,3,Published,C,3,5,4,3,4
+R15,Overall,3,Refinement,D,1,5,5,5,5
+R16,Flow only,1,Initial v1.4,A,3,,,,
+R16,Flow only,1,Refinement,B,2,,,,
+R16,Flow only,1,Unaided,C,1,,,,
+R16,Flow only,1,Published,D,4,,,,
+R16,Flow only,2,Unaided,A,1,,,,
+R16,Flow only,2,Published,B,4,,,,
+R16,Flow only,2,Initial v1.4,C,3,,,,
+R16,Flow only,2,Refinement,D,2,,,,
+R16,Flow only,3,Refinement,A,2,,,,
+R16,Flow only,3,Unaided,B,1,,,,
+R16,Flow only,3,Published,C,4,,,,
+R16,Flow only,3,Initial v1.4,D,3,,,,
+R16,Overall,1,Initial v1.4,A,1,5,5,5,5
+R16,Overall,1,Refinement,B,1,5,5,5,5
+R16,Overall,1,Unaided,C,3,4,5,5,5
+R16,Overall,1,Published,D,4,4,3,3,4
+R16,Overall,2,Unaided,A,3,4,5,5,5
+R16,Overall,2,Published,B,4,4,3,3,4
+R16,Overall,2,Initial v1.4,C,1,5,5,5,5
+R16,Overall,2,Refinement,D,1,5,5,5,5
+R16,Overall,3,Refinement,A,2,5,5,4,5
+R16,Overall,3,Unaided,B,3,4,5,5,5
+R16,Overall,3,Published,C,4,4,3,3,4
+R16,Overall,3,Initial v1.4,D,1,5,5,4,5
+R17,Flow only,1,Published,A,4,,,,
+R17,Flow only,1,Unaided,B,1,,,,
+R17,Flow only,1,Refinement,C,2,,,,
+R17,Flow only,1,Initial v1.4,D,2,,,,
+R17,Flow only,2,Refinement,A,2,,,,
+R17,Flow only,2,Initial v1.4,B,2,,,,
+R17,Flow only,2,Published,C,4,,,,
+R17,Flow only,2,Unaided,D,1,,,,
+R17,Flow only,3,Unaided,A,1,,,,
+R17,Flow only,3,Refinement,B,2,,,,
+R17,Flow only,3,Initial v1.4,C,2,,,,
+R17,Flow only,3,Published,D,4,,,,
+R17,Overall,1,Unaided,A,1,5,5,5,5
+R17,Overall,1,Refinement,B,1,5,5,5,5
+R17,Overall,1,Initial v1.4,C,1,5,5,5,5
+R17,Overall,1,Published,D,4,5,3,3,4
+R17,Overall,2,Initial v1.4,A,1,5,5,5,5
+R17,Overall,2,Published,B,4,5,3,2,4
+R17,Overall,2,Unaided,C,3,4,5,5,5
+R17,Overall,2,Refinement,D,1,5,5,5,5
+R17,Overall,3,Refinement,A,1,5,5,5,5
+R17,Overall,3,Initial v1.4,B,1,5,5,5,5
+R17,Overall,3,Published,C,4,5,3,3,3
+R17,Overall,3,Unaided,D,1,5,5,5,5
+R18,Flow only,1,Published,A,4,,,,
+R18,Flow only,1,Initial v1.4,B,1,,,,
+R18,Flow only,1,Refinement,C,3,,,,
+R18,Flow only,1,Unaided,D,1,,,,
+R18,Flow only,2,Refinement,A,3,,,,
+R18,Flow only,2,Unaided,B,2,,,,
+R18,Flow only,2,Published,C,4,,,,
+R18,Flow only,2,Initial v1.4,D,1,,,,
+R18,Flow only,3,Initial v1.4,A,1,,,,
+R18,Flow only,3,Refinement,B,2,,,,
+R18,Flow only,3,Unaided,C,3,,,,
+R18,Flow only,3,Published,D,4,,,,
+R18,Overall,1,Unaided,A,3,4,5,5,5
+R18,Overall,1,Published,B,4,2,3,4,4
+R18,Overall,1,Refinement,C,1,5,5,5,5
+R18,Overall,1,Initial v1.4,D,1,5,5,5,5
+R18,Overall,2,Refinement,A,1,5,5,5,5
+R18,Overall,2,Initial v1.4,B,1,5,5,5,5
+R18,Overall,2,Unaided,C,3,4,5,5,5
+R18,Overall,2,Published,D,4,3,4,3,4
+R18,Overall,3,Published,A,4,3,3,3,4
+R18,Overall,3,Refinement,B,1,5,5,5,5
+R18,Overall,3,Initial v1.4,C,1,5,5,5,5
+R18,Overall,3,Unaided,D,3,4,5,5,5
+R19,Flow only,1,Unaided,A,2,,,,
+R19,Flow only,1,Refinement,B,1,,,,
+R19,Flow only,1,Initial v1.4,C,3,,,,
+R19,Flow only,1,Published,D,4,,,,
+R19,Flow only,2,Initial v1.4,A,3,,,,
+R19,Flow only,2,Published,B,4,,,,
+R19,Flow only,2,Unaided,C,1,,,,
+R19,Flow only,2,Refinement,D,2,,,,
+R19,Flow only,3,Refinement,A,2,,,,
+R19,Flow only,3,Initial v1.4,B,2,,,,
+R19,Flow only,3,Published,C,4,,,,
+R19,Flow only,3,Unaided,D,1,,,,
+R19,Overall,1,Published,A,4,3,3,3,4
+R19,Overall,1,Initial v1.4,B,1,5,5,5,5
+R19,Overall,1,Unaided,C,3,4,5,5,5
+R19,Overall,1,Refinement,D,1,5,5,5,5
+R19,Overall,2,Unaided,A,3,4,5,5,5
+R19,Overall,2,Refinement,B,1,5,5,5,5
+R19,Overall,2,Published,C,4,3,3,3,4
+R19,Overall,2,Initial v1.4,D,1,5,5,5,5
+R19,Overall,3,Initial v1.4,A,1,5,5,5,5
+R19,Overall,3,Unaided,B,3,4,5,5,5
+R19,Overall,3,Refinement,C,1,5,5,5,5
+R19,Overall,3,Published,D,4,3,4,3,4
+R20,Flow only,1,Refinement,A,1,,,,
+R20,Flow only,1,Initial v1.4,B,1,,,,
+R20,Flow only,1,Published,C,4,,,,
+R20,Flow only,1,Unaided,D,1,,,,
+R20,Flow only,2,Published,A,4,,,,
+R20,Flow only,2,Unaided,B,1,,,,
+R20,Flow only,2,Refinement,C,3,,,,
+R20,Flow only,2,Initial v1.4,D,1,,,,
+R20,Flow only,3,Initial v1.4,A,3,,,,
+R20,Flow only,3,Published,B,4,,,,
+R20,Flow only,3,Unaided,C,1,,,,
+R20,Flow only,3,Refinement,D,1,,,,
+R20,Overall,1,Published,A,4,4,3,2,3
+R20,Overall,1,Unaided,B,1,5,5,5,5
+R20,Overall,1,Refinement,C,3,4,5,5,5
+R20,Overall,1,Initial v1.4,D,1,5,5,5,5
+R20,Overall,2,Refinement,A,1,5,5,5,5
+R20,Overall,2,Initial v1.4,B,1,5,5,5,5
+R20,Overall,2,Published,C,4,4,3,2,4
+R20,Overall,2,Unaided,D,1,5,5,5,5
+R20,Overall,3,Unaided,A,1,5,5,5,5
+R20,Overall,3,Refinement,B,1,5,5,5,5
+R20,Overall,3,Initial v1.4,C,1,5,5,5,5
+R20,Overall,3,Published,D,4,4,3,3,4

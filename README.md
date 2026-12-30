@@ -1,21 +1,119 @@
 # manuscript-writing
 
-![Version: 1.3.0](https://img.shields.io/badge/version-1.3.0-teal.svg)
+![Version: 1.4.0](https://img.shields.io/badge/version-1.4.0-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
 `manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s tone and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-**In a blind comparison of 168 scientific revisions, both AI reviewers preferred v1.2.0 over unaided AI in 82 cases and preferred unaided AI in 11.** They tied the editors in 52 cases and gave mixed votes in 23.
+**New in v1.4.0** · The editor checks what each paragraph contributes before polishing sentences. It makes the purpose of a test clear when the evidence supports it and follows the question through to the conclusion.
 
 [Install](#install) · [Use the skill](#use) · [Drafting guide](references/drafting.md) · [Editing checklist](references/revision-checklist.md) · [Version notes](CHANGELOG.md) · [Revision rankings](benchmark/v1.2.0-rankings.csv)
+
+In 20 historical excerpts, the guide preserved meaning well. A separate panel judging only flow often preferred unaided edits. See the [follow-up comparison](#refining-the-paragraph-guidance) and the [source list](benchmark/v1.4.0-sources.csv).
+
+## Comparisons with published work
+
+### Initial v1.4 comparison · December 30, 2026
+
+Against unaided AI, v1.4 earned 43 wins, 14 ties and 3 losses across 60 blind judgments, scoring 83.3/100. Against v1.3 it split the points evenly. Judges rated v1.4 higher for fidelity than unaided AI (4.97 versus 4.23 out of 5). Ratings for paragraph flow were close (4.93 versus 5.00).
+
+Three AI reviewers independently ranked four anonymous candidates for each of **20 papers published in 2016–2019**. The three AI editors saw the same earlier passage and a generic revision request. The fourth candidate was the corresponding passage from a peer-reviewed publication or approved version. The initial v1.4 instructions were fixed before the new papers were selected. No original text from a private project entered this test.
+
+| v1.4 compared with | Wins | Ties | Losses | Score / 100 | Papers by majority W / T / L / mixed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Unaided | 43 | 14 | 3 | 83.3 | 14 / 5 / 1 / 0 |
+| v1.3 | 6 | 48 | 6 | 50.0 | 2 / 16 / 2 / 0 |
+| Published | 60 | 0 | 0 | 100.0 | 20 / 0 / 0 / 0 |
+
+One win earns one point and a tie earns half. Scores give the percentage of the 60 available points. A score of 50 means an even split. The last column counts the 20 papers once each, using at least two of three votes for a win, tie, or loss. One vote each way counts as mixed.
+
+| Editor | Fidelity | Flow | Clarity | Purpose |
+| --- | ---: | ---: | ---: | ---: |
+| v1.4 | 4.97 | 4.93 | 4.95 | 5.00 |
+| v1.3 | 4.95 | 4.98 | 4.90 | 5.00 |
+| Unaided | 4.23 | 5.00 | 4.98 | 4.95 |
+| Published | 4.00 | 3.22 | 2.87 | 3.72 |
+
+Ratings are out of five. Reviewers prioritized fidelity to the supplied passage, then reasoning and clarity. Purpose was scored only where relevant. Established abbreviations, citation renumbering and first person were neutral. Each version appeared five times in each position per judge. See the [rankings and ratings](benchmark/v1.4.0-publications.csv) and [paper list with both versions](benchmark/v1.4.0-sources.csv).
+
+**Flow without the earlier draft.** Three fresh AI reviewers ranked the same versions for readability and connections alone. They saw no source passage and received new candidate orders. The last two columns of the publication ratings give this separate panel’s candidate positions and ranks.
+
+| v1.4 compared with | Flow wins | Ties | Losses | Score / 100 |
+| --- | ---: | ---: | ---: | ---: |
+| Unaided | 13 | 7 | 40 | 27.5 |
+| v1.3 | 26 | 12 | 22 | 53.3 |
+| Published | 58 | 1 | 1 | 97.5 |
+
+For reading flow alone, unaided AI won 40 comparisons and v1.4 won 13, with 7 ties. Reviewers often preferred edits that introduced the question before the method and kept a result close to its comparison. The first v1.4 guide sometimes interrupted a comparison with technical detail or explained the same reason twice.
+
+The sample spans Earth and climate science (6), engineering and physics (3), education and tools (4), language technology (3), and scholarly communication (4). It includes 10 abstracts or abstract excerpts and 10 body passages. Three include linked paragraphs. Sources include [Copernicus discussion manuscripts](https://cp.copernicus.org/articles/14/1/2018/cp-14-1-2018-discussion.html), [F1000Research article versions](https://f1000research.com/articles/3-62/v2), [ACL papers](https://aclanthology.org/P16-1009/) and [Quantum](https://quantum-journal.org/papers/q-2019-02-14-121/).
+
+**Limits.** The first panel preferred v1.4 to the published text in every comparison. The scoring rule rewards adherence to the early draft, including claims authors may have deliberately changed during review. AI judges may also prefer prose similar to their own. A published passage reflects the authors and editorial process. Individual changes cannot be attributed to a reviewer or copyeditor. Some early versions may already have received feedback. Editors and judges used the same AI model family, which may have encountered these public texts before. A small, selected sample of excerpts cannot establish superiority to professional editors or performance on entire papers.
+
+### Refining the paragraph guidance
+
+An experimental revision asked the editor to try a different order and relocate technical detail that interrupted a comparison. It did not improve flow consistently. It won 26 votes against the initial v1.4, tied 7 and lost 27. Unaided AI still read more smoothly in 39 of 60 judgments. The release keeps the initial v1.4 guidance, with one clarification that the voice check applies when voice is in scope.
+
+The follow-up reused the same 20 cases, with a fresh edit under the refined instructions, new anonymous orders and two fresh panels of three AI judges. It replaced v1.3 with the refinement. The other three candidates stayed fixed. The cases informed the refinement, so this is a development check.
+
+| Refinement compared with | Overall W / T / L | Overall score | Flow W / T / L | Flow score |
+| --- | ---: | ---: | ---: | ---: |
+| Initial v1.4 | 3 / 52 / 5 | 48.3 | 26 / 7 / 27 | 49.2 |
+| Unaided | 43 / 15 / 2 | 84.2 | 18 / 3 / 39 | 32.5 |
+| Published | 60 / 0 / 0 | 100.0 | 60 / 0 / 0 | 100.0 |
+
+Mean fidelity was 4.98 for the refinement, 5.00 for initial v1.4, 4.23 for unaided AI out of 5. The selection rule required a flow-only preference score above 50 against the initial v1.4, mean fidelity within 0.15 points of the initial guide or higher, and fidelity above unaided AI. See the [follow-up ratings](benchmark/v1.4.0-followup.csv).
+
+## Development tests across four scales
+
+This earlier development test used constructed tasks and research examples, including unreviewed computational physics material. The clearest advantage was on sections and short papers. Across those 12 cases v1.4 received 15 wins, 8 ties and 1 loss against unaided AI. Results on individual paragraphs were mixed.
+
+| Scope | Cases | v1.4 vs unaided W / T / L | Score | v1.4 vs v1.3 W / T / L | Score |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Sentences | 6 | 2 / 6 / 4 | 41.7 | 0 / 8 / 4 | 33.3 |
+| Paragraphs | 6 | 3 / 5 / 4 | 45.8 | 5 / 5 / 2 | 62.5 |
+| Sections | 6 | 6 / 5 / 1 | 70.8 | 7 / 4 / 1 | 75.0 |
+| Short papers | 6 | 9 / 3 / 0 | 87.5 | 7 / 5 / 0 | 79.2 |
+| **Main comparison** | 24 | 20 / 19 / 9 | 61.5 | 19 / 22 / 7 | 62.5 |
+| Separate test with a generic paragraph request | 6 | 7 / 2 / 3 | 66.7 | 2 / 7 / 3 | 45.8 |
+
+Each of two blind AI reviewers ranked three candidates per case. The table counts reviewer votes for v1.4. A win earns one point, a tie earns half and a loss earns zero. The score is the percentage of available points. A score of 50 means an even split. Two reviews of one case still describe a single case.
+
+Across the 24 primary cases, both reviewers preferred v1.4 to unaided AI in 7 cases, tied them in 7, preferred unaided AI in 4, and disagreed in 6. The v1.3 score against unaided AI was 56.3/100 (20 wins, 14 ties, 14 losses).
+
+On the six additional paragraphs, both reviewers preferred v1.4 to unaided AI in 3 cases, tied them in 1, preferred unaided AI in 1, and disagreed in 1. The v1.3 score against unaided AI was 70.8/100 (7 wins, 3 ties, 2 losses).
+
+**How well did the longer texts read?** These are mean ratings out of five for the 18 primary tasks beyond single sentences. Coherence across paragraphs applies to the 12 sections and short papers. The purpose rating applies where a reader needs to understand the role of an action.
+
+| Editor | Fidelity | Clarity and voice | Purpose | Paragraph flow | Coherence |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| v1.4 | 4.94 | 4.92 | 5.00 | 4.97 | 5.00 |
+| v1.3 | 4.86 | 4.97 | 4.64 | 4.81 | 4.96 |
+| Unaided | 4.58 | 4.78 | 4.83 | 4.75 | 4.67 |
+
+The second-round editors grouped parallel results more clearly in one section and explained why a follow-up measurement mattered in another. Some meaning still shifted. In one response to a reviewer, the edit widened a claim about a particular difference in resistance into a claim about all differences in heating. The generic paragraph test showed equal mean flow ratings of 4.83 for all three editors.
+
+**Design and limits.** The main set included six tasks at each scale. Three short papers were revisions and three were drafted from notes. A transit study replaced one planned draft before testing. Many requests explicitly asked for logical flow. The six additional paragraphs used only “Please revise this paragraph for a research paper. Return only the revised paragraph.” These results are reported separately.
+
+Each editor worked in two 12-case batches and a separate six-case batch, each in a fresh AI session. Writers received the same requests and sources, with the corresponding instructions for the two assisted conditions. Each reviewer saw the source, request and three anonymous options. All six presentation orders appeared once per group of six in each review. The second reviewer saw the cases in reverse order with rotated labels. Reviewers prioritized fidelity and task constraints, then the scientific argument and natural prose. See the [case ratings and ranks](benchmark/v1.4.0-ratings.csv). The CSV omits manuscript text and reviewer comments. Blank scores are inapplicable.
+
+The [earlier v1.4 pilot](benchmark/v1.4.0-pilot.csv) scored 59.4 against unaided AI and 56.3 against v1.3 on the main set. Pilot feedback led to clearer rules for grouping parallel comparisons and limiting what controls can establish. The second development run used fresh v1.4 edits and blind reviewers, shuffled the candidates again and reused the two baseline drafts for each case. These are two development rounds on the same cases, with no direct vote between pilot and final versions. The sample is small and uses a single AI model family. Results have yet to be tested with independent human reviewers or journal-length papers.
+
+### How a paragraph can carry the reasoning forward
+
+In this invented example, the bend explains the second scan. The cause of the final gap remains unknown.
+
+> A single scan from the cave entrance covered only the first 80 m of the 120 m main passage. At that point, a sharp bend blocked the fixed scanner’s line of sight.
+>
+> To cover the stretch hidden from the entrance, a second scan was made just beyond the bend. Together, the scans covered 114 m of the passage. Why the final 6 m yielded no return remains unclear.
 
 ## Drafting tests
 
 ### v1.3.0 · December 2026
 
-**The pilot guide outscored unaided AI on standalone sections. The advantage was smaller on short papers.** Across three blind reviews per case, its preference score was **89.6/100** for eight sections and **54.2/100** for four short papers. The final guide was tested separately against v1.2 and the pilot guide. There was no direct comparison of the final guide with unaided AI.
+**The pilot guide outscored unaided AI on standalone sections. The advantage was smaller on short papers.** Across three blind reviews per case, its preference score was **89.6/100** for eight sections and **54.2/100** for four short papers. The final guide was tested separately against v1.2 and the pilot guide. That follow-up did not include unaided AI. The first v1.4 publication test above compares the final v1.3 guide with unaided AI on a different set of tasks.
 
 The [16 fictional studies and 48 drafts](benchmark/v1.3.0-drafts.json) cover two tests. Each case has three drafts and three sets of [rankings and ratings](benchmark/v1.3.0-drafting.csv). Reviewers prioritized fidelity to the notes, followed by the argument, paragraph flow, and voice.
 
@@ -144,7 +242,7 @@ The earlier 240-case v1.1 study included captions and used different inputs. It 
 - **Draft** organizes supplied evidence around the reader’s question. It distinguishes an author’s established voice from lab shorthand, connects comparisons to their limits, and checks the paper from introduction to conclusion. Necessary missing inputs receive explicit placeholders. Research requests can also use evidence from inspected sources.
 - **Depth** ranges from `light` proofreading through `standard` everyday editing to `deep` verification of the relevant evidence, calculations, and references.
 
-The skill discourages first person unless the author specifically asks for it. An author who prefers that voice can say “Use first person plural throughout.” First-person wording in notes alone does not set the style.
+The skill discourages first person when voice is in scope unless the author specifically asks for it. An author who prefers that voice can say “Use first person plural throughout.” First-person wording in notes alone does not set the style.
 
 The [checklist](references/revision-checklist.md) starts with the reading context and ends with an audit for added or lost meaning. For tracked plain-text targets the default is to edit in place. The skill preserves untracked originals and creates separate Office and PDF outputs. Ask for revised text only to omit the log and verification notes.
 
@@ -275,7 +373,7 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 
 ## Version Notes
 
-**v1.3.0 · December 28, 2026** adds a drafting workflow for scientific papers and sections, with guidance on author voice, paragraph development, audience, and continuity across sections. See the [changelog](CHANGELOG.md).
+**v1.4.0 · December 30, 2026** extends the paragraph and whole-paper checks to revision and adds examples of supported purpose, missing evidence, and transitions between paragraphs. See the [changelog](CHANGELOG.md).
 
 ## Repository Layout
 
@@ -296,6 +394,11 @@ agents/openai.yaml
 benchmark/v1.2.0-rankings.csv
 benchmark/v1.3.0-drafting.csv
 benchmark/v1.3.0-drafts.json
+benchmark/v1.4.0-followup.csv
+benchmark/v1.4.0-pilot.csv
+benchmark/v1.4.0-publications.csv
+benchmark/v1.4.0-ratings.csv
+benchmark/v1.4.0-sources.csv
 benchmark/version-comparison.csv
 references/drafting.md
 references/revision-checklist.md

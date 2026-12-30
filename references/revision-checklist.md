@@ -182,7 +182,7 @@ Use cohesive paragraph prose in journal sections where narrative is expected, wh
 
 - [ ] **Read Across the Whole Requested Span**
 
-For a passage, read the opening and closing of each paragraph in sequence, then the full passage without relying on headings. Where the logic breaks, repair the order or add the missing supported thought. If the passage still reads as one action or statistic per sentence, recast the comparison as a unit. Check that a reader can explain why each major comparison matters, how the findings fit together, and what remains open. Compare the abstract and conclusion with the body for matching scope and certainty. Check for unrequested first person, including “our” and “my,” outside preserved quotations.
+For a passage, read the opening and closing of each paragraph in sequence, then the full passage without relying on headings. Where the logic breaks, repair the order or add the missing supported thought. If the passage still reads as one action or statistic per sentence, recast the comparison as a unit. Check that a reader can explain why each major comparison matters, how the findings fit together, and what remains open. Compare the abstract and conclusion with the body for matching scope and certainty. When voice is in scope, check for unrequested first person, including “our” and “my,” outside preserved quotations.
 
 - [ ] **Check for Added Meaning**
 
