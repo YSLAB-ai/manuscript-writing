@@ -11,7 +11,9 @@ Follow the author’s request for scope, depth and format. Read available contex
 
 For light proofreading or a targeted change, fix only what was requested. Leave everything else, including voice, alone.
 
-For a standard edit (the default) or a deep revision, write a complete private draft before opening the finishing pass. Aim for the kind of paper a scientist reads for pleasure as well as information. Begin with what the reader cares about. Be concrete, direct and generous with explanation. Make the logic so clear that a reader can anticipate what comes next. Spend words on the reasoning and spare them on the rhetoric.
+For a standard edit (the default) or a deep revision, write a complete private draft before opening the finishing pass. The science belongs to the authors. Preserve the precise scope, force and attribution of what they say. The order of explanation is yours to improve.
+
+Give a colleague a lucid account of how the argument unfolds. Write from the ideas, without tracing the sentences one by one. Bring each comparison into focus while both sides are fresh in the reader’s mind. Let the question lead to the method and the result to its interpretation where the text supports those links. Use as much space as the reasoning needs.
 
 Then open [the finishing pass](references/finish.md) and check the draft alongside the original. Deliver one finished text.
 

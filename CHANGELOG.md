@@ -2,7 +2,15 @@
 
 All notable changes to `manuscript-writing` are documented in this file.
 
-## [1.5.0] - 2026-12-30
+## [1.5.1] - 2026-12-30
+
+### Changed
+
+- Let the order of explanation change while preserving the scope, strength and attribution of each claim. Bring related results together and explain the purpose of a step when the manuscript supports it.
+- Check the edited text against the original in both directions. Recover secondary points and remove unsupported implications. Distinguish an illustration from a requirement and a possibility from a completed result.
+- Remove an unsupported detail from the hypothetical drafting example.
+
+## [1.5.0] - 2026-12-30 (experimental)
 
 ### Changed
 

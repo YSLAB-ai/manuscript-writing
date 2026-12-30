@@ -18,7 +18,7 @@ The survey asked whether a single scan from the entrance could cover a 120 m cav
 
 One possible draft follows.
 
-> A single scan from the cave entrance covered the first 80 m of the 120 m passage. At that point, a sharp bend blocked the scanner’s line of sight.
+> A single scan from the cave entrance covered the first 80 m of the 120 m passage. At that point, a bend blocked the scanner’s line of sight.
 >
 > To cover the stretch hidden from the entrance, a second scan was made just beyond the bend. Together, the scans covered 114 m. Why the final 6 m yielded no return remains unclear.
 

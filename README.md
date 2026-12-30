@@ -1,19 +1,19 @@
 # manuscript-writing
 
-![Version: 1.5.0](https://img.shields.io/badge/version-1.5.0-teal.svg)
+![Version: 1.5.1](https://img.shields.io/badge/version-1.5.1-teal.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Skill format](https://img.shields.io/badge/skill-SKILL.md-blue.svg)
 ![Agents](https://img.shields.io/badge/agents-Codex%20%7C%20Claude%20Code%20%7C%20Antigravity%20%7C%20OpenClaw-purple.svg)
 
 `manuscript-writing` helps AI editors draft, revise, and review scientific manuscripts, LaTeX/Markdown papers, proposals, reviewer rebuttals, and technical reports. It follows the argument across sentences, preserves the author’s tone and level of certainty, and checks that smoother wording still conveys the same scientific claim.
 
-**New in v1.5.0** · The editor writes a complete passage before checking it against the original. The second reading looks for gaps in the argument, repeated explanations and changes to the author’s claims. A routine revision uses 559 words of guidance, down from 4,762 in v1.4.
+**New in v1.5.1** · Keep the scientific claims fixed while changing the order of the explanation. Write a complete passage, then check it in both directions. Can the reader recover everything the author meant? Does the source support each implication in the edit? Routine revision now uses 644 words of guidance, down from 4,762 in v1.4.0.
 
-[Install](#install) · [Use the skill](#use) · [How it edits](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
+[Install](#install) · [Use the skill](#use) · [Finishing pass](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
 ## Paragraph flow and accuracy on 96 early manuscripts
 
-**The initial v1.5.0 experiment improved readability but gave up much of v1.4’s protection against changes in meaning.** It missed the predefined consistency target for overall revision quality. The authors’ unpublished drafts and the earlier sentence benchmarks were excluded.
+**The initial v1.5.0 experiment improved readability but gave up much of v1.4’s protection against changes in meaning.** It missed the predefined consistency target for overall revision quality. Private manuscripts and earlier sentence benchmarks were excluded.
 
 Independent AI sessions edited one earlier passage per paper on the same prompt. Three readers ranked the three anonymous edits with the source in view. Three other readers saw the three edits plus the published passage without the source and judged flow alone. Each comparison below is against unaided AI. One point for a win and half for a tie yields a score of 50 for an even split.
 
@@ -33,7 +33,7 @@ In 72 passages with linked paragraphs, v1.5.0 scored 82.9 for flow. In the full 
 
 For instance, a comparison between two model predictions is easier to follow if both predictions appear before the next topic. A new transition can also introduce an error. In [H27](https://angeo.copernicus.org/preprints/angeo-2019-55/angeo-2019-55.pdf), an interval used to illustrate ordinary variation became the sampling window for an actual comparison.
 
-The [96 pairs](benchmark/v1.5.0-sources.csv) span 2014–2019 and 22 venues. The selection favors engineering and Earth science. All editors and judges used the same AI model family. The later text is a reading reference because peer review can change the underlying claim. These results do not establish human preference. The 95% intervals use 20,000 bootstrap samples of papers within subject and prompt. A fidelity rating of 3 or below marks a material concern. See the [per-paper decisions](benchmark/v1.5.0-decisions.csv) and [anonymous rankings with their keys](benchmark/v1.5.0-ratings.csv).
+The [96 earlier-draft and publication pairs](benchmark/v1.5.0-sources.csv) span 2014–2019 and 22 venues. The selection favors engineering and Earth science. All editors and judges used the same AI model family. The later text is a reading reference because peer review can change the underlying claim. These results do not establish human preference. The 95% intervals use 20,000 bootstrap samples of papers within subject and prompt. A fidelity rating of 3 or below marks a material concern. See the [per-paper decisions](benchmark/v1.5.0-decisions.csv) and [anonymous rankings with their keys](benchmark/v1.5.0-ratings.csv).
 
 ## Comparisons with published work
 
@@ -398,7 +398,7 @@ Use only the supplied facts and insert [TODO] placeholders wherever parameters o
 
 ## Version Notes
 
-**v1.5.0 · December 30, 2026** separates writing from checking. Routine edits use a short guide. Document handling, drafting and detailed review have their own instructions. See the [changelog](CHANGELOG.md).
+**v1.5.1 · December 30, 2026** protects the meaning of each claim during the initial revision. The finishing pass checks for both lost information and new implications. File handling, drafting and detailed review have separate instructions. See the [changelog](CHANGELOG.md).
 
 ## Repository Layout
 
