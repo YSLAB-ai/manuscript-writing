@@ -235,10 +235,7 @@ Two additional blind reviewers compared the versions on the same 24 research pas
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 24 | 11 | 4 | 2 | 7 | 62.5 |
 
-This [exploratory comparison](benchmark/v1.5.0-decisions.csv
-benchmark/v1.5.0-ratings.csv
-benchmark/v1.5.0-sources.csv
-benchmark/version-comparison.csv) reuses the research subset. It is too small to establish a general advantage or isolate the effect of an individual rule. In case 237, both reviewers preferred v1.1. It kept the broader phrase “prepared by” for a list of processing methods. The v1.2 edit changed it to “grown by,” implying that every listed step was a growth method.
+This [exploratory comparison](benchmark/version-comparison.csv) reuses the research subset. It is too small to establish a general advantage or isolate the effect of an individual rule. In case 237, both reviewers preferred v1.1. It kept the broader phrase “prepared by” for a list of processing methods. The v1.2 edit changed it to “grown by,” implying that every listed step was a growth method.
 
 A separate blind AI reviewer comparing all 72 research edits with their source text flagged substantive differences in 0 of 24 v1.2 edits, 6 of 24 unaided edits, and 13 of 24 tracked human edits. Those flags measure departures from the excerpt, including possible corrections. The reviewer missed the wording issue in case 237.
 

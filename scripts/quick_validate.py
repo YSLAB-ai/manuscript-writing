@@ -68,7 +68,14 @@ def check_markdown_links(root: Path) -> list[str]:
         # Strip fenced code blocks before scanning links
         stripped = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
         for match in LINK_RE.finditer(stripped):
-            raw_target = match.group(1).strip().split()[0]
+            destination = match.group(1).strip()
+            parts = destination.split(maxsplit=1)
+            # A second bare filename is not a Markdown link title.
+            if not parts or (len(parts) > 1 and not parts[1].startswith(('"', "'", "("))):
+                rel = md_file.relative_to(root)
+                errors.append(f"{rel}: malformed link destination {destination!r}")
+                continue
+            raw_target = parts[0]
             if raw_target.startswith(("http://", "https://", "mailto:")):
                 continue
             path_part, _, anchor_part = raw_target.partition("#")
