@@ -11,6 +11,30 @@
 
 [Install](#install) · [Use the skill](#use) · [How it edits](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
+## Paragraph flow and accuracy on 96 early manuscripts
+
+**The initial v1.5.0 experiment improved readability but gave up much of v1.4’s protection against changes in meaning.** It missed the predefined consistency target for overall revision quality. The authors’ unpublished drafts and the earlier sentence benchmarks were excluded.
+
+Independent AI sessions edited one earlier passage per paper on the same prompt. Three readers ranked the three anonymous edits with the source in view. Three other readers saw the three edits plus the published passage without the source and judged flow alone. Each comparison below is against unaided AI. One point for a win and half for a tie yields a score of 50 for an even split.
+
+| Editor | Overall score (95% interval) | Flow score (95% interval) | Fidelity / 5 | Material concerns in 288 ratings |
+| --- | ---: | ---: | ---: | ---: |
+| v1.4.0 | 82.8 (77.1–88.2) | 44.6 (37.7–51.6) | 4.92 | 0 |
+| v1.5.0 experiment | 52.3 (44.1–60.2) | 79.9 (73.6–85.9) | 4.25 | 28 |
+| Unaided AI | Reference | Reference | 4.24 | 28 |
+
+In 72 passages with linked paragraphs, v1.5.0 scored 82.9 for flow. In the full sample the first-person restriction was explicit for half the prompts. The flow score reached 84.7 in that half and 75.0 in the other half.
+
+| Flags from 288 readings | Detail interrupts the point | Repeated explanation | Missing connection |
+| --- | ---: | ---: | ---: |
+| v1.4.0 | 10 | 4 | 13 |
+| v1.5.0 experiment | 3 | 0 | 13 |
+| Unaided AI | 8 | 6 | 20 |
+
+For instance, a comparison between two model predictions is easier to follow if both predictions appear before the next topic. A new transition can also introduce an error. In [H27](https://angeo.copernicus.org/preprints/angeo-2019-55/angeo-2019-55.pdf), an interval used to illustrate ordinary variation became the sampling window for an actual comparison.
+
+The [96 pairs](benchmark/v1.5.0-sources.csv) span 2014–2019 and 22 venues. The selection favors engineering and Earth science. All editors and judges used the same AI model family. The later text is a reading reference because peer review can change the underlying claim. These results do not establish human preference. The 95% intervals use 20,000 bootstrap samples of papers within subject and prompt. A fidelity rating of 3 or below marks a material concern. See the [per-paper decisions](benchmark/v1.5.0-decisions.csv) and [anonymous rankings with their keys](benchmark/v1.5.0-ratings.csv).
+
 ## Comparisons with published work
 
 ### Initial v1.4 comparison · December 30, 2026
@@ -211,7 +235,10 @@ Two additional blind reviewers compared the versions on the same 24 research pas
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 24 | 11 | 4 | 2 | 7 | 62.5 |
 
-This [exploratory comparison](benchmark/version-comparison.csv) reuses the research subset. It is too small to establish a general advantage or isolate the effect of an individual rule. In case 237, both reviewers preferred v1.1. It kept the broader phrase “prepared by” for a list of processing methods. The v1.2 edit changed it to “grown by,” implying that every listed step was a growth method.
+This [exploratory comparison](benchmark/v1.5.0-decisions.csv
+benchmark/v1.5.0-ratings.csv
+benchmark/v1.5.0-sources.csv
+benchmark/version-comparison.csv) reuses the research subset. It is too small to establish a general advantage or isolate the effect of an individual rule. In case 237, both reviewers preferred v1.1. It kept the broader phrase “prepared by” for a list of processing methods. The v1.2 edit changed it to “grown by,” implying that every listed step was a growth method.
 
 A separate blind AI reviewer comparing all 72 research edits with their source text flagged substantive differences in 0 of 24 v1.2 edits, 6 of 24 unaided edits, and 13 of 24 tracked human edits. Those flags measure departures from the excerpt, including possible corrections. The reviewer missed the wording issue in case 237.
 
@@ -397,6 +424,9 @@ benchmark/v1.4.0-pilot.csv
 benchmark/v1.4.0-publications.csv
 benchmark/v1.4.0-ratings.csv
 benchmark/v1.4.0-sources.csv
+benchmark/v1.5.0-decisions.csv
+benchmark/v1.5.0-ratings.csv
+benchmark/v1.5.0-sources.csv
 benchmark/version-comparison.csv
 references/drafting.md
 references/files.md

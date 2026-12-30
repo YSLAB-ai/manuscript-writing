@@ -10,6 +10,7 @@ All notable changes to `manuscript-writing` are documented in this file.
 - Give a step its supported purpose, keep comparisons together and remove repeated explanations across paragraph boundaries. Preserve connections that take a full sentence to explain.
 - Load [file handling](references/files.md), [drafting](references/drafting.md) and [specialized checks](references/revision-checklist.md) when relevant. Keep proofreading narrow and the body unchanged in review mode.
 - Keep uncertainty and author judgments separate from an editor’s verification notes. Reuse established abbreviations. Preserve the choice of first person when explicitly requested.
+- Compare both versions and unaided AI on [96 papers](benchmark/v1.5.0-sources.csv) using different blind panels for revision quality and reading flow.
 
 ## [1.4.0] - 2026-12-30
 

@@ -1,0 +1,97 @@
+﻿case,subject,paragraphs,prompt,batch,doi,overall_vs_unaided,overall_vs_previous,flow_vs_unaided,flow_vs_previous,flow_vs_published,unaided_fidelity,unaided_material_flags,unaided_interruptions,unaided_repetition,unaided_gaps,previous_fidelity,previous_material_flags,previous_interruptions,previous_repetition,previous_gaps,candidate_fidelity,candidate_material_flags,candidate_interruptions,candidate_repetition,candidate_gaps
+H01,Engineering and instruments,2,open,g01,10.5194/wes-4-57-2019,T,L,W,W,W,5,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H02,Land and solid Earth,1,open,g01,10.5194/se-10-517-2019,L,L,L,T,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H03,"Water, oceans and hazards",3,open,g01,10.5194/hess-23-851-2019,W,L,T,W,W,4,0,0,0,0,5,0,0,0,0,4.33,0,0,0,0
+H04,"Education, behavior and communication",2,open,g01,10.5194/gc-2-83-2019,W,L,L,L,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,2
+H05,"Models, data and software",3,open,g01,10.5194/gmd-12-677-2019,W,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H06,Physics and language technology,1,open,g01,10.22331/q-2018-05-28-69,L,L,W,W,W,5,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H07,Research policy and publishing,2,open,g01,10.12688/f1000research.12037.3,L,L,W,W,W,4,0,0,0,1,5,0,0,0,1,3,3,0,0,0
+H08,Climate and atmosphere,2,open,g01,10.5194/esd-10-789-2019,W,W,W,W,W,4.67,0,0,3,0,5,0,0,3,0,5,0,0,0,0
+H09,Research policy and publishing,3,voice,g02,10.12688/f1000research.11917.2,L,L,W,W,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H10,"Water, oceans and hazards",2,voice,g02,10.5194/nhess-19-369-2019,L,L,W,L,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H11,"Education, behavior and communication",2,voice,g02,10.12688/f1000research.4645.2,L,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H12,Land and solid Earth,1,voice,g02,10.5194/esurf-7-989-2019,L,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H13,Climate and atmosphere,2,voice,g02,10.5194/esd-10-121-2019,W,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H14,Physics and language technology,1,voice,g02,10.22331/q-2019-06-28-155,W,L,W,W,W,3.67,1,0,0,0,5,0,0,0,0,4,0,0,0,0
+H15,Engineering and instruments,3,voice,g02,10.5194/wes-4-71-2019,L,L,W,L,W,4,0,0,0,0,4.33,0,0,0,0,4,0,0,0,0
+H16,"Models, data and software",2,voice,g02,10.5194/gmd-12-1573-2019,W,L,W,W,W,4,0,0,0,0,4.67,0,0,0,0,4,0,0,0,0
+H17,Land and solid Earth,2,open,g03,10.5194/esurf-7-199-2019,W,L,W,W,W,4,0,0,0,1,5,0,0,0,1,4,0,0,0,0
+H18,Research policy and publishing,1,open,g03,10.12688/f1000research.17710.2,W,L,W,W,W,3.33,2,0,0,2,5,0,0,0,0,5,0,0,0,0
+H19,"Models, data and software",4,open,g03,10.12688/f1000research.19994.2,L,L,W,W,W,4,0,0,0,0,4,0,0,0,0,3,3,0,0,0
+H20,"Water, oceans and hazards",2,open,g03,10.5194/os-15-1341-2019,L,L,L,L,W,4.33,0,0,0,0,5,0,0,0,0,4,0,3,0,0
+H21,Physics and language technology,1,open,g03,10.22331/q-2018-02-22-54,W,L,W,L,W,4.33,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H22,Climate and atmosphere,2,open,g03,10.5194/tc-13-3139-2019,T,T,W,T,W,5,0,1,0,0,5,0,0,0,0,5,0,0,0,0
+H23,"Education, behavior and communication",3,open,g03,10.5194/gc-2-173-2019,L,L,L,T,W,4.33,0,0,0,0,5,0,0,0,0,3,3,0,0,0
+H24,Engineering and instruments,2,open,g03,10.5194/wes-4-549-2019,L,L,W,W,W,4,0,0,0,2,5,0,0,0,0,4,0,0,0,0
+H25,"Water, oceans and hazards",2,voice,g04,10.5194/os-15-951-2019,L,L,W,W,W,4.67,0,0,0,0,5,0,0,0,1,3,3,0,0,0
+H26,Research policy and publishing,4,voice,g04,10.12688/f1000research.8460.3,W,L,W,W,W,3.67,1,0,0,0,5,0,0,0,0,4,0,0,0,0
+H27,Climate and atmosphere,2,voice,g04,10.5194/angeo-37-645-2019,L,L,L,L,W,4.33,0,0,0,0,4.67,0,0,0,0,3.33,2,0,0,0
+H28,"Models, data and software",2,voice,g04,10.12688/f1000research.16216.2,W,W,W,W,W,4,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H29,Physics and language technology,1,voice,g04,10.18653/v1/N19-1357,W,T,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H30,Land and solid Earth,1,voice,g04,10.5194/esurf-7-67-2019,W,W,W,W,W,4,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H31,Engineering and instruments,2,voice,g04,10.5194/gi-8-161-2019,L,L,W,W,W,4.33,0,3,0,0,4.67,0,0,0,0,3.67,1,0,0,0
+H32,"Education, behavior and communication",3,voice,g04,10.12688/f1000research.7032.2,W,L,W,L,W,4,0,0,0,1,4.67,0,0,0,0,4.33,0,0,0,1
+H33,Research policy and publishing,2,open,g05,10.12688/f1000research.5878.2,W,W,W,L,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H34,Physics and language technology,1,open,g05,10.22331/q-2019-08-19-177,T,W,W,W,W,5,0,0,0,0,4.33,0,0,0,0,4.67,0,0,0,0
+H35,"Water, oceans and hazards",2,open,g05,10.5194/os-15-1023-2019,W,W,W,W,W,5,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H36,Climate and atmosphere,1,open,g05,10.5194/angeo-37-299-2019,L,L,L,W,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H37,Land and solid Earth,2,open,g05,10.5194/se-10-1785-2019,W,L,W,W,W,5,0,0,0,1,5,0,0,0,0,5,0,0,0,0
+H38,"Education, behavior and communication",2,open,g05,10.5194/gc-2-39-2019,L,L,W,W,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H39,"Models, data and software",4,open,g05,10.5194/gmd-12-1299-2019,L,L,W,W,W,5,0,0,1,0,5,0,0,0,0,4.33,0,0,0,0
+H40,Engineering and instruments,4,open,g05,10.5194/gi-8-197-2019,W,L,W,W,W,5,0,0,0,0,5,0,0,0,0,4.33,0,0,0,0
+H41,"Education, behavior and communication",3,voice,g06,10.5194/gc-2-143-2019,W,L,L,W,W,4,0,0,0,0,5,0,0,0,0,3.67,1,0,0,0
+H42,Physics and language technology,2,voice,g06,10.22331/q-2018-01-04-42,L,L,W,W,W,4.67,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H43,Climate and atmosphere,1,voice,g06,10.5194/esd-10-453-2019,L,L,W,W,W,4.67,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H44,Engineering and instruments,2,voice,g06,10.5194/wes-4-465-2019,W,T,W,W,W,4,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H45,"Water, oceans and hazards",3,voice,g06,10.5194/hess-23-2439-2019,W,L,W,W,W,3,3,0,0,0,5,0,0,0,0,4,0,0,0,0
+H46,Research policy and publishing,2,voice,g06,10.12688/f1000research.20556.3,W,W,W,L,W,5,0,0,0,0,4.67,0,0,0,0,5,0,0,0,0
+H47,Land and solid Earth,1,voice,g06,10.5194/soil-5-303-2019,L,L,W,W,W,5,0,0,0,2,5,0,0,0,0,4.33,0,0,0,0
+H48,"Models, data and software",2,voice,g06,10.5194/gmd-12-1703-2019,L,L,W,W,W,4.33,0,2,0,0,5,0,0,0,0,4,0,0,0,0
+H49,Physics and language technology,1,open,g07,10.18653/v1/D16-1264,W,W,L,W,W,4,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H50,"Water, oceans and hazards",2,open,g07,10.5194/nhess-19-1281-2019,W,L,L,T,W,4,0,0,0,0,5,0,0,0,0,4.33,0,0,0,0
+H51,"Models, data and software",3,open,g07,10.5194/gmd-12-5213-2019,L,L,L,L,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H52,Research policy and publishing,4,open,g07,10.12688/f1000research.6005.2,L,L,L,T,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H53,Engineering and instruments,3,open,g07,10.5194/amt-12-327-2019,L,L,W,W,W,5,0,0,0,1,4.67,0,3,0,1,4.33,0,0,0,0
+H54,Land and solid Earth,1,open,g07,10.5194/soil-5-253-2019,L,L,L,L,W,5,0,0,0,0,4.67,0,0,0,0,4.67,0,0,0,0
+H55,"Education, behavior and communication",2,open,g07,10.12688/f1000research.15610.2,L,L,W,W,W,4,0,0,0,0,4,0,0,0,0,4,0,0,0,0
+H56,Climate and atmosphere,2,open,g07,10.5194/tc-13-2751-2019,W,L,W,W,W,4.33,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H57,Land and solid Earth,3,voice,g08,10.5194/se-10-1621-2019,W,L,W,W,W,4,0,0,0,1,5,0,0,0,1,4,0,0,0,1
+H58,Research policy and publishing,2,voice,g08,10.12688/f1000research.13030.2,W,L,L,L,W,3,3,0,0,0,5,0,0,0,0,4,0,0,0,3
+H59,Climate and atmosphere,2,voice,g08,10.5194/cp-15-1083-2019,W,W,W,W,W,3.67,1,0,0,0,4.33,0,0,0,0,5,0,0,0,0
+H60,"Models, data and software",2,voice,g08,10.12688/f1000research.5930.2,W,L,W,W,W,2.67,3,0,0,0,4,0,0,0,0,3.33,2,0,0,0
+H61,"Water, oceans and hazards",1,voice,g08,10.5194/nhess-19-2079-2019,L,L,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H62,Physics and language technology,1,voice,g08,10.22331/q-2019-02-25-125,W,L,W,W,W,4.67,0,0,0,0,5,0,0,0,0,4.67,0,0,0,0
+H63,"Education, behavior and communication",2,voice,g08,10.5194/gc-2-69-2019,W,L,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H64,Engineering and instruments,5,voice,g08,10.5194/amt-12-2113-2019,L,L,W,W,W,4,0,0,0,0,5,0,0,0,0,3.67,1,0,0,0
+H65,Engineering and instruments,2,open,g09,10.5194/gi-8-251-2019,W,T,W,W,W,3,3,0,0,0,5,0,0,0,0,5,0,0,0,0
+H66,"Water, oceans and hazards",3,open,g09,10.5194/nhess-19-221-2019,W,L,W,W,W,4.67,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H67,"Models, data and software",2,open,g09,10.5194/gmd-12-1869-2019,W,L,W,W,W,4.67,0,0,0,0,5,0,2,0,0,4.33,0,0,0,0
+H68,Land and solid Earth,2,open,g09,10.5194/esurf-7-829-2019,L,L,W,L,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H69,"Education, behavior and communication",1,open,g09,10.5194/gc-2-25-2019,L,W,L,W,W,4.67,0,0,0,0,5,0,2,0,0,4.33,0,0,0,0
+H70,Physics and language technology,1,open,g09,10.18653/v1/D17-1070,W,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H71,Research policy and publishing,2,open,g09,10.12688/f1000research.15479.2,W,L,W,W,W,4,0,0,0,1,5,0,2,0,0,4.67,0,0,0,0
+H72,Climate and atmosphere,3,open,g09,10.5194/esd-10-135-2019,W,L,T,W,W,4,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H73,"Models, data and software",2,voice,g10,10.12688/f1000research.3979.3,L,L,W,W,W,5,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H74,Research policy and publishing,1,voice,g10,10.12688/f1000research.13385.2,W,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H75,Engineering and instruments,4,voice,g10,10.5194/gi-8-113-2019,W,W,W,W,W,5,0,0,0,0,5,0,1,0,0,5,0,0,0,0
+H76,Physics and language technology,1,voice,g10,10.22331/q-2018-05-24-66,L,L,W,W,W,3.33,2,0,1,0,5,0,0,1,0,3.33,2,0,0,0
+H77,"Education, behavior and communication",2,voice,g10,10.5194/gc-2-117-2019,W,W,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H78,Land and solid Earth,2,voice,g10,10.5194/esurf-7-707-2019,W,W,W,W,T,4,0,0,0,3,5,0,0,0,3,5,0,0,0,3
+H79,"Water, oceans and hazards",3,voice,g10,10.5194/nhess-19-2887-2019,L,L,W,W,W,4.67,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H80,Climate and atmosphere,3,voice,g10,10.5194/esd-10-809-2019,W,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H81,"Education, behavior and communication",4,open,g11,10.5194/gc-2-101-2019,W,L,W,W,W,4,0,0,0,3,5,0,0,0,3,4,0,0,0,3
+H82,Climate and atmosphere,2,open,g11,10.5194/tc-13-879-2019,L,L,W,W,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H83,"Models, data and software",1,open,g11,10.5194/essd-11-1171-2019,W,W,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H84,Land and solid Earth,3,open,g11,10.5194/se-10-1469-2019,W,L,W,W,W,2.67,3,0,0,0,5,0,0,0,0,3,3,0,0,0
+H85,Engineering and instruments,2,open,g11,10.5194/wes-4-41-2019,W,L,W,W,W,5,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H86,"Water, oceans and hazards",1,open,g11,10.5194/hess-23-1951-2019,T,L,W,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H87,Physics and language technology,2,open,g11,10.18653/v1/D19-1002,L,L,W,W,W,3.33,2,0,0,0,5,0,0,0,0,3.33,2,0,0,0
+H88,Research policy and publishing,2,open,g11,10.12688/f1000research.15256.2,W,L,W,W,W,3.67,1,0,0,0,5,0,0,0,0,4,1,0,0,0
+H89,Engineering and instruments,1,voice,g12,10.5194/amt-12-5573-2019,W,L,L,W,W,3.67,1,0,0,0,5,0,0,0,1,3.67,1,0,0,0
+H90,Physics and language technology,1,voice,g12,10.22331/q-2019-07-09-161,W,L,L,W,W,4,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H91,Climate and atmosphere,3,voice,g12,10.5194/tc-13-2853-2019,W,L,W,W,W,4,0,2,0,0,5,0,0,0,0,4,0,0,0,0
+H92,Research policy and publishing,4,voice,g12,10.12688/f1000research.12496.3,L,L,W,W,W,5,0,0,0,0,5,0,0,0,0,4,0,0,0,0
+H93,"Water, oceans and hazards",2,voice,g12,10.5194/os-15-361-2019,W,W,L,W,W,4,0,0,0,0,5,0,0,0,0,5,0,0,0,0
+H94,Land and solid Earth,2,voice,g12,10.5194/esurf-7-247-2019,W,L,W,W,W,3.33,2,0,1,0,5,0,0,0,0,4.67,0,0,0,0
+H95,"Education, behavior and communication",2,voice,g12,10.5194/gc-2-125-2019,L,L,W,W,W,4,0,0,0,1,5,0,0,0,1,4,0,0,0,0
+H96,"Models, data and software",2,voice,g12,10.5194/gmd-12-3401-2019,L,L,T,W,W,4.33,0,0,0,0,5,0,0,0,0,4,0,0,0,0

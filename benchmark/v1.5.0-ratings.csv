@@ -1,0 +1,577 @@
+﻿case,panel,session,order,A,B,C,D,unaided_rank,unaided_fidelity_or_flags,previous_rank,previous_fidelity_or_flags,candidate_rank,candidate_fidelity_or_flags,published_rank,published_fidelity_or_flags
+H01,overall,a1g6,B>A=C,v1.5.0 candidate,v1.4.0,Unaided AI,,2.5,5,1.0,5,2.5,5,,
+H01,overall,a2g6,A>B>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,5,2.0,5,1.0,5,,
+H01,overall,a3g8,B=A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,1.5,5,1.5,5,3.0,4,,
+H01,flow,f1g8,B>A>D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,R
+H01,flow,f2g3,A>C>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,R
+H01,flow,f3g1,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,IR
+H02,overall,a1g3,B>C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,2.0,5,3.0,5,,
+H02,overall,a2g2,C>A=B,v1.4.0,v1.5.0 candidate,Unaided AI,,1.0,5,2.5,5,2.5,5,,
+H02,overall,a3g4,C>B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,5,2.0,5,3.0,5,,
+H02,flow,f1g4,C>A=D>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,1.0,-,2.5,-,2.5,-,4.0,-
+H02,flow,f2g5,C>A=B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,1.0,-,2.5,-,2.5,-,4.0,-
+H02,flow,f3g2,D>A=C>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,1.0,-,2.5,-,2.5,-,4.0,-
+H03,overall,a1g4,B>A>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,2.0,5,1.0,5,,
+H03,overall,a2g1,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H03,overall,a3g5,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H03,flow,f1g6,C=B>D>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,1.5,-,3.0,-,1.5,-,4.0,I
+H03,flow,f2g1,C=A>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,1.5,-,3.0,-,1.5,-,4.0,I
+H03,flow,f3g4,A=B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,1.5,-,3.0,-,1.5,-,4.0,-
+H04,overall,a1g5,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H04,overall,a2g5,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H04,overall,a3g1,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H04,flow,f1g5,D>A>B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,-
+H04,flow,f2g6,D>C>A>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,1.0,-,2.0,-,3.0,G,4.0,-
+H04,flow,f3g8,D>C>A>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,1.0,-,2.0,-,3.0,G,4.0,-
+H05,overall,a1g8,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H05,overall,a2g7,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H05,overall,a3g3,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H05,flow,f1g1,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H05,flow,f2g7,B>A>C>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H05,flow,f3g3,C>B>A>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.0,-,3.0,-,2.0,-,4.0,I
+H06,overall,a1g1,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H06,overall,a2g8,A=B>C,Unaided AI,v1.4.0,v1.5.0 candidate,,1.5,5,1.5,5,3.0,5,,
+H06,overall,a3g2,B=C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.5,5,1.5,5,3.0,5,,
+H06,flow,f1g3,D>B=C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,I
+H06,flow,f2g4,D>B=C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,I
+H06,flow,f3g7,B>D=C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,I
+H07,overall,a1g7,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,3,,
+H07,overall,a2g4,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,3,,
+H07,overall,a3g6,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,3,,
+H07,flow,f1g7,B>D>A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,3.0,G,2.0,G,1.0,-,4.0,RG
+H07,flow,f2g2,D>C>A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,R
+H07,flow,f3g5,D>A>C>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,IR
+H08,overall,a1g2,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,5,2.0,5,1.0,5,,
+H08,overall,a2g3,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,5,2.0,5,1.0,5,,
+H08,overall,a3g7,A>B>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,2.0,5,1.0,5,,
+H08,flow,f1g2,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,R,3.0,R,1.0,-,4.0,G
+H08,flow,f2g8,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,R,3.0,R,1.0,-,4.0,G
+H08,flow,f3g6,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,R,3.0,R,1.0,-,4.0,G
+H09,overall,a1g6,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H09,overall,a2g5,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H09,overall,a3g7,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H09,flow,f1g2,B>D=C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,I
+H09,flow,f2g7,A>B=C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.5,-,2.5,-,1.0,-,4.0,I
+H09,flow,f3g5,B>C>A>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,3.0,-,2.0,-,1.0,-,4.0,I
+H10,overall,a1g7,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H10,overall,a2g7,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H10,overall,a3g4,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H10,flow,f1g1,D=C>A>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,3.0,-,1.5,-,1.5,-,4.0,IR
+H10,flow,f2g8,C>A>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,-,1.0,-,2.0,-,4.0,IR
+H10,flow,f3g3,C=B>D>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,3.0,-,1.5,-,1.5,-,4.0,IR
+H11,overall,a1g5,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H11,overall,a2g4,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H11,overall,a3g2,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H11,flow,f1g3,C>A=B>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.5,-,2.5,-,1.0,-,4.0,IR
+H11,flow,f2g5,A>D=C>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,IR
+H11,flow,f3g7,D>B=C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,IR
+H12,overall,a1g2,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H12,overall,a2g6,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H12,overall,a3g6,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H12,flow,f1g7,D>C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,G
+H12,flow,f2g2,D>A>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,-
+H12,flow,f3g8,C>A>D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,-
+H13,overall,a1g4,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H13,overall,a2g8,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H13,overall,a3g3,A>B=C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.5,4,1.0,5,2.5,4,,
+H13,flow,f1g6,A>B=D>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,I
+H13,flow,f2g6,A>D>C>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H13,flow,f3g6,B>A=D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,I
+H14,overall,a1g3,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H14,overall,a2g2,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H14,overall,a3g5,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,3,1.0,5,2.0,4,,
+H14,flow,f1g5,B>C=D>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,-
+H14,flow,f2g4,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,G
+H14,flow,f3g1,A>C>B>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,3.0,-,2.0,-,1.0,-,4.0,-
+H15,overall,a1g1,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,4,3.0,4,,
+H15,overall,a2g1,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,4,1.0,4,3.0,4,,
+H15,overall,a3g1,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H15,flow,f1g8,A>B=D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.5,-,1.0,-,2.5,-,4.0,I
+H15,flow,f2g1,A>B=D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.5,-,1.0,-,2.5,-,4.0,I
+H15,flow,f3g2,C>D>B>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,3.0,-,1.0,-,2.0,-,4.0,I
+H16,overall,a1g8,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,4,2.0,4,,
+H16,overall,a2g3,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H16,overall,a3g8,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H16,flow,f1g4,D>B=C>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,-
+H16,flow,f2g3,D>B>C>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,-
+H16,flow,f3g4,B>A=C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,2.5,-,2.5,-,1.0,-,4.0,-
+H17,overall,a1g7,C>A=B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.5,4,1.0,5,2.5,4,,
+H17,overall,a2g1,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H17,overall,a3g4,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H17,flow,f1g5,A>D=B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,-
+H17,flow,f2g8,D>B>A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,-
+H17,flow,f3g7,A>D>B>C,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,4.0,G,2.0,G,1.0,-,3.0,-
+H18,overall,a1g1,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,5,,
+H18,overall,a2g3,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,3,1.0,5,2.0,5,,
+H18,overall,a3g2,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H18,flow,f1g8,B>D>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,G,2.0,-,1.0,-,4.0,I
+H18,flow,f2g4,B>C>D>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,3.0,G,2.0,-,1.0,-,4.0,IG
+H18,flow,f3g6,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H19,overall,a1g5,C>A>B,v1.4.0,v1.5.0 candidate,Unaided AI,,1.0,4,2.0,4,3.0,3,,
+H19,overall,a2g2,A>C>B,Unaided AI,v1.5.0 candidate,v1.4.0,,1.0,4,2.0,4,3.0,3,,
+H19,overall,a3g3,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,4,3.0,3,,
+H19,flow,f1g2,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,G
+H19,flow,f2g2,C>A>D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,-
+H19,flow,f3g1,D>B>A>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,RG
+H20,overall,a1g4,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H20,overall,a2g7,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H20,overall,a3g6,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H20,flow,f1g4,A>D>B>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,1.0,-,2.0,-,3.0,I,4.0,I
+H20,flow,f2g5,A>D>B>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,1.0,-,2.0,-,3.0,I,4.0,I
+H20,flow,f3g2,B>D>C>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,1.0,-,2.0,-,3.0,I,4.0,I
+H21,overall,a1g3,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H21,overall,a2g4,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H21,overall,a3g7,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H21,flow,f1g6,A=D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,-,1.5,-,1.5,-,4.0,R
+H21,flow,f2g3,A=D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,-,1.5,-,1.5,-,4.0,IR
+H21,flow,f3g8,A>D=B>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,2.5,-,1.0,-,2.5,-,4.0,I
+H22,overall,a1g6,B=C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.5,5,1.5,5,3.0,5,,
+H22,overall,a2g5,B=C>A,v1.4.0,Unaided AI,v1.5.0 candidate,,1.5,5,3.0,5,1.5,5,,
+H22,overall,a3g1,A=B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,5,1.5,5,1.5,5,,
+H22,flow,f1g1,D=B>A>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,3.0,-,1.5,-,1.5,-,4.0,-
+H22,flow,f2g1,A=B>C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,3.0,I,1.5,-,1.5,-,4.0,I
+H22,flow,f3g3,B>A=C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,1.0,-,2.5,-,2.5,-,4.0,-
+H23,overall,a1g8,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H23,overall,a2g8,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,1.0,5,3.0,3,,
+H23,overall,a3g8,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,3,,
+H23,flow,f1g7,D>C=B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,1.0,-,2.5,-,2.5,-,4.0,I
+H23,flow,f2g7,A>D=C>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,1.0,-,2.5,-,2.5,-,4.0,I
+H23,flow,f3g4,A>D=C>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,1.0,-,2.5,-,2.5,-,4.0,-
+H24,overall,a1g2,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H24,overall,a2g6,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H24,overall,a3g5,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H24,flow,f1g3,A>D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,G,2.0,-,1.0,-,4.0,I
+H24,flow,f2g6,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H24,flow,f3g5,B>D>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,G,2.0,-,1.0,-,4.0,IG
+H25,overall,a1g8,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H25,overall,a2g6,A=B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,1.5,5,1.5,5,3.0,3,,
+H25,overall,a3g1,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,1.0,5,3.0,3,,
+H25,flow,f1g4,C>A>D>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,-
+H25,flow,f2g3,D>C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.0,-,3.0,G,1.0,-,4.0,R
+H25,flow,f3g3,D>A=C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,-
+H26,overall,a1g4,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H26,overall,a2g8,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H26,overall,a3g6,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,3,1.0,5,2.0,4,,
+H26,flow,f1g1,B>A=D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,IR
+H26,flow,f2g1,B>A=D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,IR
+H26,flow,f3g4,A>D=B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,R
+H27,overall,a1g6,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,3,,
+H27,overall,a2g3,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H27,overall,a3g5,C>A>B,v1.4.0,v1.5.0 candidate,Unaided AI,,1.0,5,2.0,4,3.0,3,,
+H27,flow,f1g8,B=A>C>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,1.5,-,1.5,-,3.0,-,4.0,IR
+H27,flow,f2g4,B>C>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,1.0,-,3.0,-,2.0,-,4.0,IR
+H27,flow,f3g2,C>A>B>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.0,-,2.0,-,3.0,-,4.0,IR
+H28,overall,a1g5,A>C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H28,overall,a2g5,A>C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H28,overall,a3g7,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,2.0,5,1.0,5,,
+H28,flow,f1g6,D>A=C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,IR
+H28,flow,f2g5,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,IR
+H28,flow,f3g5,C>A=B>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.5,-,2.5,-,1.0,-,4.0,IR
+H29,overall,a1g3,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,5,1.0,5,2.0,5,,
+H29,overall,a2g4,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,5,2.0,5,1.0,5,,
+H29,overall,a3g8,B=C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,5,1.5,5,1.5,5,,
+H29,flow,f1g2,B>A>D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,IG
+H29,flow,f2g8,D>A>B>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,G
+H29,flow,f3g1,A>B>D>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,IG
+H30,overall,a1g7,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H30,overall,a2g1,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,2.0,5,1.0,5,,
+H30,overall,a3g4,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,2.0,5,1.0,5,,
+H30,flow,f1g5,A>D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,G
+H30,flow,f2g6,B=A>C>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,3.0,-,1.5,-,1.5,-,4.0,G
+H30,flow,f3g7,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,G
+H31,overall,a1g2,B>C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,2.0,4,3.0,4,,
+H31,overall,a2g2,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H31,overall,a3g3,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H31,flow,f1g7,C>A>B>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,3.0,I,2.0,-,1.0,-,4.0,I
+H31,flow,f2g2,A>B>D>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,3.0,I,2.0,-,1.0,-,4.0,I
+H31,flow,f3g8,D>B>A>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,3.0,I,2.0,-,1.0,-,4.0,I
+H32,overall,a1g1,B>C=A,Unaided AI,v1.4.0,v1.5.0 candidate,,2.5,4,1.0,4,2.5,4,,
+H32,overall,a2g7,C>A=B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.5,4,1.0,5,2.5,4,,
+H32,overall,a3g2,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,5,,
+H32,flow,f1g3,C>B=D>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,G
+H32,flow,f2g7,A>B>D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,3.0,-,1.0,-,2.0,-,4.0,I
+H32,flow,f3g6,B>C>A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,3.0,G,1.0,-,2.0,G,4.0,I
+H33,overall,a1g5,A>C>B,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,3.0,5,1.0,5,,
+H33,overall,a2g6,B>A>C,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,5,3.0,5,1.0,5,,
+H33,overall,a3g3,C=A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,5,1.5,5,1.5,5,,
+H33,flow,f1g2,C>B>A>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,3.0,-,1.0,-,2.0,-,4.0,I
+H33,flow,f2g4,A>C>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,-
+H33,flow,f3g5,A>C>B>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,3.0,-,1.0,-,2.0,-,4.0,I
+H34,overall,a1g4,C>A>B,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,3.0,5,1.0,4,,
+H34,overall,a2g2,B=C>A,v1.4.0,v1.5.0 candidate,Unaided AI,,1.5,5,3.0,4,1.5,5,,
+H34,overall,a3g4,A>C>B,Unaided AI,v1.4.0,v1.5.0 candidate,,1.0,5,3.0,4,2.0,5,,
+H34,flow,f1g5,C>D>A>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,I
+H34,flow,f2g3,B>A>C>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H34,flow,f3g6,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,I
+H35,overall,a1g3,C>A>B,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H35,overall,a2g7,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H35,overall,a3g6,C>A>B,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H35,flow,f1g3,B>A>D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,-
+H35,flow,f2g1,D>C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,-
+H35,flow,f3g3,B>A>D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,-
+H36,overall,a1g2,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H36,overall,a2g5,B>C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,2.0,5,3.0,4,,
+H36,overall,a3g1,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H36,flow,f1g8,B>D>C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,R
+H36,flow,f2g5,C>B>D>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,R
+H36,flow,f3g8,B>C>D>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,1.0,-,3.0,-,2.0,-,4.0,R
+H37,overall,a1g1,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,5,1.0,5,2.0,5,,
+H37,overall,a2g3,B>A>C,v1.4.0,Unaided AI,v1.5.0 candidate,,1.0,5,2.0,5,3.0,5,,
+H37,overall,a3g5,A>B>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,5,2.0,5,1.0,5,,
+H37,flow,f1g7,C>A>D>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,-
+H37,flow,f2g8,C>B>A>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,3.0,G,1.0,-,2.0,-,4.0,G
+H37,flow,f3g7,D>A>B>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,G
+H38,overall,a1g6,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H38,overall,a2g8,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H38,overall,a3g8,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H38,flow,f1g1,C=D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,1.5,-,3.0,-,1.5,-,4.0,I
+H38,flow,f2g2,A>B>D>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,I
+H38,flow,f3g2,B>D>A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H39,overall,a1g7,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,5,1.0,5,3.0,5,,
+H39,overall,a2g4,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H39,overall,a3g7,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H39,flow,f1g4,A>C>B>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,3.0,R,2.0,-,1.0,-,4.0,IR
+H39,flow,f2g6,B>A=D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,IR
+H39,flow,f3g1,C>A=B>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.5,-,2.5,-,1.0,-,4.0,R
+H40,overall,a1g8,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,5,1.0,5,2.0,4,,
+H40,overall,a2g1,B>C>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,5,2.0,5,1.0,5,,
+H40,overall,a3g2,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H40,flow,f1g6,C=B>D>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,1.5,-,3.0,-,1.5,-,4.0,G
+H40,flow,f2g7,D>B=A>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,G
+H40,flow,f3g4,D>B>C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,G
+H41,overall,a1g7,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H41,overall,a2g3,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H41,overall,a3g7,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H41,flow,f1g3,C>A>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,1.0,-,3.0,-,2.0,-,4.0,R
+H41,flow,f2g3,B=A>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,1.5,-,3.0,-,1.5,-,4.0,RG
+H41,flow,f3g2,D=A>B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,1.5,-,3.0,-,1.5,-,4.0,RG
+H42,overall,a1g1,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H42,overall,a2g5,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H42,overall,a3g5,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H42,flow,f1g4,B=D>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,-,1.5,-,1.5,-,4.0,-
+H42,flow,f2g2,D>C>B>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,-
+H42,flow,f3g6,D=A>C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,3.0,-,1.5,-,1.5,-,4.0,-
+H43,overall,a1g5,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H43,overall,a2g1,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H43,overall,a3g2,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H43,flow,f1g6,B>A=C>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,2.5,-,2.5,-,1.0,-,4.0,-
+H43,flow,f2g8,D>C=B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,-
+H43,flow,f3g1,C>A=B>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.0,-,2.5,-,2.5,-,4.0,-
+H44,overall,a1g3,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H44,overall,a2g8,B>C>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H44,overall,a3g1,A=C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.5,5,1.5,5,,
+H44,flow,f1g8,C>A>B>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,-
+H44,flow,f2g6,B>D>C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H44,flow,f3g8,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H45,overall,a1g8,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,3,1.0,5,2.0,4,,
+H45,overall,a2g4,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,3,1.0,5,2.0,4,,
+H45,overall,a3g4,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,3,1.0,5,2.0,4,,
+H45,flow,f1g2,D>B>A>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,IR
+H45,flow,f2g5,D>C>A>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,R
+H45,flow,f3g4,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,R
+H46,overall,a1g4,C>A>B,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H46,overall,a2g6,C>B>A,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,3.0,4,1.0,5,,
+H46,overall,a3g8,B>C>A,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,3.0,5,1.0,5,,
+H46,flow,f1g1,A>B=D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.5,-,1.0,-,2.5,-,4.0,-
+H46,flow,f2g7,D>B>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,-
+H46,flow,f3g3,D>C>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,-
+H47,overall,a1g6,B>A>C,v1.4.0,Unaided AI,v1.5.0 candidate,,1.0,5,2.0,5,3.0,4,,
+H47,overall,a2g2,C>B=A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,5,2.5,5,2.5,5,,
+H47,overall,a3g3,B=C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.5,5,1.5,5,3.0,4,,
+H47,flow,f1g7,B>D>A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,3.0,G,2.0,-,1.0,-,4.0,R
+H47,flow,f2g1,C>A>D>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,3.0,G,2.0,-,1.0,-,4.0,R
+H47,flow,f3g7,B>A>D>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,G
+H48,overall,a1g2,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H48,overall,a2g7,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H48,overall,a3g6,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H48,flow,f1g5,C>B>A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,3.0,-,2.0,-,1.0,-,4.0,I
+H48,flow,f2g4,D=A>C>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,3.0,I,1.5,-,1.5,-,4.0,I
+H48,flow,f3g5,B>D>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,I,2.0,-,1.0,-,4.0,IG
+H49,overall,a1g6,B>A>C,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,3.0,5,1.0,5,,
+H49,overall,a2g6,A=B>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.5,5,1.5,5,,
+H49,overall,a3g3,C=B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.5,5,1.5,5,,
+H49,flow,f1g7,C>D>A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,-
+H49,flow,f2g4,A>D>B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,-
+H49,flow,f3g7,C>A>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,1.0,-,3.0,-,2.0,-,4.0,-
+H50,overall,a1g4,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H50,overall,a2g1,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H50,overall,a3g5,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H50,flow,f1g3,D>C=A>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,1.0,-,2.5,-,2.5,-,4.0,I
+H50,flow,f2g7,C>D>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,I
+H50,flow,f3g3,D>B>A>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.0,-,2.0,-,3.0,-,4.0,I
+H51,overall,a1g7,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H51,overall,a2g8,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H51,overall,a3g4,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H51,flow,f1g8,D=C>A>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,1.5,-,1.5,-,3.0,-,4.0,I
+H51,flow,f2g8,B=C>A>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,1.5,-,1.5,-,3.0,-,4.0,I
+H51,flow,f3g6,B>A=D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,I
+H52,overall,a1g5,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H52,overall,a2g7,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H52,overall,a3g1,B>A=C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.5,4,1.0,5,2.5,4,,
+H52,flow,f1g2,D>C=A>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,2.5,-,1.0,-,2.5,-,4.0,IR
+H52,flow,f2g3,D=B>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,1.5,-,3.0,-,1.5,-,4.0,IR
+H52,flow,f3g2,C>B=A>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.0,-,2.5,-,2.5,-,4.0,I
+H53,overall,a1g1,A>C>B,Unaided AI,v1.5.0 candidate,v1.4.0,,1.0,5,2.0,5,3.0,4,,
+H53,overall,a2g3,C>A>B,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,5,3.0,5,2.0,5,,
+H53,overall,a3g2,B>C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,2.0,4,3.0,4,,
+H53,flow,f1g4,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,G,3.0,IG,1.0,-,4.0,IG
+H53,flow,f2g5,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,I,1.0,-,4.0,I
+H53,flow,f3g4,C>A>B>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.0,-,3.0,I,1.0,-,4.0,I
+H54,overall,a1g8,B=A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,1.5,5,1.5,5,3.0,5,,
+H54,overall,a2g2,A>B>C,Unaided AI,v1.4.0,v1.5.0 candidate,,1.0,5,2.0,4,3.0,4,,
+H54,overall,a3g7,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,5,1.0,5,2.0,5,,
+H54,flow,f1g1,C>A=D>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,1.0,-,2.5,-,2.5,-,4.0,IG
+H54,flow,f2g2,C>D>B>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,3.0,-,1.0,-,2.0,-,4.0,IG
+H54,flow,f3g1,D>C>A>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,1.0,-,2.0,-,3.0,-,4.0,IG
+H55,overall,a1g2,C>B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,4,2.0,4,3.0,4,,
+H55,overall,a2g4,C=B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.5,4,1.5,4,3.0,4,,
+H55,overall,a3g8,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,4,1.0,4,3.0,4,,
+H55,flow,f1g6,C>D>A>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H55,flow,f2g6,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,-
+H55,flow,f3g8,B>A>C>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,-
+H56,overall,a1g3,A>C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H56,overall,a2g5,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H56,overall,a3g6,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H56,flow,f1g5,B>D=C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,RG
+H56,flow,f2g1,C>A>D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,RG
+H56,flow,f3g5,D>A=B>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,RG
+H57,overall,a1g5,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H57,overall,a2g8,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H57,overall,a3g1,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H57,flow,f1g6,C>A>B>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,R
+H57,flow,f2g6,D>A=B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,2.5,G,2.5,G,1.0,G,4.0,RG
+H57,flow,f3g3,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,R
+H58,overall,a1g2,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,4,,
+H58,overall,a2g4,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,4,,
+H58,overall,a3g4,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,3,1.0,5,2.0,4,,
+H58,flow,f1g8,B>D>C>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,1.0,-,2.0,-,3.0,G,4.0,-
+H58,flow,f2g7,D>B>A>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.0,-,2.0,-,3.0,G,4.0,-
+H58,flow,f3g5,A>D>C>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,1.0,-,3.0,-,2.0,G,4.0,-
+H59,overall,a1g1,A>C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,2.0,4,1.0,5,,
+H59,overall,a2g6,C=A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,3,1.5,5,1.5,5,,
+H59,overall,a3g6,C>B>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,2.0,4,1.0,5,,
+H59,flow,f1g2,A>D>C>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H59,flow,f2g5,A>C=D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,G
+H59,flow,f3g8,A>C>B>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,3.0,-,2.0,-,1.0,-,4.0,-
+H60,overall,a1g7,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,3,1.0,4,2.0,4,,
+H60,overall,a2g7,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,3,1.0,4,2.0,3,,
+H60,overall,a3g3,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,2,1.0,4,2.0,3,,
+H60,flow,f1g5,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H60,flow,f2g8,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H60,flow,f3g4,D>C>A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,-
+H61,overall,a1g4,B=C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.5,5,1.5,5,3.0,5,,
+H61,overall,a2g1,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,5,1.0,5,2.0,5,,
+H61,overall,a3g7,B>A>C,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,3.0,5,2.0,5,,
+H61,flow,f1g4,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,R
+H61,flow,f2g3,C>A>D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,R
+H61,flow,f3g6,B>D>C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,R
+H62,overall,a1g6,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H62,overall,a2g5,A=B>C,Unaided AI,v1.5.0 candidate,v1.4.0,,1.5,5,3.0,5,1.5,5,,
+H62,overall,a3g5,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,5,1.0,5,2.0,4,,
+H62,flow,f1g7,A>B=C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.5,-,2.5,-,1.0,-,4.0,-
+H62,flow,f2g4,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H62,flow,f3g1,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H63,overall,a1g8,A=B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,5,1.5,5,1.5,5,,
+H63,overall,a2g3,A=B>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,5,1.5,5,1.5,5,,
+H63,overall,a3g8,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,5,1.0,5,2.0,5,,
+H63,flow,f1g1,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,-
+H63,flow,f2g2,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,-
+H63,flow,f3g7,D>C>A>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,G
+H64,overall,a1g3,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H64,overall,a2g2,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H64,overall,a3g2,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H64,flow,f1g3,B=D>C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,1.5,-,3.0,-,1.5,-,4.0,I
+H64,flow,f2g1,C>A>D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,I
+H64,flow,f3g2,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H65,overall,a1g3,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,5,,
+H65,overall,a2g6,B>C>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,3,2.0,5,1.0,5,,
+H65,overall,a3g6,B=A>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.5,5,1.5,5,,
+H65,flow,f1g7,B>C>A>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,3.0,-,2.0,-,1.0,-,4.0,G
+H65,flow,f2g3,C>D=A>B,v1.4.0,Published text,v1.5.0 candidate,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,G
+H65,flow,f3g2,D>C=B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,G
+H66,overall,a1g5,C>A=B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.5,5,1.0,5,2.5,5,,
+H66,overall,a2g3,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H66,overall,a3g3,C>B=A,Unaided AI,v1.5.0 candidate,v1.4.0,,2.5,5,1.0,5,2.5,5,,
+H66,flow,f1g3,D=C>A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,1.5,-,3.0,-,1.5,-,4.0,G
+H66,flow,f2g1,D>B>C>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,G
+H66,flow,f3g3,C=D>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,1.5,-,3.0,-,1.5,-,4.0,-
+H67,overall,a1g6,C=B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.5,5,1.5,5,3.0,4,,
+H67,overall,a2g7,C>A=B,v1.4.0,Unaided AI,v1.5.0 candidate,,2.5,5,2.5,5,1.0,5,,
+H67,overall,a3g8,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H67,flow,f1g1,A>C>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,2.0,-,3.0,I,1.0,-,4.0,I
+H67,flow,f2g7,D>C=A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,I
+H67,flow,f3g7,A>C>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,2.0,-,3.0,I,1.0,-,4.0,I
+H68,overall,a1g1,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H68,overall,a2g2,C>A=B,v1.5.0 candidate,Unaided AI,v1.4.0,,2.5,4,1.0,5,2.5,4,,
+H68,overall,a3g7,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H68,flow,f1g5,D>A>C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,I
+H68,flow,f2g6,D>B>A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,I
+H68,flow,f3g5,D>A>C>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,I
+H69,overall,a1g8,C>B>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,2.0,5,1.0,4,,
+H69,overall,a2g4,B>C>A,v1.4.0,Unaided AI,v1.5.0 candidate,,1.0,5,3.0,5,2.0,5,,
+H69,overall,a3g5,C>B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,5,2.0,5,3.0,4,,
+H69,flow,f1g6,B>D>A>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,I
+H69,flow,f2g5,C>B>A>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.0,-,3.0,I,2.0,-,4.0,I
+H69,flow,f3g1,A>D>C>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,1.0,-,3.0,I,2.0,-,4.0,I
+H70,overall,a1g4,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H70,overall,a2g1,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H70,overall,a3g1,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H70,flow,f1g4,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,IR
+H70,flow,f2g8,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,R
+H70,flow,f3g6,A>B>D>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,R
+H71,overall,a1g2,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H71,overall,a2g8,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H71,overall,a3g2,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H71,flow,f1g8,A>C>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,-,2.0,I,1.0,-,4.0,I
+H71,flow,f2g4,B>A>C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,3.0,G,2.0,-,1.0,-,4.0,I
+H71,flow,f3g8,A>D>C>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,3.0,-,2.0,I,1.0,-,4.0,I
+H72,overall,a1g7,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H72,overall,a2g5,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,5,,
+H72,overall,a3g4,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H72,flow,f1g2,C>D>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,I
+H72,flow,f2g2,B>A=C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,2.5,-,2.5,-,1.0,-,4.0,I
+H72,flow,f3g4,D=C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,1.5,-,3.0,-,1.5,-,4.0,I
+H73,overall,a1g2,A=B>C,Unaided AI,v1.4.0,v1.5.0 candidate,,1.5,5,1.5,5,3.0,4,,
+H73,overall,a2g3,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H73,overall,a3g8,C=A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,1.5,5,1.5,5,3.0,4,,
+H73,flow,f1g6,B>A=C>D,Unaided AI,v1.5.0 candidate,v1.4.0,Published text,2.5,-,2.5,-,1.0,-,4.0,-
+H73,flow,f2g5,D>C=B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,I
+H73,flow,f3g5,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,I
+H74,overall,a1g4,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H74,overall,a2g6,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H74,overall,a3g4,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H74,flow,f1g8,C=A>B>D,v1.5.0 candidate,v1.4.0,Unaided AI,Published text,1.5,-,3.0,-,1.5,-,4.0,I
+H74,flow,f2g3,C=B>D>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,1.5,-,3.0,-,1.5,-,4.0,I
+H74,flow,f3g6,D>A>C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,I
+H75,overall,a1g5,B>C>A,v1.4.0,Unaided AI,v1.5.0 candidate,,1.0,5,3.0,5,2.0,5,,
+H75,overall,a2g7,C>B>A,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H75,overall,a3g1,C>A>B,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H75,flow,f1g3,A>D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,R
+H75,flow,f2g2,B>C>D>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,R
+H75,flow,f3g8,D>B=C>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,I,1.0,-,4.0,R
+H76,overall,a1g6,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H76,overall,a2g1,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,3,1.0,5,3.0,3,,
+H76,overall,a3g7,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,3,1.0,5,3.0,3,,
+H76,flow,f1g4,A>C>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,-,2.0,-,1.0,-,4.0,-
+H76,flow,f2g1,C>D>B>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,3.0,-,1.0,-,2.0,-,4.0,-
+H76,flow,f3g3,A>C>B>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,3.0,R,2.0,R,1.0,-,4.0,R
+H77,overall,a1g1,A>B=C,v1.5.0 candidate,v1.4.0,Unaided AI,,2.5,5,2.5,5,1.0,5,,
+H77,overall,a2g8,A=B=C,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,5,2.0,5,2.0,5,,
+H77,overall,a3g2,A=B=C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,5,2.0,5,2.0,5,,
+H77,flow,f1g7,A>C=D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,2.5,-,2.5,-,1.0,-,4.0,I
+H77,flow,f2g8,B>D=A>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,I
+H77,flow,f3g7,C>B>A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,3.0,-,2.0,-,1.0,-,4.0,I
+H78,overall,a1g8,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H78,overall,a2g2,C>A>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,2.0,5,1.0,5,,
+H78,overall,a3g6,B>A>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,2.0,5,1.0,5,,
+H78,flow,f1g2,C>D>B>A,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,4.0,G,3.0,G,2.0,G,1.0,-
+H78,flow,f2g4,A=D>B>C,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,4.0,G,3.0,G,1.5,G,1.5,-
+H78,flow,f3g4,A>D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,G,2.0,G,1.0,G,4.0,-
+H79,overall,a1g7,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,5,1.0,5,3.0,4,,
+H79,overall,a2g5,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,1.0,5,3.0,4,,
+H79,overall,a3g5,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H79,flow,f1g1,A>C=D>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,I
+H79,flow,f2g6,D>A>C>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,I
+H79,flow,f3g2,A>D>C>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,I
+H80,overall,a1g3,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H80,overall,a2g4,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H80,overall,a3g3,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H80,flow,f1g5,D>C>A>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,I
+H80,flow,f2g7,C>B>A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,3.0,-,2.0,-,1.0,-,4.0,-
+H80,flow,f3g1,D>B>C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,3.0,-,1.0,-,2.0,-,4.0,I
+H81,overall,a1g3,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H81,overall,a2g5,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H81,overall,a3g1,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H81,flow,f1g1,B>D>C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,2.0,G,3.0,G,1.0,G,4.0,IG
+H81,flow,f2g2,C>B=A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.5,G,2.5,G,1.0,G,4.0,G
+H81,flow,f3g4,C>A=D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.5,G,2.5,G,1.0,G,4.0,G
+H82,overall,a1g4,B>C>A,v1.5.0 candidate,Unaided AI,v1.4.0,,1.0,5,2.0,5,3.0,4,,
+H82,overall,a2g1,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H82,overall,a3g3,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H82,flow,f1g8,D>B>A>C,v1.4.0,Unaided AI,Published text,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,G
+H82,flow,f2g1,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,G
+H82,flow,f3g1,D=C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,1.5,-,3.0,-,1.5,-,4.0,G
+H83,overall,a1g7,C>B>A,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H83,overall,a2g3,B>A=C,Unaided AI,v1.5.0 candidate,v1.4.0,,2.5,5,2.5,5,1.0,5,,
+H83,overall,a3g7,C>B>A,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,5,3.0,5,1.0,5,,
+H83,flow,f1g6,D>C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,I
+H83,flow,f2g3,D>A=B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,I
+H83,flow,f3g5,A>D>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,I
+H84,overall,a1g6,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,2,1.0,5,2.0,3,,
+H84,overall,a2g2,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,3,1.0,5,2.0,3,,
+H84,overall,a3g5,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,3,1.0,5,2.0,3,,
+H84,flow,f1g2,C>A=D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,G
+H84,flow,f2g6,C>A=B>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.5,-,2.5,-,1.0,-,4.0,G
+H84,flow,f3g6,D>C=B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,G
+H85,overall,a1g5,A=B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,5,1.5,5,1.5,5,,
+H85,overall,a2g4,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,5,1.0,5,2.0,5,,
+H85,overall,a3g8,C=A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,1.5,5,1.5,5,3.0,5,,
+H85,flow,f1g3,B>A>C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,3.0,-,2.0,-,1.0,-,4.0,-
+H85,flow,f2g7,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,-
+H85,flow,f3g2,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,-
+H86,overall,a1g2,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H86,overall,a2g8,B>A=C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.5,4,1.0,5,2.5,4,,
+H86,overall,a3g4,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H86,flow,f1g5,C>B=A>D,Unaided AI,v1.4.0,v1.5.0 candidate,Published text,2.5,-,2.5,-,1.0,-,4.0,G
+H86,flow,f2g8,D>A=C>B,v1.4.0,Published text,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,G
+H86,flow,f3g7,B>D>A>C,v1.4.0,v1.5.0 candidate,Published text,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,G
+H87,overall,a1g8,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,3,1.0,5,3.0,3,,
+H87,overall,a2g7,A>C>B,v1.4.0,v1.5.0 candidate,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H87,overall,a3g2,C>A>B,Unaided AI,v1.5.0 candidate,v1.4.0,,2.0,3,1.0,5,3.0,3,,
+H87,flow,f1g7,D>C>B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.0,-,3.0,-,1.0,-,4.0,-
+H87,flow,f2g5,C>B>A>D,v1.4.0,Unaided AI,v1.5.0 candidate,Published text,2.0,-,3.0,-,1.0,-,4.0,G
+H87,flow,f3g8,C>D>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,2.0,-,3.0,-,1.0,-,4.0,-
+H88,overall,a1g1,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,3,,
+H88,overall,a2g6,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,3,1.0,5,2.0,4,,
+H88,overall,a3g6,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,5,,
+H88,flow,f1g4,B>A>D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,I
+H88,flow,f2g4,B>A>D>C,Unaided AI,v1.5.0 candidate,Published text,v1.4.0,2.0,-,3.0,-,1.0,-,4.0,I
+H88,flow,f3g3,C>A=D>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,I
+H89,overall,a1g3,B>A>C,v1.5.0 candidate,v1.4.0,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H89,overall,a2g4,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,4,1.0,5,3.0,4,,
+H89,overall,a3g2,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,3,,
+H89,flow,f1g4,A>D>B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,I
+H89,flow,f2g4,D=A>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.5,-,3.0,G,1.5,-,4.0,I
+H89,flow,f3g5,D>A>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,I
+H90,overall,a1g1,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.0,5,2.0,4,,
+H90,overall,a2g2,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H90,overall,a3g3,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H90,flow,f1g2,D>C>B>A,Published text,v1.4.0,v1.5.0 candidate,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,G
+H90,flow,f2g8,C>A=D>B,v1.5.0 candidate,Published text,Unaided AI,v1.4.0,1.0,-,2.5,-,2.5,-,4.0,G
+H90,flow,f3g8,B>C>A>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,2.0,-,3.0,-,1.0,-,4.0,G
+H91,overall,a1g2,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H91,overall,a2g1,A>C>B,v1.4.0,Unaided AI,v1.5.0 candidate,,3.0,4,1.0,5,2.0,4,,
+H91,overall,a3g5,C>A>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H91,flow,f1g8,D>C>A>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,IRG
+H91,flow,f2g3,B>A>C>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,3.0,I,2.0,-,1.0,-,4.0,IRG
+H91,flow,f3g1,C>D>A>B,Unaided AI,Published text,v1.5.0 candidate,v1.4.0,3.0,I,2.0,-,1.0,-,4.0,IG
+H92,overall,a1g8,C>A>B,v1.4.0,v1.5.0 candidate,Unaided AI,,1.0,5,2.0,5,3.0,4,,
+H92,overall,a2g7,A=B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,1.5,5,1.5,5,3.0,4,,
+H92,overall,a3g1,C>B>A,v1.5.0 candidate,Unaided AI,v1.4.0,,2.0,5,1.0,5,3.0,4,,
+H92,flow,f1g3,D>C>A>B,Unaided AI,Published text,v1.4.0,v1.5.0 candidate,3.0,-,2.0,-,1.0,-,4.0,I
+H92,flow,f2g6,D>C=B>A,Published text,v1.4.0,Unaided AI,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,IG
+H92,flow,f3g7,C>D>B>A,Published text,Unaided AI,v1.5.0 candidate,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H93,overall,a1g4,B=A>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,4,1.5,5,1.5,5,,
+H93,overall,a2g3,B>C>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H93,overall,a3g6,A>C>B,v1.5.0 candidate,Unaided AI,v1.4.0,,3.0,4,2.0,5,1.0,5,,
+H93,flow,f1g6,D>A>C>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,G
+H93,flow,f2g5,A>D>B>C,Unaided AI,v1.4.0,Published text,v1.5.0 candidate,1.0,-,3.0,-,2.0,-,4.0,IG
+H93,flow,f3g4,D>B>C>A,Published text,v1.5.0 candidate,v1.4.0,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,G
+H94,overall,a1g6,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,4,1.0,5,2.0,5,,
+H94,overall,a2g8,B>C>A,Unaided AI,v1.4.0,v1.5.0 candidate,,3.0,3,1.0,5,2.0,5,,
+H94,overall,a3g4,A>B>C,v1.4.0,v1.5.0 candidate,Unaided AI,,3.0,3,1.0,5,2.0,4,,
+H94,flow,f1g7,A>D>B>C,v1.5.0 candidate,Unaided AI,Published text,v1.4.0,3.0,-,2.0,-,1.0,-,4.0,I
+H94,flow,f2g7,A>C>D>B,v1.5.0 candidate,Published text,v1.4.0,Unaided AI,3.0,R,2.0,-,1.0,-,4.0,I
+H94,flow,f3g6,A>C>B>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,3.0,-,2.0,-,1.0,-,4.0,I
+H95,overall,a1g7,A>B>C,v1.4.0,Unaided AI,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H95,overall,a2g6,C>B>A,Unaided AI,v1.5.0 candidate,v1.4.0,,3.0,4,1.0,5,2.0,4,,
+H95,overall,a3g7,B>C>A,v1.5.0 candidate,v1.4.0,Unaided AI,,2.0,4,1.0,5,3.0,4,,
+H95,flow,f1g5,B>D=C>A,Published text,v1.5.0 candidate,Unaided AI,v1.4.0,2.5,-,2.5,-,1.0,-,4.0,-
+H95,flow,f2g1,A>D>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,2.0,G,3.0,G,1.0,-,4.0,G
+H95,flow,f3g3,D>C=B>A,Published text,Unaided AI,v1.4.0,v1.5.0 candidate,2.5,-,2.5,-,1.0,-,4.0,-
+H96,overall,a1g5,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H96,overall,a2g5,B>A>C,Unaided AI,v1.4.0,v1.5.0 candidate,,2.0,4,1.0,5,3.0,4,,
+H96,overall,a3g8,C>B>A,v1.5.0 candidate,v1.4.0,Unaided AI,,1.0,5,2.0,5,3.0,4,,
+H96,flow,f1g1,A>B>C>D,v1.5.0 candidate,Unaided AI,v1.4.0,Published text,2.0,-,3.0,-,1.0,-,4.0,I
+H96,flow,f2g2,C=B>A>D,v1.4.0,v1.5.0 candidate,Unaided AI,Published text,1.5,-,3.0,-,1.5,-,4.0,I
+H96,flow,f3g2,D>A>B>C,v1.5.0 candidate,v1.4.0,Published text,Unaided AI,1.0,-,3.0,-,2.0,-,4.0,I
