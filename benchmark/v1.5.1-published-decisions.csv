@@ -1,0 +1,49 @@
+case,subject,paragraphs,prompt,batch,doi,overall_v1.5.1_vs_Unaided AI,flow_v1.5.1_vs_Unaided AI,Unaided AI_fidelity,Unaided AI_material,Unaided AI_I,Unaided AI_R,Unaided AI_G,v1.5.1_fidelity,v1.5.1_material,v1.5.1_I,v1.5.1_R,v1.5.1_G
+P01,Archaeology,3,open,g01,10.1371/journal.pone.0163565,W,L,5,0,0,0,1,5,0,0,0,1
+P02,Transportation and urban studies,2,open,g01,10.1371/journal.pone.0124800,W,L,4,0,0,0,0,5,0,0,0,0
+P03,Education,2,open,g01,10.1371/journal.pone.0148405,W,W,4,0,0,0,0,5,0,0,0,0
+P04,Decision-making and cooperation,3,open,g01,10.1371/journal.pone.0146002,W,W,4,0,0,0,2,5,0,0,0,2
+P05,Transportation and urban studies,3,voice,g02,10.1098/rsos.150046,W,W,4.667,0,0,0,0,5,0,0,0,0
+P06,Economics and trade,2,voice,g02,10.1371/journal.pone.0127806,L,L,5,0,0,0,0,5,0,0,0,0
+P07,Computer science and software,2,voice,g02,10.7717/peerj-cs.161,W,L,4,0,0,0,1,5,0,0,0,1
+P08,Education,3,voice,g02,10.3389/fpsyg.2015.00126,W,W,3.333,2,2,0,0,5,0,0,0,0
+P09,Economics and trade,2,open,g03,10.1371/journal.pone.0128692,T,W,4.667,0,0,0,0,5,0,0,0,0
+P10,Language and reading,3,open,g03,10.3389/fpsyg.2015.01843,W,W,4.333,0,0,0,0,5,0,0,0,0
+P11,Archaeology,2,open,g03,10.1371/journal.pone.0160516,W,W,5,0,3,0,0,5,0,0,0,0
+P12,Education,2,open,g03,10.3389/fpsyg.2016.00191,W,W,5,0,0,0,3,5,0,0,0,3
+P13,Decision-making and cooperation,2,voice,g04,10.1371/journal.pone.0105024,L,L,5,0,0,0,3,5,0,0,0,3
+P14,Transportation and urban studies,2,voice,g04,10.1371/journal.pone.0089589,W,L,4,0,0,0,0,5,0,0,0,0
+P15,Language and reading,2,voice,g04,10.1371/journal.pone.0141181,W,W,5,0,0,0,0,5,0,0,0,0
+P16,Education,3,voice,g04,10.1371/journal.pone.0130570,W,W,4.333,0,0,0,0,5,0,0,0,0
+P17,Transportation and urban studies,2,open,g05,10.1371/journal.pone.0149222,W,L,3,3,0,0,0,5,0,0,0,0
+P18,Thermal and mechanical sciences,2,open,g05,10.1038/s41598-017-14013-8,W,L,4.333,0,0,0,0,5,0,0,0,3
+P19,Decision-making and cooperation,3,open,g05,10.1371/journal.pone.0099039,W,L,4,0,0,0,1,5,0,0,0,1
+P20,Economics and trade,2,open,g05,10.1371/journal.pone.0131562,W,L,3.667,1,0,0,0,5,0,0,0,0
+P21,Computer science and software,2,voice,g06,10.7717/peerj-cs.158,W,W,4.667,0,3,0,0,4.667,0,0,0,0
+P22,Thermal and mechanical sciences,3,voice,g06,10.1371/journal.pone.0124095,L,W,5,0,0,0,0,5,0,0,0,0
+P23,Archaeology,3,voice,g06,10.1371/journal.pone.0161726,W,W,5,0,0,0,3,5,0,0,0,3
+P24,Economics and trade,2,voice,g06,10.1371/journal.pone.0132133,W,W,5,0,0,0,0,5,0,0,0,0
+P25,Archaeology,2,open,g07,10.1371/journal.pone.0155316,W,W,4.333,0,0,0,0,5,0,0,0,0
+P26,Computer science and software,3,open,g07,10.7717/peerj-cs.189,T,L,5,0,0,0,0,5,0,0,0,0
+P27,Language and reading,2,open,g07,10.1371/journal.pone.0119581,T,W,5,0,0,0,0,5,0,0,0,0
+P28,Education,2,open,g07,10.1371/journal.pone.0106550,W,W,3,3,0,0,0,5,0,0,0,0
+P29,Language and reading,2,voice,g08,10.3389/fpsyg.2015.01299,W,W,4,0,0,0,1,5,0,0,0,0
+P30,Decision-making and cooperation,2,voice,g08,10.1371/journal.pone.0134636,W,L,4,0,0,0,0,5,0,0,0,3
+P31,Economics and trade,3,voice,g08,10.1371/journal.pone.0128777,W,L,4.667,0,0,0,0,5,0,0,0,2
+P32,Archaeology,2,voice,g08,10.1038/srep26769,L,L,5,0,0,0,1,4.667,0,0,0,0
+P33,Language and reading,2,open,g09,10.3389/fpsyg.2015.01764,W,L,4,0,0,0,0,5,0,0,0,0
+P34,Thermal and mechanical sciences,2,open,g09,10.1371/journal.pone.0118815,W,W,4.667,0,2,0,1,5,0,0,0,0
+P35,Economics and trade,3,open,g09,10.1371/journal.pone.0142936,W,L,3.333,2,0,0,0,5,0,0,0,0
+P36,Computer science and software,2,open,g09,10.7717/peerj-cs.142,W,L,4,0,0,0,0,5,0,0,0,0
+P37,Thermal and mechanical sciences,2,voice,g10,10.1371/journal.pone.0107229,W,L,4,0,0,0,0,5,0,0,0,0
+P38,Decision-making and cooperation,2,voice,g10,10.1371/journal.pone.0096344,W,W,5,0,0,0,0,5,0,0,0,0
+P39,Archaeology,2,voice,g10,10.1371/journal.pone.0151442,W,L,5,0,0,0,0,5,0,0,0,0
+P40,Language and reading,3,voice,g10,10.1098/rsos.140361,W,W,5,0,3,0,0,5,0,0,0,0
+P41,Thermal and mechanical sciences,3,open,g11,10.1371/journal.pone.0186345,W,L,4,0,0,0,0,5,0,0,0,0
+P42,Decision-making and cooperation,2,open,g11,10.1371/journal.pone.0144841,W,W,4.333,0,0,0,3,5,0,0,0,0
+P43,Computer science and software,3,open,g11,10.7717/peerj-cs.165,W,W,4,0,0,0,0,5,0,0,0,0
+P44,Transportation and urban studies,2,open,g11,10.1371/journal.pone.0133668,W,W,4,0,0,0,0,5,0,0,0,0
+P45,Computer science and software,2,voice,g12,10.7717/peerj-cs.157,L,L,5,0,0,0,0,5,0,0,0,0
+P46,Education,2,voice,g12,10.3389/fpsyg.2016.01384,W,T,4.333,0,0,0,0,5,0,0,0,0
+P47,Thermal and mechanical sciences,2,voice,g12,10.1371/journal.pone.0151708,W,W,5,0,0,0,0,5,0,0,0,0
+P48,Transportation and urban studies,3,voice,g12,10.3389/fpsyg.2017.00949,W,W,4.333,0,0,0,0,5,0,0,0,0

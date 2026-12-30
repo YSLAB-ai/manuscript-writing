@@ -11,7 +11,38 @@
 
 [Install](#install) · [Use the skill](#use) · [Finishing pass](references/finish.md) · [Drafting from notes](references/drafting.md) · [Editorial guide](references/revision-checklist.md) · [Version notes](CHANGELOG.md)
 
-## Paragraph flow and accuracy on 96 early manuscripts
+## Revising connected paragraphs with v1.5.1
+
+With v1.5.1, readers preferred the revisions overall in both samples. Both flow intervals included an even split, and readers flagged more missing connections with the skill. The revision fell short of the consistency target.
+
+Two new tests covered **96 papers** from 2014–2019. Each supplied two or three consecutive paragraphs. Three blind AI readers judged overall quality with the source visible. Another three read the edits for flow alone. Each score compares v1.5.1 with unaided AI. A win earns one point, a tie earns half and 50 out of 100 is an even split. Fidelity is scored out of five.
+
+| Sample | Overall (95% interval) | Flow (95% interval) | Fidelity with skill / unaided |
+| --- | ---: | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.1-linked-sources.csv) | 77.1 (66.7–86.8) | 52.8 (40.6–65.3) | 4.84 / 4.40 |
+| [Published prose](benchmark/v1.5.1-published-sources.csv) | 82.3 (74.0–89.6) | 54.5 (42.7–66.0) | 4.99 / 4.40 |
+
+| Papers won / tied / lost | Overall | Flow |
+| --- | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.1-linked-decisions.csv) | 38 / 1 / 9 | 25 / 2 / 21 |
+| [Published prose](benchmark/v1.5.1-published-decisions.csv) | 40 / 3 / 5 | 26 / 1 / 21 |
+
+The table below counts warnings in 144 readings per editor in each sample. A fidelity rating of 3 or below marks a material concern about meaning. The other three columns show problems identified by readers judging flow. Different readers can flag the same paper.
+
+| Sample | Editor | Meaning | Interruption | Repetition | Missing link |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Earlier drafts](benchmark/v1.5.1-linked-ratings.csv) | v1.5.1 | 5 | 4 | 0 | 18 |
+| [Earlier drafts](benchmark/v1.5.1-linked-ratings.csv) | Unaided AI | 5 | 21 | 6 | 11 |
+| [Published prose](benchmark/v1.5.1-published-ratings.csv) | v1.5.1 | 0 | 0 | 0 | 22 |
+| [Published prose](benchmark/v1.5.1-published-ratings.csv) | Unaided AI | 11 | 13 | 0 | 20 |
+
+In the first sample the skill won both readings on 20 of 48 papers. In the second it won both on 23. Keeping each step of a derivation next to its consequence worked well. In other passages a test appeared without explaining its role in the model, or a reference to a shared principle left the principle itself unstated. The skill also turned an amount of development at risk of flooding into a share of all projected development. The original supplied no denominator.
+
+Each test used 12 fresh groups of four papers per editor. Half the prompts explicitly discouraged first person. The two tests used the same skill and different papers. The earlier manuscripts came from 14 journals, mostly in engineering and Earth science. The published sample included eight fields. It tested two edits of each published passage. Readers did not vote on whether to leave the article unchanged.
+
+All sessions used the same AI model family. This cannot establish human preference or guarantee performance on other material. Scores average the three judgments within each paper and give each paper equal weight. The 95% intervals resample papers within passage length and prompt in 20,000 draws. The linked tables give sources, paper decisions and rankings with each reader’s letter assignments. They omit manuscript text and reviewer comments.
+
+## Earlier v1.5.0 experiment on 96 different papers
 
 **The initial v1.5.0 experiment improved readability but gave up much of v1.4’s protection against changes in meaning.** It missed the predefined consistency target for overall revision quality. Private manuscripts and earlier sentence benchmarks were excluded.
 
@@ -424,6 +455,12 @@ benchmark/v1.4.0-sources.csv
 benchmark/v1.5.0-decisions.csv
 benchmark/v1.5.0-ratings.csv
 benchmark/v1.5.0-sources.csv
+benchmark/v1.5.1-linked-decisions.csv
+benchmark/v1.5.1-linked-ratings.csv
+benchmark/v1.5.1-linked-sources.csv
+benchmark/v1.5.1-published-decisions.csv
+benchmark/v1.5.1-published-ratings.csv
+benchmark/v1.5.1-published-sources.csv
 benchmark/version-comparison.csv
 references/drafting.md
 references/files.md

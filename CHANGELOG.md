@@ -9,6 +9,8 @@ All notable changes to `manuscript-writing` are documented in this file.
 - Let the order of explanation change while preserving the scope, strength and attribution of each claim. Bring related results together and explain the purpose of a step when the manuscript supports it.
 - Check the edited text against the original in both directions. Recover secondary points and remove unsupported implications. Distinguish an illustration from a requirement and a possibility from a completed result.
 - Remove an unsupported detail from the hypothetical drafting example.
+- Compare v1.5.1 with unaided AI on [48 early drafts](benchmark/v1.5.1-linked-sources.csv) and [48 published passages](benchmark/v1.5.1-published-sources.csv). Keep the two results separate. Include scores, fidelity ratings, flow issues and paper decisions.
+- Repair an older comparison link and check for malformed Markdown destinations in the repository validator.
 
 ## [1.5.0] - 2026-12-30 (experimental)
 
