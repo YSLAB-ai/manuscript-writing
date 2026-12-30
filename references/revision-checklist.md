@@ -13,8 +13,8 @@ Identify the audience, purpose, venue, format, requested span, and any length li
 Tailor flow, detail level, and formatting to the specific scientific genre:
 - **Abstracts.** Make the problem, approach, supported findings, and implication clear within the venue’s length limit. Include quantitative findings when supplied and relevant. Check terminology independently of the body when the abstract must stand alone.
 - **Introductions.** Move from established knowledge to the specific unresolved limitation and how the present work addresses it. Allow high-level summary claims when supported later in the manuscript.
-- **Methods.** Group procedures by what they establish and retain the order needed to reproduce them. Keep calibration steps, sampling intervals, tolerances, equipment models, and software versions. Explain a control or choice where its purpose matters and the source supports it.
-- **Results and discussion.** Anchor Results paragraphs in observations and figures/tables while keeping observation distinct from speculation. In Discussion, allow mechanistic interpretation and literature comparisons matched to stated certainty (`"consistent with"`, `"suggests"`).
+- **Methods.** Group procedures by what they establish and retain the order needed to reproduce them. Keep calibration steps, sampling intervals, tolerances, equipment models, and software versions.
+- **Results and discussion.** Anchor Results paragraphs in observations and figures/tables while keeping observation distinct from speculation. In Discussion, retain supported mechanistic interpretations and literature comparisons at the stated certainty (`"consistent with"`, `"suggests"`).
 - **Figures and tables.** Map panels to their contents and include relevant supplied units, sample sizes, and error-bar definitions. Respect venue rules for standalone captions and noun-phrase titles. Check the intended version in Phase 2.
 - **Point-by-point responses.** Keep the reviewer’s own words intact. Answer each concern directly, give supporting evidence, and distinguish proposed work from completed changes. Report exact locations only when verified.
 - **Grant proposals and technical reports.** Preserve scannable structure, including numbered aims, bolded lead-ins, milestone lists, and explicit feasibility/risk-mitigation framing.
@@ -33,45 +33,52 @@ Preserve citations, math placeholders, and continuations of neighboring sentence
 
 ## Phase 1: Macro Argument and Paragraph Flow
 
-- [ ] **Audit Multi-Level and Section Flow**
+- [ ] **Trace the Question Through the Paper**
 
-Plan logical order within the requested scope before polishing individual words. If readers must hunt for the question, finding, or decision that gives details meaning, move that anchor earlier or group related material while respecting required headings and procedural order.
+For a whole manuscript, trace each main question from the introduction to the comparison that addresses it, the finding, and the answer the evidence permits. Work backward too. A conclusion may lack a result, or an important result may have lost the question that gives it meaning. Restore a supplied link, move related material together, or flag the gap. Preserve required headings, independent aims, citations, and reproducible order. Use only the part of this check that fits an excerpt.
 
-For multi-paragraph passages, mentally set headings aside and check how each paragraph break advances the argument. Connect only relationships stated in the source or supported by supplied evidence; if a logical bridge is missing, flag it or suggest relocation rather than inventing a mechanism or experimental motive. Independent reference entries and step-by-step protocols may stand on their own.
+- [ ] **Read the Paragraph as an Argument**
 
-Before: "The resistance increased from 10 ohms to 15 ohms. This increase occurred after thermal cycling. The cause of the increase was not determined."
+Identify the point readers should reach. If the sentences read like separate entries in a notebook, set their wording aside. Trace the reasoning in plain words and use it to rebuild the paragraph. A reader should be able to follow why a particular detail comes next.
 
-After: "After thermal cycling, the resistance increased from 10 ohms to 15 ohms. The cause of this increase was not determined."
+1. Choose an opening that makes the details relevant, such as a question, finding, or obstacle. Bring a baseline or decision criterion forward when readers need it to interpret the numbers.
+2. Read adjoining sentences as a pair, especially when the subject changes. What does the first lead a reader to ask, and where does the next pick that up? Where the connection is hard to follow, carry a familiar quantity, contrast, or unresolved issue into the next sentence before adding a new detail. Repeat a precise term when a pronoun would be ambiguous.
+3. If a step appears out of nowhere, restore its supported reason or explain what it measures. Give readers the reason for a consequential control or setting when it first matters. If the explanation is buried later, bring the relevant part forward without revealing an outcome prematurely. A separate sentence can explain why the check matters. A transition word alone cannot do that work.
+4. At a paragraph break, read the last sentence and the next opening together. When the topic jumps, let the next paragraph take up the remaining question, change of scale, or relevant comparison. Move a misplaced sentence before adding a bridge. A clear change of topic, an independent aim, or a procedural list can stand on its own.
 
-- [ ] **Develop the Paragraph Without Introducing Unstated Causality**
+- [ ] **Explain the Role of a Step Without Inventing a Motive**
 
-Identify the question each paragraph answers. If several sentences could be shuffled without changing what a reader learns, check whether the passage needs a comparison, a common condition, or a reason the details matter. Group related evidence and carry a subject or idea into the next sentence. When the connection is uncertain, keep the observations distinct and preserve the uncertainty.
+Choose the strongest link the source supports. The same procedure can call for different wording depending on the surrounding evidence.
 
-Draft: "We log when each parcel leaves the warehouse. We log when it is delivered. We want to know where delays occur. We plan to record when it reaches the depot."
+- **Known aim.** Suppose each sheet was measured before and after drying to check for a change in width. A natural revision is “To assess changes in width during drying, each sheet was measured before and after drying.” One purpose can cover several steps. Keep “in order to” where it aids clarity. Avoid a string of identical purpose clauses.
+- **Known function.** Given one width reading per sheet before drying and one afterward, with no stated aim, “The difference between the two readings gives the change in width for each sheet” explains what the comparison supplies without assigning a reason for choosing it.
+- **Unknown link.** If the notes merely mention a width measurement and a drying step, retain both facts without assuming paired readings, an experimental aim, or a drying effect. If the missing link is consequential, flag the specific uncertainty when permitted.
 
-Revision: "The dispatch and delivery records show each parcel’s total transit time but leave open how much of it elapsed before the parcel reached the depot. The plan to record arrival at the depot would allow delays on each leg to be examined separately."
+Match the verb to what the design can establish. Checking whether a pattern persists under a different condition is a narrower task than isolating its cause or measuring its contribution. Use the narrower description when other factors also change. Keep a stated aim even if the design falls short, and separate that aim from what was achieved. A follow-up measurement need not have been prompted by an earlier result.
 
-Read every new transition and subject–verb pairing as a scientific claim:
-- Participial links (`"allowing"`, `"thereby"`, `"leading to"`) and causal verbs (`"improves"`, `"reduces"`, `"prevents"`) can silently turn simultaneous observations or group comparisons into causal mechanisms.
-- Keep observational comparisons descriptive unless the author makes the causal attribution or supplied evidence establishes it. Adding `"may"` to an invented mechanism still introduces a new hypothesis.
+Check transitions and verbs for implied causes. “Samples stored indoors showed less wear” reports a difference. “Indoor storage reduced wear” attributes it to storage. Adding “may” still introduces a mechanism if none was supplied. In “The seal held, keeping the pressure stable,” the participial clause implies causation. Use “while” for contrast or for events known to overlap, taking care to avoid ambiguity.
 
-“Samples stored indoors showed less wear” reports a difference. “Indoor storage reduced wear” attributes it to storage. Use “while” only if the observations share a time interval. Even then, “The seal held, keeping the pressure stable” would require evidence or an explicit author claim that the seal caused the pressure to remain stable.
+- [ ] **Check the Paragraph in Context**
 
-- [ ] **Verify Sentence Purpose**
+Consider this hypothetical passage.
 
-Judge each sentence by its job in the paragraph. A sentence that orients readers, connects scales, or explains a decision can be necessary even if it adds no new measurement. If the excerpt leaves its role uncertain, keep it. Ask only when the answer would change the edit.
+> The archive contains many faint pages. The transcription error rate was 2% overall. It was 9% on faint pages. The question was whether the overall rate describes those pages well. To assess the errors, two readers checked the transcription independently. The reference was their agreed text after resolving differences.
+
+A revision can explain the need for a separate estimate, establish the reference once, and return to the opening question.
+
+> Many pages in the archive are faint, raising the question of how well the overall transcription error rate represents those pages. To assess the errors, two readers independently checked the transcription and resolved their differences to produce a reference text. Against that reference, the error rate was 2% for the archive as a whole but 9% for faint pages.
+
+The rates compare a subset with the whole archive. Calling 2% the rate for clear pages would change the finding.
 
 - [ ] **Preserve the Point When Combining Sentences**
 
-When tightening prose, keep what was found, why the author presents it, and any condition on the inference. Combine sentences only when subjects and logical relationships stay unmistakable. Under a word limit, trim incidental phrasing before cutting the central implication; if the source leaves an implication open, keep it open.
+Read runs of parallel observations together. Establish the common condition once, then pair each result with its comparator in the same order. A shared clause can replace a series of short setup sentences. Keep the interpretation separate when combining would blur who did what or which condition applies.
+
+For example, suppose both libraries extended their opening hours and the stated counts refer to evening visits before and after the change. “Evening visits rose at both libraries after hours were extended, from 30 to 42 at the north branch and from 18 to 25 at the south branch” lets the reader see the pattern and check each comparison.
 
 Draft: "Both explanations predict the first observation. Their predictions diverge later. Later observations could distinguish them if the difference is detectable."
 
-Concise revision: "Both explanations predict the first observation, but later observations could distinguish them if they resolve the difference between the predictions."
-
-- [ ] **Make Transitions Informative**
-
-Use transitions that state the true logical relation (shared key term, `"because"`, `"however"`, `"under these conditions"`). Delete stock throat-clearing transitions (`"Furthermore, it is worth noting that..."`) that add no relational meaning. Remember that adjacent facts establish neither cause nor purpose on their own.
+Revision: "Both explanations predict the first observation, but their predictions diverge later. If that difference is detectable, later observations could distinguish them."
 
 ## Phase 2: Scientific Rigor and Evidence Alignment
 
@@ -87,17 +94,11 @@ When a passage states a research gap, verify what remains unknown and why it mat
 
 State the supplied conditions that bound a conclusion, such as temperature, bias, geometry, sample size, or model assumptions. Flag missing conditions when they materially affect interpretation or the requested audit calls for them.
 
-Bad: "The device is stable at cryogenic temperatures."
-
-If the supplied measurements show stability at sampled temperatures between 4 and 77 K at 5 V forward bias, write “At a forward bias of 5 V, the device remained stable at the temperatures tested between 4 and 77 K.”
-
-If the temperature range matters and is unavailable, keep “at cryogenic temperatures” and flag the missing range. Do not add a bias condition without evidence.
+For example, given sightings at 2, 6, and 10 m under still conditions, “The beacon was visible at all three distances tested in still conditions” preserves the sampling limit. “The beacon was visible throughout the first 10 m” extends it. If the distances are missing, flag the gap when it matters.
 
 - [ ] **Evaluate Evidence Presentation**
 
-Read each conclusion alongside the observations, calculations, or citations supporting it. When a result informs a design or experimental decision, keep the decision criterion paired with the action (flagging missing thresholds rather than inventing them).
-
-Decision rule: Never convert correlation into causation, bounded measurements into universal laws, or a single-device result into a technology-wide guarantee.
+Read each conclusion alongside the observations, calculations, or citations supporting it. A check of one error type or one subset supports a claim about that check. Broader judgments of reliability need evidence covering the wider claim. When a result informs a design or experimental decision, keep the decision criterion paired with the action (flagging missing thresholds rather than inventing them).
 
 Bad: "The reduced resistance proves that the interface mechanism controls device reliability."
 
@@ -123,7 +124,7 @@ Check variable definitions at first use or in the notation table, including case
 
 Identify the target draft and whether the task concerns the displayed figure or an explicitly requested future revision. Match captions and callouts against the corresponding panels, axes, legends, and relevant text. A later file, different image hash, or unresolved comment alone cannot establish which figure the author intends.
 
-- Correct a uniquely determined slip, including a range that contradicts the panels explicitly enumerated in the same caption. Check that each condition and sample belongs to the right panel.
+- Within the requested scope, correct a uniquely determined slip, including a range that contradicts the panels explicitly enumerated in the same caption. Check that each condition and sample belongs to the right panel.
 - An author may specify a replacement before the artwork changes. Follow a clear instruction for that target, identify the pending artwork change when reporting is permitted, and avoid claiming the old image already shows it.
 - If versions conflict and several repairs are plausible, preserve the disputed detail and flag the specific author decision. Without the figure, check internal consistency only. Keep `\ref{}`, `\eqref{}`, `\cite{}`, `\label{}`, and link targets intact.
 
@@ -137,7 +138,7 @@ Interpret “plain language” in light of the audience and genre. In a research
 
 - [ ] **Check What Each Phrase Modifies**
 
-Place a method beside the action it describes and a time interval beside the event it bounds. Compare like quantities. If a condition applies to several observations, make its scope clear without extending it to others. Use a transition or a repeated key term when it carries a real connection across sentences.
+Place a method beside the action it describes and a time interval beside the event it bounds. Compare like quantities. If a condition applies to several observations, make its scope clear without extending it to others.
 
 - [ ] **Specify Vague Language and Ambiguous Adjectives**
 
@@ -162,11 +163,11 @@ Delete redundant modifiers (`"completely eliminate"` → `"eliminate"`, `"new in
 
 - [ ] **Distinguish Filler from Authorial Judgment**
 
-Remove generic promotional language when it contributes no meaning. Preserve an author’s specific evaluation, reservation, or emphasis, including a stated judgment about prior work. Retain consequential claims such as “first” or “eliminates” unless the evidence supports correction or the user asks for calibration. With explicit permission to soften certainty, change only the unsupported strength. “The results suggest elimination” and “the results show a reduction” describe different outcomes. Log each substantive change when permitted.
+Remove generic promotional language when it contributes no meaning. Apply the [tone rule](../SKILL.md#evidence-rules) to specific evaluations, including judgments about prior work and claims such as “first” or “eliminates.” When the author requests calibration, change only the unsupported strength. “The results suggest elimination” and “the results show a reduction” describe different outcomes.
 
 - [ ] **Choose Voice to Fit Emphasis and Eliminate LLM Editorial Tics**
 
-Follow the [first-person guidance](../SKILL.md#manuscript-writing) even when describing an author decision. State the criterion and its consequence. If attribution matters, identify the responsible person or group using a role supported by the source. A single passive construction can suit a procedure. Avoid strings of passives or repeated substitutes such as “the authors” and “this study.” When first person is explicitly requested, use it naturally and keep the scientific point in focus.
+Follow the [first-person guidance](../SKILL.md#manuscript-writing) even when describing an author decision. If the source gives a decision criterion, connect it to the choice it informed. If attribution matters, identify the responsible person or group using a role supported by the source. Passive constructions often suit procedures. Avoid strings of passives or repeated substitutes such as “the authors” and “this study.” When first person is explicitly requested, use it naturally and keep the scientific point in focus.
 
 Read for stock phrasing and unnatural rhythm.
 - Drop commentary tails such as “highlighting its importance” if they add no supported insight. Keep a participial clause that accurately describes a method or relationship.
@@ -181,7 +182,7 @@ Use cohesive paragraph prose in journal sections where narrative is expected, wh
 
 - [ ] **Read Across the Whole Requested Span**
 
-Read the prose without relying on headings. Follow each important question to its evidence and answer, including any uncertainty that remains. Check whether a change of topic interrupts an unresolved comparison, and whether the abstract and conclusion make the same bounded claims as the body. Read adjacent paragraphs together for repetitive openings, unexplained jumps, and lists disguised as prose. Check for unrequested first person throughout, including possessives such as “our” and “my.” In review, identify the break and recommend a repair. For a narrow task, stay within scope.
+For a passage, read the opening and closing of each paragraph in sequence, then the full passage without relying on headings. Where the logic breaks, repair the order or add the missing supported thought. If the passage still reads as one action or statistic per sentence, recast the comparison as a unit. Check that a reader can explain why each major comparison matters, how the findings fit together, and what remains open. Compare the abstract and conclusion with the body for matching scope and certainty. Check for unrequested first person, including “our” and “my,” outside preserved quotations.
 
 - [ ] **Check for Added Meaning**
 
